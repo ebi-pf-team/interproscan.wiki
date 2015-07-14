@@ -1,5 +1,5 @@
   * Introductory
-    * [Project Home](http://code.google.com/p/interproscan/)
+    * [Project Home](https://github.com/ebi-pf-team/interproscan)
     * [Documentation Home](Documentation)
     * [User Requirements](Requirements)
   * [Developer Documentation](DevDocIntroduction)
