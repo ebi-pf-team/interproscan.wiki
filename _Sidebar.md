@@ -1,18 +1,6 @@
-  * Introductory
-    * [Project Home](https://github.com/ebi-pf-team/interproscan)
-    * [Documentation Home](Documentation)
-    * [User Requirements](Requirements)
-  * [Developer Documentation](DevDocIntroduction)
-    * [Implementation and JMS Architecture](Implementation)
-    * [Building and Running I5 from Source](DevelopersRunningTestI5)
-    * [Implementing a New Member Database Analysis](ImplementingMemberDatabase)
-    * [Workflows: Jobs and Steps](JobsAndSteps)
-    * [Creating and Deleting Temporary Files](CreatingDeletingTemporaryFiles)
-    * [Implementing DAO Classes / Logic](ImplementingDAOClasses)
-    * [Precalculated Match Lookup](PrecalculatedMatchLookup)
-    * [Cluster mode setup for LSF](LsfClusterModeSetup)
   * User documentation
-    * [1. Introduction](Introduction)
+    * [0. Introduction](Introduction)
+    * [1. Introduction](Requirements)
     * [2. Release notes](Interproscan5_13_52_ReleaseNotes)
     * [3. Installation requirements](InstallationRequirements)
     * [4. How to download a copy](HowToDownload)
@@ -32,23 +20,32 @@
     * [Configurable options](ConfigurationOptions)
     * [Cluster mode benchmark run](ClusterModeBenchmarkRun)
     * Previous releases
-      * [Release Candidate 1](InterProScanRC1)
-      * [Release Candidate 2](InterProScanRC2)
+      * [Release Candidate 1](InterProScan5RC1)
+      * [Release Candidate 2](InterProScan5RC2)
       * [Release Candidate 3](InterProScan5RC3)
-      * Release Candidate 4
-      * Release Candidate 5
-      * Release Candidate 6
-      * Release Candidate 7
-      * 5-44.0
-      * 5.1-44.0
-      * 5.2-45.0
-      * 5.3-46.0
-      * 5.4-47.0
-      * 5.5-48.0
-      * 5.6-48.0
-      * 5.7-48.0
-      * 5.8-49.0
-      * 5.9-50.0
-      * 5.10-50.0
-      * 5.11-51.0
-      * 5.12-52.0
+      * [Release Candidate 4](InterProScan5RC4)
+      * [Release Candidate 5](InterProScan5RC5)
+      * [Release Candidate 6](InterProScan5RC6)
+      * [Release Candidate 7](InterProScan5RC7)
+      * [5-44.0]( i5_44.md)
+      * [5.1-44.0](i5_1_44.md)
+      * [5.2-45.0](i5_2_45.md)
+      * [5.3-46.0](i5_3_46.md)
+      * [5.4-47.0](i5_4_47.md)
+      * [5.5-48.0](i5_5_48.md)
+      * [5.6-48.0](i5_6_48.md)
+      * [5.7-48.0](i5_7_48.md)
+      * [5.8-49.0](i5_8_49.md)
+      * [5.9-50.0](i5_9_50.md)
+      * [5.10-50.0](i5_10_50.md)
+      * [5.11-51.0](i5_11_51.md)
+      * [5.12-52.0](i5_12_52.md)
+  * [Developer Documentation](DevDocIntroduction)
+    * [Implementation and JMS Architecture](Implementation)
+    * [Building and Running I5 from Source](DevelopersRunningTestI5)
+    * [Implementing a New Member Database Analysis](ImplementingMemberDatabase)
+    * [Workflows: Jobs and Steps](JobsAndSteps)
+    * [Creating and Deleting Temporary Files](CreatingDeletingTemporaryFiles)
+    * [Implementing DAO Classes / Logic](ImplementingDAOClasses)
+    * [Precalculated Match Lookup](PrecalculatedMatchLookup)
+    * [Cluster mode setup for LSF](LsfClusterModeSetup)

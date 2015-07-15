@@ -1,14 +1,9 @@
-# NOT for Public Release!!
-# Running the Standalone Version of InterProScan 5RC4
-
-
-
 ## Introduction
 
 ### What is InterProScan?
 [InterPro](http://www.ebi.ac.uk/interpro/) is a database which integrates together predictive information about proteins' function from a number of partner resources, giving an overview of the families that a protein belongs to and the domains and sites it contains.
 
-Users who have novel nucleotide or protein sequences that they wish to functionally characterise can use the software package InterProScan to run the scanning algorithms from the InterPro database in an integrated way.  Sequences are submitted in FASTA format, matches against all of the required member database's signatures are calculated and the results are then output in a variety of formats.
+Users who have novel nucleotide or protein sequences that they wish to functionally characterise can use the software package InterProScan to run the scanning algorithms from the InterPro database in an integrated way.  Sequences are submitted in FASTA format. Matches are then calculated against all of the required member database's signatures and the results are then output in a variety of formats.
 
 ### Supported Platforms
 
@@ -21,20 +16,14 @@ This is due to constraints in the various third-party binaries that InterProScan
 
 ### New in Release Candidate 4
 
-  * Synchronized with InterPro version 39.0
-    * HAMAP - updated to version 201207.04
-    * PIRSF - updated to version 2.81
-    * PRINTS - updated to version 42.0
-    * Prosite patterns and profiles - updated to version 20.83
-    * TIRGFAMs - updated to version 12.0
-  * **Local installation** of the InterProScan 5 Match Lookup Service as well as the remote web service from the EBI.
-  * Bug fix - InterProScan 5 will now work correctly in multi-threaded mode.  If you are analysing large FASTA files, it may be beneficial to set the property `number.of.embedded.workers` to a value higher than 1.  It is not recommended to set this value too high - certainly no more than the number of processor cores - 1.  If you are analysing very small FASTA files (e.g. with < 10 sequences) it is not recommended to increase the value of `number.of.embedded.workers` > 1.  In the next release it is expected that it will be possible to set this value on the command line so you can adapt it according to the analysis, however in this version the setting is only available in the `interproscan.properties` file.
+  * Synchronized with InterPro version 40.0
+    * PIRSF - updated to version 2.82
+  * Fully self-contained SVG output.
+  * LSF cluster functionality (See [Appendix A](RC4_Appendix_A_LSF.md))
 
-### Coming soon, in the next release (5-? - end of ? 2012/2013)
-To coincide with the release of InterPro 41.0, we will be releasing our final release candidate of InterProScan 5.  This version will include:
-  * ?
-
-It is expected that after the release of 5-RC4, InterProScan 5 version numbers will change to the form 5-NN.N where NN.N is the current InterPro release number.
+### Coming soon, in the next release (RC5 - February 2013)
+To coincide with the release of InterPro 41.0.
+  * Sun Grid Engine / Oracle Grid Engine integration (planned)
 
 ### How is InterProScan 5 different to InterProScan 4?
 InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/index.html) in the following ways:
@@ -43,17 +32,18 @@ InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/softwar
   * New feature: ability to map InterPro results back to the original nucleotide sequences that were submitted
   * New feature: option to look up biological pathways that the protein is potentially involved in
   * New output formats: "IMPACT" XML format and GFF3.0
-  * Improved graphical (HTML and SVG) representation of the protein matches
+  * Improved graphical (HTML and SVG) representations of the protein matches
 
-Cluster users:  Please note that this release candidate can be run on any Linux command line (once configured for the environment), and can be run effectively using (for example) LSF or PBS.  It does **not** however provide any advanced clustering functionality, i.e. it does not farm out the components of individual analyses on a cluster.
+#### LSF Cluster users
 
-However - see the comment above about "what's coming next" - advanced clustering functionality is in the final stages of development and will be available in 5-RC4.
+This release candidate includes new functionality to allow components of the analysis to be farmed out on an LSF cluster.
+Full details of this can be found in [Appendix A](RC4_Appendix_A_LSF.md)
 
 ## Providing your Feedback
 
 ### Support Requests
 
-**Support requests** should be sent to [interhelp@ebi.ac.uk](mailto:interhelp@ebi.ac.uk).  We will endeavour to respond to support requests as quickly as possible.
+**Support requests** should be sent by using [EBI Support & Feedback](http://www.ebi.ac.uk/support/).  We will endeavour to respond to support requests as quickly as possible.
 
 ### General discussion and suggestions
 
@@ -61,11 +51,7 @@ We would like to encourage discussion of the new development and so we have crea
 
 Mail your comments and suggestions about InterProScan 5 to [interproscan-5-dev@googlegroups.com](mailto:interproscan-5-dev@googlegroups.com)
 
-**Note**: this discussion group is for general discussion about InterProScan 5.  You should **not** expect posts to this forum to be acted upon speedily - if you need support, please use the interhelp support email address [interhelp@ebi.ac.uk](mailto:interhelp@ebi.ac.uk).
-
-
----
-
+**Note**: this discussion group is for general discussion about InterProScan 5.  You should **not** expect posts to this forum to be acted upon speedily - if you need support, please use [EBI's Support & Feedback](http://www.ebi.ac.uk/support/).
 
 ## Installation Requirements
 
@@ -152,10 +138,6 @@ Copyright 1987-2009, Larry Wall
 
 A default Perl installation is sufficient: no third party Perl modules need to be installed.
 
-
----
-
-
 ## Obtaining a copy of InterProScan 5
 
 Create a directory, enter it and retrieve the compressed distribution.
@@ -173,10 +155,10 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-32-bit.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-32-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC4-32-bit.tar.gz5
+md5sum -c interproscan-5-RC4-32-bit.tar.gz.md5
 # Must return *interproscan-5-RC4-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -190,10 +172,10 @@ md5sum -c interproscan-5-RC4-32-bit.tar.gz5
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-64-bit.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-64-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC4-64-bit.tar.gz5
+md5sum -c interproscan-5-RC4-64-bit.tar.gz.md5
 # Must return *interproscan-5-RC4-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -221,7 +203,7 @@ This is a completely self-contained version that includes member database specif
 
 InterProScan 5 includes the [Panther member database analysis](http://www.pantherdb.org/).
 
-  * RC4 includes the **same version of Panther as RC2**, so you can avoid re-downloading if you already have this version.
+  * RC4 includes the **same version of Panther as RC2 and RC3**, so you can avoid re-downloading if you already have this version.
   * If you are upgrading from RC1 you **must** download and install this version to include Panther analyses.
 
 #### Before Installing Panther Data
@@ -239,13 +221,13 @@ Download the latest Panther data files from the FTP site into the `[InterProScan
 cd [InterProScan5 home]/data/
 
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz.md5
 ```
 
 This is a very large file, (approximately 4.6 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-7.2.tar.gz5
+md5sum -c panther-data-7.2.tar.gz.md5
 # This must return *panther-data-7.2.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -270,10 +252,6 @@ property to point to the correct location:
 panther.models.dir.7.2=PATH_TO/panther/7.2/model
 ```
 
-
----
-
-
 ## Running InterProScan 5
 
 Once you have uncompressed your download, you can run it directly from the command line.
@@ -286,7 +264,7 @@ Run the supplied shell script.  If you run this script with no arguments, you wi
 After a short delay, you will see the following **usage instructions**:
 
 ```
-Welcome to InterProScan v5.
+Welcome to !InterProScan v5.
 usage: java -XX:+UseParallelGC -XX:+AggressiveOpts
             -XX:+UseFastAccessorMethods -Xms512M -Xmx2048M -jar
             interproscan-5.jar
@@ -362,7 +340,7 @@ interproscan-5-dev@googlegroups.com
                                             or protein (p)).  The default
                                             sequence type is protein.
 Copyright (c) EMBL European Bioinformatics Institute, Hinxton, Cambridge,
-UK. (http://www.ebi.ac.uk) The InterProScan software itself is provided
+UK. (http://www.ebi.ac.uk) The !InterProScan software itself is provided
 under the Apache License, Version 2.0
 (http://www.apache.org/licenses/LICENSE-2.0.html). Third party components
 (e.g. member database binaries and models) are subject to separate
@@ -394,7 +372,7 @@ Deactivated analyses:
 
 ### InterProScan 5 test run
 
-This distribution of I5 provides a set of protein test sequences, which you can use to check how I5 behaves on your system. Run the following command:
+This distribution of InterProScan 5 provides a set of protein test sequences, which you can use to check how InterProScan 5 behaves on your system. Run the following command:
 
 ```
 ./interproscan.sh -i test_proteins.fasta -f tsv
@@ -402,7 +380,7 @@ This distribution of I5 provides a set of protein test sequences, which you can 
 
 **What should you get?**
 
-I5 should run through properly without any warnings and it will create a TSV output file containing several member database matches, including Gene3d, PIRSF etc.
+InterProScan 5 should run through properly without any warnings and it will create a TSV output file containing several member database matches, including Gene3d, PIRSF etc.
 
 
 ### Command-line options
@@ -413,26 +391,34 @@ This command option turns off use of the pre-calculated match lookup service, al
 
 #### -appl / --applications _application\_name_ (optional)
 
-By default, **all** available analyses are run, however if you wish to restrict to a single analysis, use the `-appl` option.  The argument to the `-appl` option should be one of the analyses named at the bottom of the usage instructions.  For example:
+By default, **all** available analyses are run, however if you wish to restrict to a single analysis, use the **-appl** option.  The argument to the **-appl** option should be one of the analyses named at the bottom of the usage instructions.  For example:
 
-`./interproscan.sh -appl PfamA -i /path/to/sequences.fasta`
+```
+./interproscan.sh -appl PfamA -i /path/to/sequences.fasta
+```
 
-If you wish to specifically run two or more analyses you can include multiple `-appl` arguments:
+If you wish to specifically run two or more analyses you can include multiple **-appl** arguments:
 
-`./interproscan.sh -appl PfamA -appl PRINTS -i /path/to/sequences.fasta`
+```
+./interproscan.sh -appl PfamA -appl PRINTS -i /path/to/sequences.fasta
+```
 
-or you can use a single `-appl` option with a comma-separated list of analyses:
-`./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta`
+or you can use a single **-appl** option with a comma-separated list of analyses:
+```
+./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta
+```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
 
 #### -i / --fasta _sequence\_file_
 
 To analyse the contents of a fasta file, you should add one argument as in the following example:
 
-`./interproscan.sh -i /path/to/sequences.fasta`
+```
+./interproscan.sh -i /path/to/sequences.fasta
+```
 
-This will return results in the default formats as described above, i.e., for protein sequences, return TSV, XML and GFF3 files or for nucleotide sequences, return GFF3 and XML files with file names based upon the name of the fasta file. (`sequences.tsv, sequence.xml, sequences.gff3` in this case).
+This will return results in the default formats as described above, i.e., for protein sequences, return TSV, XML and GFF3 files or for nucleotide sequences, return GFF3 and XML files with file names based upon the name of the fasta file. (**sequences.tsv, sequence.xml, sequences.gff3** in this case).
 
 #### -iprlookup,--iprlookup (optional)
 
@@ -446,11 +432,13 @@ Option that provides mappings to the Gene Ontology (GO).  These mappings are bas
 
 Optionally, you can supply a path and base name (excluding a file extension) for the results file as follows:
 
-`./interproscan.sh -i /path/to/sequences.fasta -b /path/to/output_file`
+```
+./interproscan.sh -i /path/to/sequences.fasta -b /path/to/output_file
+```
 
 **The appropriate file extension will be added to each output file**, depending upon the format(s) requested.  (It is therefore recommended that you do **not** include a file extension yourself.)
 
-Note that using this option will **not** overwrite existing files.  If a file with the required name exists at the path specified, the provided file name will have `_1` appended (or a higher integer if necessary) in front of the file extension.
+Note that using this option will **not** overwrite existing files.  If a file with the required name exists at the path specified, the provided file name will have 'underscore\_number' appended in front of the file extension.
 
 #### -o / --outfile (optional)
 This command can be given **instead** of the -b option.  If you provide this argument, you **must** specify a single output format.  The output file will be given the name specified by this option.
@@ -465,15 +453,19 @@ Option that provides mappings from matches to pathway information, which is base
 
 InterProScan 5 supports analysis of both protein and nucleic acid sequences (DNA/RNA). Your input sequences are interpreted as protein sequences by default. If you like to scan nucleotide sequences you must set the -t option:
 
-`./interproscan.sh -t n -i /path/to/sequences.fasta`
+```
+./interproscan.sh -t n -i /path/to/sequences.fasta
+```
 
 #### -T / --tempdir (optional)
 
-Optionally, you can specify the location of the InterProScan 5 temporary directory. This directory is used as a working directory. The default temporary directory will be in the same directory as the I5 script file (interproscan.sh).  By default, this directory is completely cleaned up after InterProScan 5 finished all analyses successfully.
+Optionally, you can specify the location of the InterProScan 5 temporary directory. This directory is used as a working directory. The default temporary directory will be in the same directory as the InterProScan 5 script file (interproscan.sh).  By default, this directory is completely cleaned up after InterProScan 5 finished all analyses successfully.
 
 Example usage:
 
-`./interproscan.sh -T /path/to/temp-directory -i /path/to/sequences.fasta`
+```
+./interproscan.sh -T /path/to/temp-directory -i /path/to/sequences.fasta
+```
 
 
 ---
@@ -547,7 +539,7 @@ The TSV format presents the match data in columns as follows:
 
 #### HTML/SVG Output
 
-InterProScan 5 outputs a single HTML/SVG file for each protein sequence analysed.  The HTML/SVG file(s) are compressed into a single gzipped tar archive (or "tarball") that includes the resources (images, Javascript, style etc) to render the pages/images in a browser or image viewer.
+InterProScan 5 outputs a single HTML/SVG file for each protein sequence analysed.  The HTML/SVG file(s) are compressed into a single gzipped tar archive (or "tarball") that includes the resources (images, Javascript, style etc) to render the pages/images in a browser or image viewer.  (Note that from version 5RC4, the SVG format has no external dependencies.)
 
 The tarball will be named similar to:
 
@@ -571,21 +563,21 @@ You can then open the unzipped HTML/SVG files in any browser or image viewer (fo
 
 #### Working directory for temporary files
 
-There is a second way of changing temporary/working directory beyond the -T option (where fasta files, binary output etc. are written to).  You can do this by editing the `interproscan.properties` file and change the path for the property:
+There is a second way of changing temporary/working directory beyond the -T option (where fasta files, binary output etc. are written to).  You can do this by editing the **interproscan.properties** file and change the path for the property:
 
 ```
 temporary.file.directory=temp/[UNIQUE]
 ```
 
-**NOTE**: Leave `/[UNIQUE]` on the end - this is replaced with a timestamped / unique directory for each run.  This directory is cleaned up and deleted at the end of each run of InterProScan 5.
+**NOTE**: Leave **/[UNIQUE](UNIQUE.md)** on the end - this is replaced with a timestamped / unique directory for each run.  This directory is cleaned up and deleted at the end of each run of InterProScan 5.
 
 #### Using the Pre-calculated Match Lookup Service
 
-The pre-calculated match lookup web service is able to provide matches to more than 30 million protein sequences, including all of the sequence in UniProtKB.  InterProScan 5 uses this service to retrieve pre-calculated matches, reducing the need for compute on your server and speeding up the response time.
+The pre-calculated match lookup web service is able to provide matches to more than 30 million protein sequences, including all of the sequence in UniProtKB. InterProScan 5 uses this service to retrieve pre-calculated matches, reducing the need for compute on your server and speeding up the response time.
 
 As this is a web service, your servers will need to have external access to http://www.ebi.ac.uk to use it.  If you are behind a firewall that prevents such access and you are unable to configure access, you can turn off use of this service.  We expect to be able to provide this service for local installation in the future to mitigate firewall issues and to ensure version compatibility - please email [interhelp@ebi.ac.uk](mailto:interhelp@ebi.ac.uk) to register your interest.
 
-By default, your installation of InterProScan 5 will attempt to use the Pre-calculated match lookup service.  To turn off use of the service, either use the -dp command line option, or edit `interproscan.properties` and comment out`*` or delete the following line, near the bottom of the file:
+By default, your installation of InterProScan 5 will attempt to use the Pre-calculated match lookup service.  To turn off use of the service, either use the -dp command line option, or edit **interproscan.properties** and comment out`*` or delete the following line, near the bottom of the file:
 
 ```
 precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
@@ -595,51 +587,83 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 
 It is important to note that the running version of the Pre-calculated match lookup service will be synchronized with the currently available version of InterProScan 5.  In future we will be providing a downloadable version of the match lookup service that can be installed and run locally so you can run an older version of InterProScan 5 with a matching lookup service.
 
+### Running InterProScan 5RC4 on an LSF Cluster
+Please see [Appendix A](RC4_Appendix_A_LSF.md)
 
----
+## Nucleic acid sequences scan
 
+### The Open Reading Frame prediction tool
 
-### Running InterProScan 5 in cluster mode
+InterProScan 5 takes advantage of the Open Reading Frame (ORF) prediction tool [Emboss getorf](http://emboss.sourceforge.net/apps/cvs/emboss/apps/getorf.html). The getorf application itself and all of its dependencies are  integrated in InterProScan. You do not need to install the Emboss package on your own, but you may use a local installation if you wish.
 
-Since this version you can run InterProScan 5 on [Load Sharing Facility](http://en.wikipedia.org/wiki/Platform_LSF) (LSF) or [Oracle Grid Engine](http://en.wikipedia.org/wiki/Oracle_Grid_Engine) previously known as Sun Grid Engine (SGE).
-We've tested I5 on Platform LSF 8.0.1 and SGE version 8.1.2.
-
-You have to run the following command on a cluster node or you could even **bsub** it:
-
-```
-./interproscan.sh -mode distributed_master  -clusterrunid <uniqueName>  -i /path/to/sequences.fasta -b /path/to/output_file
-```
-
-In I5 **-clusterrunid**  or **-crid** option  is used in the LSF **bsub** command as the project option **-P**, which can be used for monitoring your distributed jobs within a single run.
-
-In cluster mode I5 spawns new JVMs (we call them also workers) if required. Therefore you might want to change I5's default settings like JVM idle time or the JVM memory requirement. You can do that by changing specific properties in the `interpro.properties` file.
+If you want to use a local installation you must edit the interproscan.sh script.  This script sets 2 environment variables for Emboss getorf.  Set these to the correct paths for your installation of Emboss.
 
 ```
-#jvm maximum idle time
-jvm.maximum.idle.time.seconds=60
-
-#jvm maximum life
-jvm.maximum.life.seconds=7200
-
-#grid jobs limit : maximum number of jobs per clusterRunId
-grid.jobs.limit=3000
-
-#commands to start new jvms
-worker.command=java -Xms32m -Xmx2048m -jar interproscan-5.jar
-worker.high.memory.command=java -Xms32m -Xmx2048m -jar interproscan-5.jar
-
-#lsf commands stubs
-grid.lsf.worker.command=bsub -q production-rh6 -o worker.t2.lsf.out -e worker.t2.lsf.err -J i5t2worker
-grid.lsf.worker.high.memory.command=bsub -q production-rh6 -o worker.t2.highmem.lsf.out -e worker.t2.highmem.lsf.err -J i5t2hmworker
-grid.lsf.master.command=bsub -q production-rh6 -o worker.t1.lsf.out -e worker.t1.lsf.err -J i5t1worker
-grid.lsf.master.high.memory.command=bsub -q production-rh6 -o worker.t1.highmem.lsf.out -e worker.t1.highmem.lsf.err -J i5t1hmworker
-
-
+# set environment variables for getorf
+export EMBOSS_ACDROOT=bin/nucleotide
+export EMBOSS_DATA=bin/nucleotide
 ```
 
+### Supported FASTA defline formats
 
----
+As InterProScan 5 makes usage of the protein prediction tool **EMBOSS getOrf** it needs to follow the common pattern for FASTA deflines (How to define everything after ">"), which is also described on Wikipedia:
 
+http://en.wikipedia.org/wiki/FASTA_format
+
+Everything before the first whitespace will be recognised as the identifier and everything afterwards will be considered to be the description.
+
+```
+>UniqueIdentifier Description
+```
+
+InterProScan 5 also supports UniProt (http://www.uniprot.org/help/fasta-headers) and NCBI (http://blast.ncbi.nlm.nih.gov/blastcgihelp.shtml) specific header formats, as getOrf does, such as:
+```
+>gi|129295|sp|P01013|OVAX_CHICK GENE X PROTEIN (OVALBUMIN-RELATED)
+```
+```
+>db|UniqueIdentifier|EntryName ProteinName OS=OrganismName[ GN=GeneName]PE=ProteinExistence SV=SequenceVersion (UniProtKB)
+```
+
+### How can I scan nucleic acid sequences in InterProScan 5?
+
+As an example, run the following command:
+```
+./interproscan.sh -t n -i /path/to/nucleic_acid_sequences.fasta 
+```
+
+### Which output formats are supported?
+
+Supported output formats are GFF3 and XML, which allow you to trace back from the match to the position inside your nucleic acid sequence. Other InterProScan 5 output formats like SVG,HTML and TSV are not available for nucleic acid sequence analysis.
+
+### Redundant sequences and identifiers in your FASTA file
+
+InterProScan 5 is able to handle FASTA file entries with the same sequence, but different identifiers. For instance you have the following 2 sequences in your input file:
+```
+>sequence_1
+ABC
+>sequence_2
+ABC
+```
+InterProScan 5 will condense these into a single sequence with two identifier cross-references:
+```
+<nucleotide-sequence>
+        <sequence md5="e9b174d63adc63bab79c90fdbc8d1670">ABC</sequence>
+        <xref id="sequence_1"/>
+        <xref id="sequence_2"/>
+        <orf strand="SENSE" start="1" end="3">
+...
+```
+in the XML output file and as
+```
+##sequence-region sequence_1|sequence_2 1 3
+sequence_1|sequence_2	provided_by_user	nucleic_acid	1	3
+...
+```
+in the GFF3.
+
+Entries with the same identifier and the same sequence will be merged into one.
+
+Please note: non unique identifiers are not supported. InterProScan 5 will exit (with exit code 0) and will print out a list of all non unique identifiers.
 
 ## Installing a Local InterProScan 5 Lookup Service
 
@@ -679,21 +703,21 @@ mkdir i5_lookup_service
 cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_39.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_39.0.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_39.0.tar.gz5
-# Must return *lookup_service_39.0.tar.gz: OK*
+md5sum -c lookup_service_40.0.tar.gz.md5
+# Must return *lookup_service_40.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_39.0.tar.gz5](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_39.0.tar.gz.md5))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz))
 
 Extract the tarball:
 
 ```
-tar -pxvzf lookup_service_39.0.tar.gz
+tar -pxvzf lookup_service_40.0.tar.gz
 
 # where:
 #     p = preserve the file permissions
@@ -712,13 +736,13 @@ If you are running it on a machine with a desktop interface and just want to tes
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_39.0
+cd lookup_service_40.0
 java -Xmx2000m -jar server-5RC4-jetty-console.war
 ```
 
 After a few seconds delay, a window will open as follows:
 
-![http://interproscan.googlecode.com/svn/trunk/core/precalcmatches/server/screenshots/match_lookup_service-39.0.jpg](http://interproscan.googlecode.com/svn/trunk/core/precalcmatches/server/screenshots/match_lookup_service-39.0.jpg)
+![http://interproscan.googlecode.com/svn/trunk/core/precalcmatches/server/src/main/resources/i5_match_lookup_splash_screen.jpg](http://interproscan.googlecode.com/svn/trunk/core/precalcmatches/server/src/main/resources/i5_match_lookup_splash_screen.jpg)
 
 Set the port number as required and click the "Start" button to start the web service running.
 
@@ -729,7 +753,7 @@ It is most likely that you will want to run the lookup service "headless", i.e. 
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_39.0
+cd lookup_service_40.0
 java -Xmx2000m -jar server-5RC4-jetty-console.war  [--option=value] [--option=value]
 ```
 
@@ -773,10 +797,6 @@ precalculated.match.lookup.service.url=http://lookup:8080
 
 You can also substitute the server name with an IP address if necessary.
 
-
----
-
-
 ## Notes
 
   * For convenience there is a fasta file (`test_proteins.fasta`) provided in the installation folder that you can use for testing, containing three protein sequences that have matches to most of the member databases.  Try analysing its contents using the command line:
@@ -785,3 +805,81 @@ You can also substitute the server name with an IP address if necessary.
 ```
   * You can supply any fasta file containing protein sequences as input to this version of InterProScan.  It is recommended that you limit the number of sequences in the fasta file to a few hundred at most, which may take in the order of 30 minutes or so to analyse.
   * **Superfamily analysis**: InterProScan 5RC4 incorporates Superfamily version 1.75, which uses HMMER version 3, giving a massive speed increase over previous versions of Superfamily.  The version of Superfamily currently used in InterPro is version 1.73, which uses HMMER version 2.  You may therefore notice a difference in the Superfamily matches reported by InterProScan 5, when compared with the InterPro database.
+
+### Running InterProScan 5 on LSF
+
+This documentation should be read in conjunction with the information on the page [Running InterProScan 5](https://code.google.com/p/interproscan/wiki/RC4HowToRun).
+
+Starting with version RC4 it is possible to run InterProScan 5 on [Load Sharing Facility](http://en.wikipedia.org/wiki/Platform_LSF) (LSF).
+
+InterProScan 5RC4 has been tested on Platform LSF 8.0.1.
+
+
+
+### Initial Setup
+
+Before running InterProScan 5 on your LSF cluster, the following configuration **must** be completed correctly for your cluster setup.
+
+Edit the `interproscan.properties` file.
+
+Add or modify the properties below appropriately for your cluster.
+
+Note - you **must** set the 'QUEUE\_NAME' correctly for your LSF cluster.
+
+If you are in any doubt about any of these settings, you should consult the systems administrator who maintains your cluster.
+
+```
+#Java Virtual Machine (JVM) maximum idle time for workers.
+#Default is 600 seconds, if not specified. When reached the worker will shutdown.
+jvm.maximum.idle.time.seconds=600
+
+#JVM maximum life time for workers.
+#Default is 7200 seconds, if not specified. After this period has passed the worker will shutdown unless it is busy.
+jvm.maximum.life.seconds=7200
+
+#Maximum number of jobs per clusterRunId. Default is 3000.
+grid.jobs.limit=3000
+
+#commands to start new jvms
+worker.command=java -Xms32m -Xmx1024m -jar interproscan-5.jar
+worker.high.memory.command=java -Xms32m -Xmx2048m -jar interproscan-5.jar
+
+#LSF bsub commands
+#The following 2 bsub commands are used by workers to spawn normal or high memory workers
+grid.lsf.worker.command=bsub -q QUEUE_NAME -M 2048 -J i5t2worker
+grid.lsf.worker.high.memory.command=bsub -q QUEUE_NAME -M 4096 -J i5t2hmworker
+#The following 2 bsub commands are used by the master to spawn normal or high memory workers
+grid.lsf.master.command=bsub -q QUEUE_NAME -M 2048 -J i5t1worker
+grid.lsf.master.high.memory.command=bsub -q QUEUE_NAME -M 4096 -J i5t1hmworker
+
+
+```
+
+### Example Usage on an LSF cluster
+
+To enable InterProScan 5 to "farm out" analysis components on LSF, it is necessary to run the `interproscan.sh` script with the `-mode distributed_master` switch.  This turns on the ability for the "master" to create child "worker" processes on the cluster that are able to take anlaysis steps from the master and run them remotely.
+
+As an example:
+
+```
+./interproscan.sh -mode distributed_master -clusterrunid <uniqueName>  -i /path/to/sequences.fasta -b /path/to/output_file
+```
+
+**Please note**, in cases the master dies unexpectedly you might still see workers running, but they will shutdown as soon as they reached their maximum idle time.
+
+### clusterrunid
+
+`--clusterrunid` (alias `-crid`) is a **mandatory** option that takes an argument.
+
+The LSF **bsub** command passed the value to the LSF project option **-P**.  This can be used for monitoring your distributed jobs within a single run.
+
+In cluster mode InterProScan 5 spawns new "worker" Java processes according to the volume of analysis that needs to be performed.
+
+# Open issues in InterProScan 5 RC4
+
+We are aware of the following problems in RC4 which will be fixed in the following release.
+
+### 1. Unsupported FASTA header (defline) identifiers
+
+Identifiers which includes periods (.) followed by a number are treated as identifier and version number. Some formats include periods as part of the identifier, which is not interpreted correctly by RC4.
+

@@ -8,4 +8,4 @@ Version 5 of InterProScan is being developed with the aim of delivering an open,
   * Ensuring that InterProScan can be fitted into a wider third-party pipeline, perhaps being run as a stand-alone process called from the command line.
 
   * [Home](http://code.google.com/p/interproscan)
-  * [Implementation](Implementation)
+  * [Implementation](Implementation.md)

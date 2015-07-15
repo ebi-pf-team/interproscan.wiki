@@ -142,7 +142,7 @@ InterProScan 5 should run through properly without any warnings and it will crea
 
 InterProScan is a computationally expensive program, sometimes taking a couple of minutes to characterise a single sequence.  It calculates matches to InterPro signatures based purely on the amino acid sequence that is submitted to it.  Therefore, 2 identical amino acid sequences will produce identical outputs (although if the sequences differ by just one residue, the outputs may or may not be the same).  We can take advantage of this feature, and increase the speed of InterProScan, by pre-calculating matches for sequences already found in UniProtKB.  When a sequence is submitted to it, InterProScan calculates an MD5 checksum for the amino acid sequence and then uses that checksum to check the [pre-calculated lookup service](https://code.google.com/p/interproscan/wiki/PrecalculatedMatchLookup) to see whether it has already been encountered.  If it has, the pre-calculated results are returned to the user; if not, the InterProScan search algorithms are run against the sequence.
 
-By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service) below
+By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service.md) below
 
 #### -appl / --applications _application\_name_ (optional)
 
@@ -163,7 +163,7 @@ or you can use a single **-appl** option with a comma-separated list of analyses
 ./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta
 ```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
 
 #### -i / --fasta _sequence\_file_
 
@@ -256,7 +256,7 @@ The InterPro team would like to thank the developers and maintainers of all of t
 
 ### Output Format
 
-You will find the new 'Output formats' section [here](InterProScan5OutputFormats)
+You will find the new 'Output formats' section [here](InterProScan5OutputFormats.md)
 
 
 ---
@@ -287,4 +287,4 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 **`*`(To comment the line out, add a # to the start of the line.)**
 
 ### Running InterProScan 5 on an LSF/SGE Cluster
-Please see [InterProScan5ClusterMode](InterProScan5ClusterMode)
+Please see [InterProScan5ClusterMode](InterProScan5ClusterMode.md)

@@ -8,7 +8,7 @@ This documentation could be seen as a reference point for runtime, but also on h
 
 ### Which version of InterProScan 5 (I5) was used for this run?
 
-[5.7-48](Interproscan5_7_48_ReleaseNotes)
+[5.7-48](Interproscan5_7_48_ReleaseNotes.md)
 
 ### How was the set of input sequences assembled for this run?
 
@@ -43,7 +43,7 @@ thinmaster.number.of.embedded.workers=5
 thinmaster.maxnumber.of.embedded.workers=5
 ```
 
-The full setting file can be found [here](LsfClusterModeSetupForBenchmark).
+The full setting file can be found [here](LsfClusterModeSetupForBenchmark.md).
 
 
 ### On which cluster/farm did we run I5?

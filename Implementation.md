@@ -13,4 +13,4 @@ More documentation of JMS, with details of the I5 architecture can be found in t
 <img src='http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/documentation/i5_jms_architecture.jpg' width='800px' />
 
   * [Home](http://code.google.com/p/interproscan)
-  * [Requirements](Requirements)
+  * [Requirements](Requirements.md)

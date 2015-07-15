@@ -23,9 +23,9 @@ InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/softwar
   * New output formats: "IMPACT" XML format and GFF3.0
   * Improved graphical (HTML and SVG) representations of the protein matches
 
-InterProScan 4.8 is no longer supported or updated. For more details on how to migrate to InterProScan 5 see the [migration page](MigratingInterProScanVersions).
+InterProScan 4.8 is no longer supported or updated. For more details on how to migrate to InterProScan 5 see the [migration page](MigratingInterProScanVersions.md).
 
 #### LSF Cluster users
 
 Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster.
-Full details of this can be found in [Running in Cluster Mode](ClusterMode)
+Full details of this can be found in [Running in Cluster Mode](ClusterMode.md)

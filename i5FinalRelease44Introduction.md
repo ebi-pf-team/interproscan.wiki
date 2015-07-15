@@ -49,4 +49,4 @@ InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/softwar
 #### LSF Cluster users
 
 Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster.
-Full details of this can be found in [Running in Cluster Mode](InterProScan5ClusterMode)
+Full details of this can be found in [Running in Cluster Mode](InterProScan5ClusterMode.md)

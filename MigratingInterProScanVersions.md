@@ -21,7 +21,7 @@ All other options are unchanged in behaviour
 
 ## Output format changes
 
-Whilst there are some new [output formats](InterProScan5OutputFormats) in InterProScan 5, some of the older v4 formats have either been modified or have been discontinued.  These are summarised below:
+Whilst there are some new [output formats](InterProScan5OutputFormats.md) in InterProScan 5, some of the older v4 formats have either been modified or have been discontinued.  These are summarised below:
 
 | **v4** | **v5** | **Description** |
 |:-------|:-------|:----------------|
@@ -34,7 +34,7 @@ Whilst there are some new [output formats](InterProScan5OutputFormats) in InterP
 |        | tsv    | Tab-separated format.  This is subtley different to raw format, as it has MD5 instead of CRC64 and only displays GO terms in a pipe-delimited column.  It also contains an additional column for pathway information, if that was requested |
 |        | gff3   | GFF3 format, new to v5 |
 
-Note that from 5RC7 onwards, some of the v4 formats can be obtained by running InterProScan in "convert" mode.  [See the documentation](InterProScan5ConvertMode) for more details.
+Note that from 5RC7 onwards, some of the v4 formats can be obtained by running InterProScan in "convert" mode.  [See the documentation](InterProScan5ConvertMode.md) for more details.
 
 ## Examples
 
@@ -44,5 +44,4 @@ Note that from 5RC7 onwards, some of the v4 formats can be obtained by running I
 ```
 iprscan -cli -i input.seq -o input.out -appl hmmsmart -appl hmmpanther  -iprlookup -goterms -format raw -nocrc
 ```
-
 
