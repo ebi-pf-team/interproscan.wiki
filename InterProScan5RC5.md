@@ -38,7 +38,7 @@ InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/softwar
 #### LSF Cluster users
 
 Interproscan 5 allows components of the analysis to be farmed out on an LSF cluster.
-Full details of this can be found in [Running on an LSF Cluster](i5RC5_Appendix_A_Cluster_Mode.md)
+Full details of this can be found in [Running on an LSF Cluster](i5RC5_Appendix_A_Cluster_Mode)
 
 ## Installation Requirements
 
@@ -123,9 +123,9 @@ A default Perl installation is sufficient: no third party Perl modules need to b
 
 To have a complete install of the InterProScan 5 software you need to complete the following 3 steps:
 
-  1. [Install the core InterProScan software](i5RC5HowToObtainingACopy#1._Obtaining_the_core_InterProScan_software.md)
-  1. [Install Panther Models](i5RC5HowToObtainingACopy#2._Installing_Panther_Models.md)
-  1. [Install/configure the  Pre-calculated Match Lookup Service](i5RC5HowToObtainingACopy#3._Using_the_Pre-calculated_Match_Lookup_Service.md)
+  1. [Install the core InterProScan software](i5RC5HowToObtainingACopy#1._Obtaining_the_core_InterProScan_software)
+  1. [Install Panther Models](i5RC5HowToObtainingACopy#2._Installing_Panther_Models)
+  1. [Install/configure the  Pre-calculated Match Lookup Service](i5RC5HowToObtainingACopy#3._Using_the_Pre-calculated_Match_Lookup_Service)
 
 ### 1. Obtaining the core InterProScan software
 
@@ -138,10 +138,10 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/interproscan-5-RC5-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/interproscan-5-RC5-32-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/interproscan-5-RC5-32-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC5-32-bit.tar.gz.md5
+md5sum -c interproscan-5-RC5-32-bit.tar.gz5
 # Must return *interproscan-5-RC5-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -155,10 +155,10 @@ md5sum -c interproscan-5-RC5-32-bit.tar.gz.md5
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/interproscan-5-RC5-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/interproscan-5-RC5-64-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/interproscan-5-RC5-64-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC5-64-bit.tar.gz.md5
+md5sum -c interproscan-5-RC5-64-bit.tar.gz5
 # Must return *interproscan-5-RC5-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -204,13 +204,13 @@ Download the latest Panther data files from the FTP site into the `[InterProScan
 cd [InterProScan5 home]/data/
 
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz5
 ```
 
 This is a very large file, (approximately 4.6 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-7.2.tar.gz.md5
+md5sum -c panther-data-7.2.tar.gz5
 # This must return *panther-data-7.2.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -242,7 +242,7 @@ The pre-calculated match lookup web service is able to provide matches to more t
 As this is a web service, your servers will need to have external access to http://www.ebi.ac.uk to use it.
 
 If you are behind a firewall that prevents such access and you are unable to configure access, you could
-  * **either** [download and install the InterProScan 5 lookup service](i5RC5LocalLookupService.md) locally
+  * **either** [download and install the InterProScan 5 lookup service](i5RC5LocalLookupService) locally
   * **or** turn off the use of this service, which means the analysis will run locally without any match lookup
 > > To turn off the use of the service, either use the -dp command line option or edit **interproscan.properties** and add a # to the start of the following line to comment out the line or delete the following line, near the bottom of the file:
 ```
@@ -409,7 +409,7 @@ or you can use a single **-appl** option with a comma-separated list of analyses
 ./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta
 ```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
 
 #### -i / --fasta _sequence\_file_
 
@@ -589,7 +589,7 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 It is important to note that the running version of the Pre-calculated match lookup service will be synchronized with the currently available version of InterProScan 5.  In future we will be providing a downloadable version of the match lookup service that can be installed and run locally so you can run an older version of InterProScan 5 with a matching lookup service.
 
 ### Running InterProScan 5RC5 on an LSF Cluster
-Please see [Appendix A](RC5_Appendix_A_LSF.md)
+Please see [Appendix A](RC5_Appendix_A_LSF)
 
 ## Nucleic acid sequences scan
 
@@ -704,10 +704,10 @@ cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/lookup_service_41.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/lookup_service_41.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC5/lookup_service_41.0.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_41.0.tar.gz.md5
+md5sum -c lookup_service_41.0.tar.gz5
 # Must return *lookup_service_41.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```

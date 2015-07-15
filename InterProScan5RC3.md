@@ -173,10 +173,10 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/interproscan-5-RC3-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/interproscan-5-RC3-32-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/interproscan-5-RC3-32-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC3-32-bit.tar.gz.md5
+md5sum -c interproscan-5-RC3-32-bit.tar.gz5
 # Must return *interproscan-5-RC3-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -190,10 +190,10 @@ md5sum -c interproscan-5-RC3-32-bit.tar.gz.md5
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/interproscan-5-RC3-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/interproscan-5-RC3-64-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/interproscan-5-RC3-64-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC3-64-bit.tar.gz.md5
+md5sum -c interproscan-5-RC3-64-bit.tar.gz5
 # Must return *interproscan-5-RC3-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -239,13 +239,13 @@ Download the latest Panther data files from the FTP site into the `[InterProScan
 cd [InterProScan5 home]/data/
 
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz5
 ```
 
 This is a very large file, (approximately 4.6 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-7.2.tar.gz.md5
+md5sum -c panther-data-7.2.tar.gz5
 # This must return *panther-data-7.2.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -424,7 +424,7 @@ If you wish to specifically run two or more analyses you can include multiple `-
 or you can use a single `-appl` option with a comma-separated list of analyses:
 `./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta`
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
 
 #### -i / --fasta _sequence\_file_
 
@@ -637,15 +637,15 @@ cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_39.0.tar.gz.md5
+md5sum -c lookup_service_39.0.tar.gz5
 # Must return *lookup_service_39.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz.md5](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz.md5))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz5](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC3/lookup_service_39.0.tar.gz.md5))
 
 Extract the tarball:
 

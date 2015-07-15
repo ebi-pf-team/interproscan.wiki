@@ -38,7 +38,7 @@ sudo apt-get install ia32-libs-multiarch
 sudo apt-get install ia32-libs
 ```
 
-If you are still having problems, please see the section [Compiling binaries](CompilingBinaries.md) for instructions on how to compile the various binaries on your own system.
+If you are still having problems, please see the section [Compiling binaries](CompilingBinaries) for instructions on how to compile the various binaries on your own system.
 
 ### 4.Where can I find the XSD of the XML output?
 
@@ -46,7 +46,7 @@ The XML Schema Definition (XSD) is linked under the [Extensible Markup Language 
 
 ### 5.How can I migrate from InterProScan 4 to InterProScan 5?
 
-We created a Wiki page to describe the important changes between v4.x and v5 that will need to be taken into account. You will find it [here](MigratingInterProScanVersions.md).
+We created a Wiki page to describe the important changes between v4.x and v5 that will need to be taken into account. You will find it [here](MigratingInterProScanVersions).
 
 ### 6.Which cluster does InterProScan 5 support?
 

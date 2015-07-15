@@ -25,12 +25,12 @@ This is due to constraints in the various third-party binaries that InterProScan
 
 
 #### New features
-  * [CONVERT mode option](InterProScan5ConvertMode.md) - Ability to convert InterProScan 5 XML into any other output format
+  * [CONVERT mode option](InterProScan5ConvertMode) - Ability to convert InterProScan 5 XML into any other output format
 
 
 #### Changes
   * Generic cluster mode configuration setup (allows easier setup of other clusters then the supported LSF and SGE)
-  * All [output formats](InterProScan5OutputFormats.md) are now also available for nucleic acid sequences (TSV, XML, GFF3, HTML, SVG).
+  * All [output formats](InterProScan5OutputFormats) are now also available for nucleic acid sequences (TSV, XML, GFF3, HTML, SVG).
   * New XML schema target namespace.
 
 ### How is InterProScan 5 different to InterProScan 4?
@@ -45,7 +45,7 @@ InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/softwar
 #### LSF Cluster users
 
 Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster.
-Full details of this can be found in [Running in Cluster Mode](InterProScan5ClusterMode.md)
+Full details of this can be found in [Running in Cluster Mode](InterProScan5ClusterMode)
 
 ## Installation Requirements
 
@@ -130,9 +130,9 @@ A default Perl installation is sufficient: no third party Perl modules need to b
 
 To have a complete install of the InterProScan 5 software you need to complete the following 3 steps:
 
-  1. [Install the core InterProScan software](i5RC7HowToObtainingACopy#1._Obtaining_the_core_InterProScan_software.md)
-  1. [Install Panther Models](i5RC7HowToObtainingACopy#2._Installing_Panther_Models.md)
-  1. [Install/configure the  Pre-calculated Match Lookup Service](i5RC7HowToObtainingACopy#3._Using_the_Pre-calculated_Match_Lookup_Service.md)
+  1. [Install the core InterProScan software](i5RC7HowToObtainingACopy#1._Obtaining_the_core_InterProScan_software)
+  1. [Install Panther Models](i5RC7HowToObtainingACopy#2._Installing_Panther_Models)
+  1. [Install/configure the  Pre-calculated Match Lookup Service](i5RC7HowToObtainingACopy#3._Using_the_Pre-calculated_Match_Lookup_Service)
 
 ### 1. Obtaining the core InterProScan software
 
@@ -145,10 +145,10 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/interproscan-5-RC7-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/interproscan-5-RC7-32-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/interproscan-5-RC7-32-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC7-32-bit.tar.gz.md5
+md5sum -c interproscan-5-RC7-32-bit.tar.gz5
 # Must return *interproscan-5-RC7-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -162,10 +162,10 @@ md5sum -c interproscan-5-RC7-32-bit.tar.gz.md5
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/interproscan-5-RC7-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/interproscan-5-RC7-64-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/interproscan-5-RC7-64-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC7-64-bit.tar.gz.md5
+md5sum -c interproscan-5-RC7-64-bit.tar.gz5
 # Must return *interproscan-5-RC7-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -211,13 +211,13 @@ Download the latest Panther data files from the FTP site into the `[InterProScan
 cd [InterProScan5 home]/data/
 
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz5
 ```
 
 This is a very large file, (approximately 4.6 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-7.2.tar.gz.md5
+md5sum -c panther-data-7.2.tar.gz5
 # This must return *panther-data-7.2.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -249,7 +249,7 @@ The pre-calculated match lookup web service is able to provide matches to more t
 As this is a web service, your servers will need to have external access to http://www.ebi.ac.uk to use it.
 
 If you are behind a firewall that prevents such access and you are unable to configure access, you could
-  * **either** [download and install the InterProScan 5 lookup service](i5RC7LocalLookupService.md) locally
+  * **either** [download and install the InterProScan 5 lookup service](i5RC7LocalLookupService) locally
   * **or** turn off the use of this service, which means the analysis will run locally without any match lookup
 > > To turn off the use of the service, either use the -dp command line option or edit **interproscan.properties** and add a # to the start of the following line to comment out the line or delete the following line, near the bottom of the file:
 ```
@@ -402,7 +402,7 @@ InterProScan 5 should run through properly without any warnings and it will crea
 
 InterProScan is a computationally expensive program, sometimes taking a couple of minutes to characterise a single sequence.  It calculates matches to InterPro signatures based purely on the amino acid sequence that is submitted to it.  Therefore, 2 identical amino acid sequences will produce identical outputs (although if the sequences differ by just one residue, the outputs may or may not be the same).  We can take advantage of this feature, and increase the speed of InterProScan, by pre-calculating matches for sequences already found in UniProtKB.  When a sequence is submitted to it, InterProScan calculates an MD5 checksum for the amino acid sequence and then uses that checksum to check the [pre-calculated lookup service](https://code.google.com/p/interproscan/wiki/PrecalculatedMatchLookup) to see whether it has already been encountered.  If it has, the pre-calculated results are returned to the user; if not, the InterProScan search algorithms are run against the sequence.
 
-By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service.md) below
+By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service) below
 
 #### -appl / --applications _application\_name_ (optional)
 
@@ -423,7 +423,7 @@ or you can use a single **-appl** option with a comma-separated list of analyses
 ./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta
 ```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
 
 #### -i / --fasta _sequence\_file_
 
@@ -516,7 +516,7 @@ The InterPro team would like to thank the developers and maintainers of all of t
 
 ### Output Format
 
-You will find the new 'Output formats' section [here](InterProScan5OutputFormats.md)
+You will find the new 'Output formats' section [here](InterProScan5OutputFormats)
 
 
 ---
@@ -547,7 +547,7 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 **`*`(To comment the line out, add a # to the start of the line.)**
 
 ### Running InterProScan 5 on an LSF/SGE Cluster
-Please see [InterProScan5ClusterMode](InterProScan5ClusterMode.md)
+Please see [InterProScan5ClusterMode](InterProScan5ClusterMode)
 
 # Output Formats
 
@@ -834,10 +834,10 @@ cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/lookup_service_43.1.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/lookup_service_43.1.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC7/lookup_service_43.1.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_43.1.tar.gz.md5
+md5sum -c lookup_service_43.1.tar.gz5
 # Must return *lookup_service_43.1.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -1001,7 +1001,7 @@ grid.worker.submit.high.memory.command=qsub -cwd -V -b y -N i5t2hmworker
 
 We would like to recommend to read the SGE manual (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html) for the different qsub options.
 
-**Note** The SGE cluster mode is a new feature that has not been tested extensively and we would welcome any  [Feedback](InterProScan5Feedback.md) you may have.
+**Note** The SGE cluster mode is a new feature that has not been tested extensively and we would welcome any  [Feedback](InterProScan5Feedback) you may have.
 
 ### Example Usage on an LSF, SGE and other clusters
 

@@ -1,6 +1,6 @@
 ### Running InterProScan 5 on LSF
 
-This page should be read in conjunction with the general page on [How to Run InterProScan 5](RC4HowToRun.md).
+This page should be read in conjunction with the general page on [How to Run InterProScan 5](RC4HowToRun).
 
 Since this version you can run InterProScan 5 on [Load Sharing Facility](http://en.wikipedia.org/wiki/Platform_LSF) (LSF).
 

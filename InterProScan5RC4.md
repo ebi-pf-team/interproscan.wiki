@@ -19,7 +19,7 @@ This is due to constraints in the various third-party binaries that InterProScan
   * Synchronized with InterPro version 40.0
     * PIRSF - updated to version 2.82
   * Fully self-contained SVG output.
-  * LSF cluster functionality (See [Appendix A](RC4_Appendix_A_LSF.md))
+  * LSF cluster functionality (See [Appendix A](RC4_Appendix_A_LSF))
 
 ### Coming soon, in the next release (RC5 - February 2013)
 To coincide with the release of InterPro 41.0.
@@ -37,7 +37,7 @@ InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/softwar
 #### LSF Cluster users
 
 This release candidate includes new functionality to allow components of the analysis to be farmed out on an LSF cluster.
-Full details of this can be found in [Appendix A](RC4_Appendix_A_LSF.md)
+Full details of this can be found in [Appendix A](RC4_Appendix_A_LSF)
 
 ## Providing your Feedback
 
@@ -155,10 +155,10 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-32-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-32-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC4-32-bit.tar.gz.md5
+md5sum -c interproscan-5-RC4-32-bit.tar.gz5
 # Must return *interproscan-5-RC4-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -172,10 +172,10 @@ md5sum -c interproscan-5-RC4-32-bit.tar.gz.md5
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-64-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/interproscan-5-RC4-64-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5-RC4-64-bit.tar.gz.md5
+md5sum -c interproscan-5-RC4-64-bit.tar.gz5
 # Must return *interproscan-5-RC4-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -221,13 +221,13 @@ Download the latest Panther data files from the FTP site into the `[InterProScan
 cd [InterProScan5 home]/data/
 
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-7.2.tar.gz5
 ```
 
 This is a very large file, (approximately 4.6 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-7.2.tar.gz.md5
+md5sum -c panther-data-7.2.tar.gz5
 # This must return *panther-data-7.2.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -408,7 +408,7 @@ or you can use a single **-appl** option with a comma-separated list of analyses
 ./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta
 ```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
 
 #### -i / --fasta _sequence\_file_
 
@@ -569,7 +569,7 @@ There is a second way of changing temporary/working directory beyond the -T opti
 temporary.file.directory=temp/[UNIQUE]
 ```
 
-**NOTE**: Leave **/[UNIQUE](UNIQUE.md)** on the end - this is replaced with a timestamped / unique directory for each run.  This directory is cleaned up and deleted at the end of each run of InterProScan 5.
+**NOTE**: Leave **/[UNIQUE](UNIQUE)** on the end - this is replaced with a timestamped / unique directory for each run.  This directory is cleaned up and deleted at the end of each run of InterProScan 5.
 
 #### Using the Pre-calculated Match Lookup Service
 
@@ -588,7 +588,7 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 It is important to note that the running version of the Pre-calculated match lookup service will be synchronized with the currently available version of InterProScan 5.  In future we will be providing a downloadable version of the match lookup service that can be installed and run locally so you can run an older version of InterProScan 5 with a matching lookup service.
 
 ### Running InterProScan 5RC4 on an LSF Cluster
-Please see [Appendix A](RC4_Appendix_A_LSF.md)
+Please see [Appendix A](RC4_Appendix_A_LSF)
 
 ## Nucleic acid sequences scan
 
@@ -704,10 +704,10 @@ cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5RC4/lookup_service_40.0.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_40.0.tar.gz.md5
+md5sum -c lookup_service_40.0.tar.gz5
 # Must return *lookup_service_40.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```

@@ -76,7 +76,7 @@ grid.worker.submit.high.memory.command=qsub -cwd -V -b y -N i5t2hmworker
 
 We would like to recommend to read the SGE manual (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html) for the different qsub options.
 
-**Note** The SGE cluster mode is a new feature that has not been tested extensively and we would welcome any [feedback](Feedback.md) you may have.
+**Note** The SGE cluster mode is a new feature that has not been tested extensively and we would welcome any [feedback](Feedback) you may have.
 
 ##### Other clusters
 For other clusters, change the submission property grid.master.submit.command to suit your cluster requirements.
@@ -128,4 +128,4 @@ In cluster mode InterProScan 5 spawns new "worker" Java processes according to t
 
 ### Related issues
 
-[Known Issues](i5_2_45_KnownIssues.md)
+[Known Issues](i5_2_45_KnownIssues)

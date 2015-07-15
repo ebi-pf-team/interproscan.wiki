@@ -4,7 +4,7 @@
 
 InterProScan 5 provides a general solution for running analysis pipelines across sets of protein sequences.  The different member databases in the InterPro Consortium use a variety of different algorithms and post processing steps to complete their analyses, each of which requires specific implementation.  This document describes the steps that a developer should follow to implement a new analysis.
 
-Please refer to the separate WIKI page [Creating and Deleting Temporary Files](CreatingDeletingTemporaryFiles.md) for more details on handling files in your implementation.
+Please refer to the separate WIKI page [Creating and Deleting Temporary Files](CreatingDeletingTemporaryFiles) for more details on handling files in your implementation.
 
 # Loading Signatures / Models
 

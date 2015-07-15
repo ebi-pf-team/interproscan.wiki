@@ -149,7 +149,7 @@ This distribution of InterProScan 5 provides a set of protein test sequences, wh
 
 InterProScan 5 should run through properly without any warnings and it will create a TSV output file containing several member database matches, including Gene3d, PIRSF etc.
 
-The member database binaries supplied with InterProScan 5 should run on most Linux systems, however if they don't work on a particular system then see the FAQ page,[what should I do if one of the binaries included with InterProScan 5 does not work on my system?](FAQ#3.What_should_I_do_if_one_of_the_binaries_included_with_InterProScan_5_does_not_work_on_my_system?.md).
+The member database binaries supplied with InterProScan 5 should run on most Linux systems, however if they don't work on a particular system then see the FAQ page,[what should I do if one of the binaries included with InterProScan 5 does not work on my system?](FAQ#3.What_should_I_do_if_one_of_the_binaries_included_with_InterProScan_5_does_not_work_on_my_system?).
 
 ### Command-line options
 
@@ -157,7 +157,7 @@ The member database binaries supplied with InterProScan 5 should run on most Lin
 
 InterProScan is a computationally expensive program, sometimes taking a couple of minutes to characterise a single sequence.  It calculates matches to InterPro signatures based purely on the amino acid sequence that is submitted to it.  Therefore, 2 identical amino acid sequences will produce identical outputs (although if the sequences differ by just one residue, the outputs may or may not be the same).  We can take advantage of this feature, and increase the speed of InterProScan, by pre-calculating matches for sequences already found in UniProtKB.  When a sequence is submitted to it, InterProScan calculates an MD5 checksum for the amino acid sequence and then uses that checksum to check the [pre-calculated lookup service](https://code.google.com/p/interproscan/wiki/PrecalculatedMatchLookup) to see whether it has already been encountered.  If it has, the pre-calculated results are returned to the user; if not, the InterProScan search algorithms are run against the sequence.
 
-By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service.md) below
+By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service) below
 
 #### -appl / --applications _application\_name_ (optional)
 
@@ -178,7 +178,7 @@ or you can use a single **-appl** option with a comma-separated list of analyses
 ./interproscan.sh -appl Pfam,PRINTS -i /path/to/sequences.fasta
 ```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
 
 #### -i / --fasta _sequence\_file_
 
@@ -277,7 +277,7 @@ The InterPro team would like to thank the developers and maintainers of all of t
 
 ### Output Format
 
-You will find the new 'Output formats' section [here](OutputFormats.md)
+You will find the new 'Output formats' section [here](OutputFormats)
 
 
 ---
@@ -297,7 +297,7 @@ temporary.file.directory=temp/[UNIQUE]
 
 #### Configuring the Pre-calculated Match Lookup Service
 
-As this is a web service, your servers will need to have external access to http://www.ebi.ac.uk to use it.  If you are behind a firewall that prevents such access and you are unable to configure access, you can either turn off use of this service or download a copy and run a [local match lookup service](LocalLookupService.md).
+As this is a web service, your servers will need to have external access to http://www.ebi.ac.uk to use it.  If you are behind a firewall that prevents such access and you are unable to configure access, you can either turn off use of this service or download a copy and run a [local match lookup service](LocalLookupService).
 
 To turn off use of the service, either use the -dp command line option, or edit **interproscan.properties** and comment out`*` or delete the following line, near the bottom of the file:
 
@@ -308,4 +308,4 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 **`*`(To comment the line out, add a # to the start of the line.)**
 
 ### Running InterProScan 5 on an LSF/SGE Cluster
-Please see [ClusterMode](ClusterMode.md)
+Please see [ClusterMode](ClusterMode)

@@ -336,7 +336,7 @@ If you wish to specifically run two or more analyses you can include multiple `-
 or you can use a single `-appl` option with a comma-separated list of analyses:
 `./interproscan.sh -appl PfamA,PRINTS -i /path/to/sequences.fasta`
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses.md)"
+A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
 
 #### -i / --fasta _sequence\_file_
 

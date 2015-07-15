@@ -63,10 +63,10 @@ grid.jobs.limit=512<br>
 ##<br>
 ## Temporary files and directory<br>
 ##<br>
-# The text <a href='UNIQUE.md'>UNIQUE</a>, if present, will be replaced by a value unique to your running instance<br>
+# The text <a href='UNIQUE'>UNIQUE</a>, if present, will be replaced by a value unique to your running instance<br>
 <br>
 # Temporary files used by the analyses will be placed in directories here:<br>
-temporary.file.directory.suffix=<a href='UNIQUE.md'>UNIQUE</a>
+temporary.file.directory.suffix=<a href='UNIQUE'>UNIQUE</a>
 temporary.file.directory=temp/${temporary.file.directory.suffix}<br>
 <br>
 ##<br>

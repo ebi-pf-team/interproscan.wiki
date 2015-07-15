@@ -72,7 +72,7 @@ grid.worker.submit.high.memory.command=qsub -cwd -V -b y -N i5t2hmworker
 
 We would like to recommend to read the SGE manual (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html) for the different qsub options.
 
-**Note** The SGE cluster mode is a new feature that has not been tested extensively and we would welcome any  [Feedback](InterProScan5Feedback.md) you may have.
+**Note** The SGE cluster mode is a new feature that has not been tested extensively and we would welcome any  [Feedback](InterProScan5Feedback) you may have.
 
 ### Example Usage on an LSF, SGE and other clusters
 
