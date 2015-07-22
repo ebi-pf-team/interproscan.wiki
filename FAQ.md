@@ -59,7 +59,7 @@ InterProScan 5 contains the same versions of blastall as used by the member data
 
 ### 8.Did you know that Galaxy has a wrapper for InterProScan 5?
 
-You want to add InterProScan (I5) to your [Galaxy](http://galaxyproject.org/) analysis pipeline. Please find the wrapper for InterProScan 5 on [GitHub](https://github.com/bgruening/galaxytools/tree/master/iprscan5).
+You want to add InterProScan (I5) to your [Galaxy](http://galaxyproject.org/) analysis pipeline. Please find the wrapper for InterProScan 5 on [GitHub](https://github.com/peterjc/bgruening_galaxytools/tree/master/iprscan5).
 
 Using I5 with Galaxy, the cluster integration is done via Galaxy, which means you cannot use I5's inbuilt CLUSTER mode.
 
