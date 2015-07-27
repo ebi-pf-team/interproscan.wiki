@@ -103,7 +103,7 @@ binary.blastall.2.2.6.path=
 If no suitable binary is available for your system at [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/2.2.6/](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/2.2.6/) then you can try to compile the source code yourself on your system. The source can be found in the corresponding version of the NCBI toolkit at
 [ftp://ftp.ncbi.nlm.nih.gov/toolbox/ncbi_tools/old/20030421/](ftp://ftp.ncbi.nlm.nih.gov/toolbox/ncbi_tools/old/20030421/)
 
-If you are curious about why InterProScan 5 uses two different versions of the blastall binary, please see the [FAQ](https://code.google.com/p/interproscan/wiki/FAQ#7.Why_does_InterProScan_5_use_blastall_2.2.6_and_2.2.19?).
+If you are curious about why InterProScan 5 uses two different versions of the blastall binary, please see the [FAQ](FAQ).
 
 ## EMBOSS getorf
 
