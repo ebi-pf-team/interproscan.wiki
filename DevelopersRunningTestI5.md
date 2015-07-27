@@ -191,8 +191,7 @@ Run the interproscan-debug.sh shell script.
 
 ## Obtaining / Building / Running I5 HTML output
 
-  * If you haven't already, check out the latest build of InterProScan core from Subversion http://code.google.com/p/interproscan/source/browse/?#svn%2Ftrunk%2Fcore%253Fstate%253Dclosed
-  * See [How to checkout from Subversion](http://code.google.com/p/interproscan/source/checkout)
+  * Checkout or download the latest release of I5 as above (Details - Obtaining / Building I5)
   * cd into the core directory, where the master pom.xml file (Maven build file) is located.
   * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for I5.
   * Then cd into the web directory and run `mvn clean install jetty:run-war`
