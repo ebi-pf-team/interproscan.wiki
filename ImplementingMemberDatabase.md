@@ -18,7 +18,7 @@ Example implementations to get an idea of what the parser should be doing includ
   * [uk.ac.ebi.interpro.scan.io.gene3d.Model2SfReader](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/gene3d/Model2SfReader.java)
   * [uk.ac.ebi.interpro.scan.io.model.HmmerModelParser](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/model/HmmerModelParser.java)
 
-Once you have implemented your `ModelFileParser` and all your junit tests are working nicely ;-), you should update the Spring configuration file in the **jms-implementation** module [core/jms-implementation/src/main/resources/spring/installer/installer-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/installer/installer-context.xml).  You will need to add a bean definition for your new `ModelFileParser` and add it to the list of parsers in the `installer` bean definition near the top of the file.
+Once you have implemented your `ModelFileParser` and all your junit tests are working nicely ;-), you should update the Spring configuration file in the **jms-implementation** module [core/jms-implementation/src/main/resources/spring/installer/installer-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/installer/installer-context.xml).  You will need to add a bean definition for your new `ModelFileParser` and add it to the list of parsers in the `installer` bean definition near the top of the file.
 
 # Creating and Committing Dependencies for the Member Database
 
@@ -44,7 +44,7 @@ All analyses in InterProScan 5 are defined using a Spring XML configuration file
 
 An easy way to start is to copy one of these files as a template to base your new analysis on.
 
-**Note** that once your "Job XML" file is complete, it needs to be imported and referenced in the [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml) file. (The import should be added at the top, with a reference added in the "jobs" bean).
+**Note** that once your "Job XML" file is complete, it needs to be imported and referenced in the [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml) file. (The import should be added at the top, with a reference added in the "jobs" bean).
 
 ## Example Job XML File: Pfam A Analysis
 
@@ -379,14 +379,14 @@ To unit test the XML Output:
 Add unit test class to the [core/model/src/test/java/uk/ac/ebi/interpro/scan/model](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/java/uk/ac/ebi/interpro/scan/model) package.
 
 2.
-Update the [SignatureLibraryReleaseTest-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/SignatureLibraryReleaseTest-context.xml) and [MatchesHolderTest-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/MatchesHolderTest-context.xml) files.
+Update the [SignatureLibraryReleaseTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/SignatureLibraryReleaseTest-context.xml) and [MatchesHolderTest-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/MatchesHolderTest-context.xml) files.
 
 # Final integration steps
 
 ## Example of how to integrate new model classes to I5
 
 1.
-Add new implemented model entity classes (in general 3 lines of code) to all persistence units you find within all the different sub modules (for instance file [core/jms-implementation/src/main/resources/persistence.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/persistence.xml)). There are at least 8 files call persistence.xml you have to edit. At the moment there is no other way to avoid this duplication of code. Also **Note** this have to be **done before** creating new signature database!
+Add new implemented model entity classes (in general 3 lines of code) to all persistence units you find within all the different sub modules (for instance file [core/jms-implementation/src/main/resources/persistence.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/persistence.xml)). There are at least 8 files call persistence.xml you have to edit. At the moment there is no other way to avoid this duplication of code. Also **Note** this have to be **done before** creating new signature database!
 
 The 3 lines should look like this:
 ```
@@ -404,7 +404,7 @@ Create a new H2 template database for I5 (includes testing) and commit the new v
 ## Things to do before running I5 against the new member database
 
 1.
-Add a reference of the new member database job file to [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml).<br>
+Add a reference of the new member database job file to [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml).<br>
 See also <a href='http://code.google.com/p/interproscan/wiki/ImplementingMemberDatabase#Creating_a_Job_XML_File_and_Implementing_the_Steps'>Creating a Job XML File and Implementing the Steps</a>
 
 Additionally do not forget to import the resource of the context file (exemplary for PANTHER):<br>
