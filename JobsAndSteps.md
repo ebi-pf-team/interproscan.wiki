@@ -20,4 +20,4 @@ The main actors in this process are illustrated in this diagram:
 
 The following diagram illustrates how the dependencies between Steps work.
 
-![http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/documentation/example_step_dependencies.png](http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/documentation/example_step_dependencies.png)
+![example step dependencies](example_step_dependencies.png)
