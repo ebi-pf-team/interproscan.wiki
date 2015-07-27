@@ -808,7 +808,7 @@ You can also substitute the server name with an IP address if necessary.
 
 ### Running InterProScan 5 on LSF
 
-This documentation should be read in conjunction with the information on the page [Running InterProScan 5](https://code.google.com/p/interproscan/wiki/RC4HowToRun).
+This documentation should be read in conjunction with the section on this page "Running InterProScan 5".
 
 Starting with version RC4 it is possible to run InterProScan 5 on [Load Sharing Facility](http://en.wikipedia.org/wiki/Platform_LSF) (LSF).
 
