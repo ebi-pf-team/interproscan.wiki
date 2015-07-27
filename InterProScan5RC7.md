@@ -713,7 +713,7 @@ tar -xvzf base_output_file_name.html(svg).tar.gz
 You can then open the unzipped HTML/SVG files in any browser or image viewer (for SVG).
 
 ### Example Output
-<img src='http://interproscan.googlecode.com/files/P51587.svg.png' alt='SVG example output' />
+![SVG example output](P51587.svg.png)
 
 ## Nucleic acid sequences scan
 
