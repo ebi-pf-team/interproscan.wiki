@@ -4,7 +4,7 @@ _Credits_: The workflow / pipeline mechanism in I5 borrows some concepts and ter
 
 The main actors in this process are illustrated in this diagram:
 
-![http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/documentation/jobs_steps.png](jobs_steps.png)
+![jobs_steps.png](jobs_steps.png)
 
   * [Jobs](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Jobs.java) – the full set of workflows defined by the system
   * [Job](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Job.java) – a single workflow (e.g. an analysis)
