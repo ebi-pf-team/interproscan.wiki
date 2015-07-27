@@ -42,7 +42,7 @@ If you are still having problems, please see the section [Compiling binaries](Co
 
 ### 4.Where can I find the XSD of the XML output?
 
-The XML Schema Definition (XSD) is linked under the [Extensible Markup Language (XML)](http://code.google.com/p/interproscan/wiki/InterProScan5OutputFormats) section.
+The XML Schema Definition (XSD) is linked under the Extensible Markup Language (XML) section of the [InterProScan5OutputFormats](InterProScan5OutputFormats) page.
 
 ### 5.How can I migrate from InterProScan 4 to InterProScan 5?
 
@@ -51,11 +51,11 @@ We created a Wiki page to describe the important changes between v4.x and v5 tha
 ### 6.Which cluster does InterProScan 5 support?
 
 In theory InterProScan 5 is written flexible enough to run on any cluster platform and not only on LSF and SGE. But LSF and SGE are the only platforms we can test here at the EBI. We had feedback from users who run it successfully on a PBS cluster.
-For further info on how to configure your cluster version please follow the documentation [here](http://code.google.com/p/interproscan/wiki/InterProScan5ClusterMode).
+For further info on how to configure your cluster version please follow the [documentation](InterProScan5ClusterMode).
 
 ### 7.Why does InterProScan 5 use blastall 2.2.6 and 2.2.19?
 
-InterProScan 5 contains the same versions of blastall as used by the member database analyses, so that the output results returned are as the member database intended. The PIRSF and Panther analyses use blastall 2.2.6, ProDom uses 2.2.19. There is a small chance that using different versions of blastall will have a slight effect on the output results. If you are having problems running the provided versions of blastall on your system, please follow these [instructions](http://code.google.com/p/interproscan/wiki/CompilingBinaries).
+InterProScan 5 contains the same versions of blastall as used by the member database analyses, so that the output results returned are as the member database intended. The PIRSF and Panther analyses use blastall 2.2.6, ProDom uses 2.2.19. There is a small chance that using different versions of blastall will have a slight effect on the output results. If you are having problems running the provided versions of blastall on your system, please follow these [instructions](CompilingBinaries).
 
 ### 8.Did you know that Galaxy has a wrapper for InterProScan 5?
 
@@ -76,7 +76,7 @@ Galaxy tools and workflows for sequence analysis with applications in molecular 
 
 ### 9.I get Java errors on running InterProScan 5
 
-If a simple test of InterProScan 5 fails please check your installed version of Java is suitable, see [installation requirements](http://code.google.com/p/interproscan/wiki/InstallationRequirements) for more details.
+If a simple test of InterProScan 5 fails please check your installed version of Java is suitable, see [installation requirements](InstallationRequirements) for more details.
 
 ### 10.How to analyse a huge amount of protein sequences (>3000)?
 The following guidance I would say is good practice, when you use InterProScan 5 to annotate large sequence sets.
