@@ -12,11 +12,11 @@ For each member database, the Signatures provided must be loaded into the InterP
 
 In general, the code to parse the member database signatures should be located in the **IO** module.
 
-If a suitable parser does not already exist, **implement** a [uk.ac.ebi.interpro.scan.io.ModelFileParser](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/ModelFileParser.java).  There is an abstract implementation of `ModelFileParser` that you may find convenient to extend instead: [uk.ac.ebi.interpro.scan.io.AbstractModelFileParser](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/AbstractModelFileParser.java).
+If a suitable parser does not already exist, **implement** a [uk.ac.ebi.interpro.scan.io.ModelFileParser](https://github.com/ebi-pf-team/interproscan/tree/master/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/ModelFileParser.java).  There is an abstract implementation of `ModelFileParser` that you may find convenient to extend instead: [uk.ac.ebi.interpro.scan.io.AbstractModelFileParser](https://github.com/ebi-pf-team/interproscan/tree/master/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/AbstractModelFileParser.java).
 
 Example implementations to get an idea of what the parser should be doing include:
-  * [uk.ac.ebi.interpro.scan.io.gene3d.Model2SfReader](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/gene3d/Model2SfReader.java)
-  * [uk.ac.ebi.interpro.scan.io.model.HmmerModelParser](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/model/HmmerModelParser.java)
+  * [uk.ac.ebi.interpro.scan.io.gene3d.Model2SfReader](https://github.com/ebi-pf-team/interproscan/tree/master/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/gene3d/Model2SfReader.java)
+  * [uk.ac.ebi.interpro.scan.io.model.HmmerModelParser](https://github.com/ebi-pf-team/interproscan/tree/master/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/model/HmmerModelParser.java)
 
 Once you have implemented your `ModelFileParser` and all your junit tests are working nicely ;-), you should update the Spring configuration file in the **jms-implementation** module [core/jms-implementation/src/main/resources/spring/installer/installer-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/installer/installer-context.xml).  You will need to add a bean definition for your new `ModelFileParser` and add it to the list of parsers in the `installer` bean definition near the top of the file.
 
@@ -51,7 +51,7 @@ An easy way to start is to copy one of these files as a template to base your ne
 The following XML code snippets are taken from [core/jms-implementation/src/main/resources/spring/jobs/jobPfamA-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/jobs/jobPfamA-context.xml)
 
 ### Job Bean
-Every Job XML file has one bean that configures a [uk.ac.ebi.interpro.scan.management.model.Job](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Job.java) object:
+Every Job XML file has one bean that configures a [uk.ac.ebi.interpro.scan.management.model.Job](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Job.java) object:
 
 ```
     <bean id="jobPfamA" class="uk.ac.ebi.interpro.scan.management.model.Job">
@@ -99,19 +99,19 @@ It is recommended (but not essential) to define an _abstract_ "Step" bean that a
 
 ### Step Implementation: The `Step` class
 
-In the **management** module, all Steps are defined by developing a class that extends the abstract [uk.ac.ebi.interpro.scan.management.model.Step](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Step.java) class.
+In the **management** module, all Steps are defined by developing a class that extends the abstract [uk.ac.ebi.interpro.scan.management.model.Step](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Step.java) class.
 
 Concrete extensions to `Step` must provide an implementation of the `public abstract void execute(StepInstance stepInstance, String temporaryFileDirectory);` method, in which the work to be performed by the `Step` is defined.
 
 `Step.execute` implementations can perform pretty much any activity, similar to implementations of the `java.lang.Runnable.run()` method.  A few convenience methods are provided that are described further in the examples below.
 
-If you examine the  [Step](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Step.java) abstract class further, you will see that it also provides methods to set dependencies of the `Step` (other `Step`s that must be completed first), to set a description, to set a reference to the Job instance of which the `Step` is a part (mandatory) and more.  All of these parameters are set using the Spring configuration.
+If you examine the  [Step](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Step.java) abstract class further, you will see that it also provides methods to set dependencies of the `Step` (other `Step`s that must be completed first), to set a description, to set a reference to the Job instance of which the `Step` is a part (mandatory) and more.  All of these parameters are set using the Spring configuration.
 
 Implementations of `Step` can provide any additional parameters that they require, which can be injected in the Spring Job XML configuration.
 
 ### Example Step Implementation: WriteFastaFileStep
 
-For pretty much any analysis implementation, the first `Step` you are likely to configure is the [uk.ac.ebi.interpro.scan.management.model.implementations.WriteFastaFileStep](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/WriteFastaFileStep.java)
+For pretty much any analysis implementation, the first `Step` you are likely to configure is the [uk.ac.ebi.interpro.scan.management.model.implementations.WriteFastaFileStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/WriteFastaFileStep.java)
 
 In the Pfam A analysis example, this `Step` implementation is configured as follows:
 
@@ -152,7 +152,7 @@ The `WriteFastaFileStep.execute` implementation (plus a couple of fields upon wh
     }
 ```
 
-This code snippet illustrates the use of a utility method that is available on the [uk.ac.ebi.interpro.scan.management.model.StepInstance](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/StepInstance.java) class:
+This code snippet illustrates the use of a utility method that is available on the [uk.ac.ebi.interpro.scan.management.model.StepInstance](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/StepInstance.java) class:
 
 `StepInstance.buildFullyQualifiedFilePath()`
 
@@ -160,11 +160,11 @@ This method is used to build the path for a file based upon a template, ensuring
 
 Also illustrated are the `StepInstance` methods `StepInstance.getBottomProtein` and `StepInstance.getTopProtein` that are called to get the range of proteins that are being processed in any particular instance of the Step.
 
-Two other classes are used in this execution, from the **business** module, a [uk.ac.ebi.interpro.scan.business.sequence.fasta.WriteFastaFile](http://code.google.com/p/interproscan/source/browse/trunk/core/business/src/main/java/uk/ac/ebi/interpro/scan/business/sequence/fasta/WriteFastaFile.java) object which is responsible for writing out a FASTA file and from the **persistence** module a [uk.ac.ebi.interpro.scan.persistence.ProteinDAO](http://code.google.com/p/interproscan/source/browse/trunk/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/ProteinDAO.java) object to allow retrieval of Protein objects from the database.
+Two other classes are used in this execution, from the **business** module, a [uk.ac.ebi.interpro.scan.business.sequence.fasta.FastaFileWriter](https://github.com/ebi-pf-team/interproscan/tree/master/core/business/src/main/java/uk/ac/ebi/interpro/scan/business/sequence/fasta/FastaFileWriter.java) object which is responsible for writing out a FASTA file and from the **persistence** module a [uk.ac.ebi.interpro.scan.persistence.ProteinDAO](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/ProteinDAO.java) object to allow retrieval of Protein objects from the database.
 
 ### Example Step Implementation: RunHmmer3Step
 
-In common with most analyses, Pfam involves running a binary, in this case HMMER3.  Various classes have been developed to support running binaries.  As this type of Step is so common, an abstract Step [uk.ac.ebi.interpro.scan.management.model.implementations.RunBinaryStep](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/RunBinaryStep.java) for running binaries has been developed that can be extended easily for specific cases.
+In common with most analyses, Pfam involves running a binary, in this case HMMER3.  Various classes have been developed to support running binaries.  As this type of Step is so common, an abstract Step [uk.ac.ebi.interpro.scan.management.model.implementations.RunBinaryStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/RunBinaryStep.java) for running binaries has been developed that can be extended easily for specific cases.
 
 The `RunBinaryStep` class implements the `execute()` method, which calls an abstract method:
 
@@ -218,7 +218,7 @@ This is not required for HMMER3, so is not illustrated in the example here.
 
 ### Example Step Implementation: Cleaning Up - Deleting Files
 
-The !PfamA job cleans up after itself on two occasions - the !stepPfamADeleteFastaFile step, which delete the FASTA file following successful completion of the binary step and the !stepPfamADeleteHmmerOutput which deletes the output of the binary step, following successful parsing and persistence of the HMMER3 output.  Both of these steps use the same `Step` implementation: a [uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/DeleteFileStep.java) instance.  The configuration for the !stepPfamADeleteFastaFile `Step` is as follows:
+The !PfamA job cleans up after itself on two occasions - the !stepPfamADeleteFastaFile step, which delete the FASTA file following successful completion of the binary step and the !stepPfamADeleteHmmerOutput which deletes the output of the binary step, following successful parsing and persistence of the HMMER3 output.  Both of these steps use the same `Step` implementation: a [uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/DeleteFileStep.java) instance.  The configuration for the !stepPfamADeleteFastaFile `Step` is as follows:
 
 ```
     <bean id="stepPfamADeleteFastaFile class="uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep" parent="abstractPfamAStep">
@@ -269,7 +269,7 @@ The Parser bean is defined at the bottom of the job XML file as follows:
     </bean>
 ```
 
-As can be seen, this makes use of a class in the **io** module [uk.ac.ebi.interpro.scan.io.match.hmmer.hmmer3.Hmmer3SearchMatchParser](http://code.google.com/p/interproscan/source/browse/trunk/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/match/hmmer/hmmer3/Hmmer3SearchMatchParser.java) that is responsible for parsing the output of **hmmsearch** and returning a `Set<RawProtein<T>>` where `T extends RawMatch`.  The [uk.ac.ebi.interpro.scan.model.raw.RawProtein](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/raw/RawProtein.java) class which is used to store raw matches associated with a particular protein.  Note that the `RawProtein` object is **not** persisted to the database, being a temporary data structure for convenience.
+As can be seen, this makes use of a class in the **io** module [uk.ac.ebi.interpro.scan.io.match.hmmer.hmmer3.Hmmer3SearchMatchParser](https://github.com/ebi-pf-team/interproscan/tree/master/core/io/src/main/java/uk/ac/ebi/interpro/scan/io/match/hmmer/hmmer3/Hmmer3SearchMatchParser.java) that is responsible for parsing the output of **hmmsearch** and returning a `Set<RawProtein<T>>` where `T extends RawMatch`.  The [uk.ac.ebi.interpro.scan.model.raw.RawProtein](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/raw/RawProtein.java) class which is used to store raw matches associated with a particular protein.  Note that the `RawProtein` object is **not** persisted to the database, being a temporary data structure for convenience.
 
 #### Property 'pfamRawMatchDAO'
 
@@ -279,12 +279,12 @@ In the **stepPfamAParseHmmerOutput** bean, the **pfamRawMatchDAO** property refe
 <bean id="pfamRawMatchDAO" class="uk.ac.ebi.interpro.scan.persistence.raw.PfamHmmer3RawMatchDAOImpl"/>
 ```
 
-The [uk.ac.ebi.interpro.scan.management.model.implementations.hmmer3.PfamA.ParsePfam\_A\_HMMER3OutputStep](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/hmmer3/PfamA/ParsePfam_A_HMMER3OutputStep.java) class then takes the `Set<RawProtein<T>>` returned from the parser and passes this to the `insert()` method of the [uk.ac.ebi.interpro.scan.persistence.raw.PfamHmmer3RawMatchDAO](http://code.google.com/p/interproscan/source/browse/trunk/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/raw/PfamHmmer3RawMatchDAO.java) class.  (Note this is just the persist method of the base `RawMatchDAO` implementation).
+The [uk.ac.ebi.interpro.scan.management.model.implementations.hmmer3.PfamA.ParsePfam\_A\_HMMER3OutputStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/hmmer3/PfamA/ParsePfam_A_HMMER3OutputStep.java) class then takes the `Set<RawProtein<T>>` returned from the parser and passes this to the `insert()` method of the [uk.ac.ebi.interpro.scan.persistence.raw.PfamHmmer3RawMatchDAO](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/raw/PfamHmmer3RawMatchDAO.java) class.  (Note this is just the persist method of the base `RawMatchDAO` implementation).
 
 
 #### Steps that must be run 'Serially'
 
-Note that this is an example of a Step that cannot be run in a "massively parallel" mode to prevent database locking problems.  As a consequence, you will see a property **serialGroup** set to the value **PARSE\_HMMER\_3**.  This value is from an enum [uk.ac.ebi.interpro.scan.management.model.SerialGroup](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/SerialGroup.java).  You may add values to this enum as required.
+Note that this is an example of a Step that cannot be run in a "massively parallel" mode to prevent database locking problems.  As a consequence, you will see a property **serialGroup** set to the value **PARSE\_HMMER\_3**.  This value is from an enum [uk.ac.ebi.interpro.scan.management.model.SerialGroup](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/SerialGroup.java).  You may add values to this enum as required.
 
 This works by guaranteeing that any two `StepInstance`s that are in the same `SerialGroup` will **not** be run at the same time, even on a distributed I5 system.  Steps defined in different `SerialGroup`s may run at the same time.
 
@@ -326,9 +326,9 @@ To perform the three steps outlined above, the post processing bean injects thre
 
 #### Example of FilteredMatchDAO implementation
 
-A good example of how to start an implementation of filteredMatchDAO is to have a look at [PrintsFilteredMatchDAOImpl](http://code.google.com/p/interproscan/source/browse/trunk/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/PrintsFilteredMatchDAOImpl.java) which extends [FilteredMatchDAOImpl](http://code.google.com/p/interproscan/source/browse/trunk/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/FilteredMatchDAOImpl.java).
+A good example of how to start an implementation of filteredMatchDAO is to have a look at [PrintsFilteredMatchDAOImpl](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/PrintsFilteredMatchDAOImpl.java) which extends [FilteredMatchDAOImpl](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/FilteredMatchDAOImpl.java).
 
-Furthermore you need to extend the model by a more specify implementation of abstract class **Match** (e.g. [FingerPrintsMatch](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/FingerPrintsMatch.java)) and a **location entity** (e.g. [FingerPrintsLocation](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/FingerPrintsMatch.java)).
+Furthermore you need to extend the model by a more specify implementation of abstract class **Match** (e.g. [FingerPrintsMatch](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/FingerPrintsMatch.java)) and a **location entity** (e.g. [FingerPrintsLocation](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/FingerPrintsMatch.java)).
 
 # InterProScan 5 XML output
 
@@ -336,7 +336,7 @@ InterProScan can also give output in XML format (as well as the default TSV form
 
 ## Match class for the member database
 
-Annotate the match and location classes as required, e.g. for the SuperFamily member database implementation [SuperFamilyHmmer3Match.java](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/SuperFamilyHmmer3Match.java):
+Annotate the match and location classes as required, e.g. for the SuperFamily member database implementation [SuperFamilyHmmer3Match.java](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/SuperFamilyHmmer3Match.java):
 
 ```
 @Entity
@@ -366,10 +366,10 @@ public class SuperFamilyHmmer3Match extends Match<SuperFamilyHmmer3Match.SuperFa
 In the core/model/src/main/java/uk/ac/ebi/interpro/scan/model package:
 
 1.
-Add new matches type to the match adapter in [Match.java](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/Match.java).
+Add new matches type to the match adapter in [Match.java](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/Match.java).
 
 2.
-Add new location type to the location adapter in [Location.java](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/Location.java).
+Add new location type to the location adapter in [Location.java](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/main/java/uk/ac/ebi/interpro/scan/model/Location.java).
 
 ## Unit Testing
 
