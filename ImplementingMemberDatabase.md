@@ -24,7 +24,7 @@ Once you have implemented your `ModelFileParser` and all your junit tests are wo
 
 Google Code Subversion cannot handle very large files.  Member database model files tend to be very large indeed, perhaps 100 MB or even a couple of GB.  It is desirable therefore to create cut-down "test" versions of these files.
 
-The standard build of InterProScan 5 includes test FASTA files.  At the time of writing, the [test file](http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/support-mini-x86-32/test_proteins.fasta) contains three sequences that have been selected as being exemplary - between them they have hits in most / all of the supported member databases.
+The standard build of InterProScan 5 includes test FASTA files.  At the time of writing, the [test file](https://github.com/ebi-pf-team/interproscan/blob/master/core/jms-implementation/support-mini-x86-32/test_proteins.fasta) contains three sequences that have been selected as being exemplary - between them they have hits in most / all of the supported member databases.
 
 Visit http://www.ebi.ac.uk/interpo and search for these proteins.  Find out if they hit the version of the member database you are implementing - if not, you may need to add a new protein to the fasta file.  Please try to select one that has a broad range of coverage - it should have lots of InterPro member database hits.
 
