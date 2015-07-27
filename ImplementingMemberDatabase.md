@@ -405,7 +405,7 @@ Create a new H2 template database for I5 (includes testing) and commit the new v
 
 1.
 Add a reference of the new member database job file to [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml).<br>
-See also <a href='http://code.google.com/p/interproscan/wiki/ImplementingMemberDatabase#Creating_a_Job_XML_File_and_Implementing_the_Steps'>Creating a Job XML File and Implementing the Steps</a>
+See also "Creating a Job XML File and Implementing the Steps" above.
 
 Additionally do not forget to import the resource of the context file (exemplary for PANTHER):<br>
 <pre><code>   &lt;import resource="jobPanther-context.xml"/&gt;<br>
