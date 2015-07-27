@@ -40,7 +40,7 @@ If you also need to add a new binary or binaries to run the analysis, these shou
 
 Once you can load the Signatures / models for the new member database, a good place to start is with the creation of a new job XML configuration file.  This will help you to understand the structure of the analysis you are implementing and will also guide you to work out what you need to implement.
 
-All analyses in InterProScan 5 are defined using a Spring XML configuration file, designated as a "Job XML" file.  These files are located in the **jms-implementation** module, in the [core/jms-implementation/src/main/resources/spring/jobs/](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/jobs) directory.
+All analyses in InterProScan 5 are defined using a Spring XML configuration file, designated as a "Job XML" file.  These files are located in the **jms-implementation** module, in the [core/jms-implementation/src/main/resources/spring/jobs/](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/jobs) directory.
 
 An easy way to start is to copy one of these files as a template to base your new analysis on.
 
