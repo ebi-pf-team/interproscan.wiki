@@ -742,7 +742,7 @@ java -Xmx2000m -jar server-5RC5-jetty-console.war
 
 After a few seconds delay, a window will open as follows:
 
-![http://interproscan.googlecode.com/svn/trunk/core/precalcmatches/server/src/main/resources/i5_match_lookup_splash_screen.jpg](http://interproscan.googlecode.com/svn/trunk/core/precalcmatches/server/src/main/resources/i5_match_lookup_splash_screen.jpg)
+![match lookup service splash screen](i5_match_lookup_splash_screen.jpg)
 
 Set the port number as required and click the "Start" button to start the web service running.
 
