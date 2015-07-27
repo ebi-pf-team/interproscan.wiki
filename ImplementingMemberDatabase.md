@@ -30,11 +30,11 @@ Visit http://www.ebi.ac.uk/interpo and search for these proteins.  Find out if t
 
 Once you have a protein and corresponding signature accessions for the member database you are implementing, examine the model file(s) and associated resources to discover how they can be reduced to include only the signatures that will hit the representative protein.
 
-Create a suitable directory tree (`member_database_name/version_number`) under [/jms-implementation/support-mini-x86-32/data/](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/#jms-implementation%2Fsupport-mini-x86-32%2Fdata) for your member database implementation.
+Create a suitable directory tree (`member_database_name/version_number`) under [/jms-implementation/support-mini-x86-32/data/](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/support-mini-x86-32/bin) for your member database implementation.
 
 This directory should be used for the model files and other resources required for testing the implementation.  Maximum file sizes should be a few tens of KB.
 
-If you also need to add a new binary or binaries to run the analysis, these should be placed in [/jms-implementation/support-mini-x86-32/bin/](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/#jms-implementation%2Fsupport-mini-x86-32%2Fbin)
+If you also need to add a new binary or binaries to run the analysis, these should be placed in [/jms-implementation/support-mini-x86-32/bin/](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/support-mini-x86-32/bin)
 
 # Creating a Job XML File and Implementing the Steps
 
@@ -376,7 +376,7 @@ Add new location type to the location adapter in [Location.java](https://github.
 To unit test the XML Output:
 
 1.
-Add unit test class to the [core/model/src/test/java/uk/ac/ebi/interpro/scan/model](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/java/uk/ac/ebi/interpro/scan/model) package.
+Add unit test class to the [core/model/src/test/java/uk/ac/ebi/interpro/scan/model](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/java/uk/ac/ebi/interpro/scan/model) package.
 
 2.
 Update the [SignatureLibraryReleaseTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/SignatureLibraryReleaseTest-context.xml) and [MatchesHolderTest-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/MatchesHolderTest-context.xml) files.
