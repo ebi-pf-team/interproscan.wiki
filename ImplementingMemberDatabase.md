@@ -48,7 +48,7 @@ An easy way to start is to copy one of these files as a template to base your ne
 
 ## Example Job XML File: Pfam A Analysis
 
-The following XML code snippets are taken from [core/jms-implementation/src/main/resources/spring/jobs/jobPfamA-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/jobs/jobPfamA-context.xml)
+The following XML code snippets are taken from [core/jms-implementation/src/main/resources/spring/jobs/jobPfamA-context.xml](https://github.com/ebi-pf-team/interproscan/blob/master/core/jms-implementation/src/main/resources/spring/jobs/jobPfam-context.xml)
 
 ### Job Bean
 Every Job XML file has one bean that configures a [uk.ac.ebi.interpro.scan.management.model.Job](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/Job.java) object:
