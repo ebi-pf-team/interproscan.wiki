@@ -25,7 +25,7 @@ Within this directory, named directories are created for each analysis, ensuring
 
 # Defining File Name Templates
 
-File name templates (such as the template for a fasta file) are defined in Spring configuration.  The Fasta file example illustrates this mechanism well.  In the file [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml) a bean **fastaFileNameTemplate** is defined:
+File name templates (such as the template for a fasta file) are defined in Spring configuration.  The Fasta file example illustrates this mechanism well.  In the file [core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/jms-implementation/src/main/resources/spring/jobs/all-jobs-context.xml) a bean **fastaFileNameTemplate** is defined:
 
 ```
     <bean id="fastaFileNameTemplate" class="java.lang.String">
@@ -41,7 +41,7 @@ This String beans are used as properties of `Step` implementations, as exemplifi
 
 # Working with File Name Templates in Step implementations
 
-A simple example of a `Step` implementation that makes use of the file name templating mechanism is the [uk.ac.ebi.interpro.scan.management.model.implementations.WriteFastaFileStep](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/WriteFastaFileStep.java) implementation.
+A simple example of a `Step` implementation that makes use of the file name templating mechanism is the [uk.ac.ebi.interpro.scan.management.model.implementations.WriteFastaFileStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/WriteFastaFileStep.java) implementation.
 
 In the Pfam A analysis example, this `Step` implementation is configured as follows:
 
@@ -71,7 +71,7 @@ As can be seen, this passes in a reference to the `fastaFileNameTemplate` String
     }
 ```
 
-As can be seen in this example, the [uk.ac.ebi.interpro.scan.management.model.StepInstance](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/StepInstance.java) class provides utility methods to create the correct file name and path, based upon the specific details of the analysis run (e.g. the protein ID lower and upper bounds for the StepInstance):
+As can be seen in this example, the [uk.ac.ebi.interpro.scan.management.model.StepInstance](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/StepInstance.java) class provides utility methods to create the correct file name and path, based upon the specific details of the analysis run (e.g. the protein ID lower and upper bounds for the StepInstance):
 
 `StepInstance.buildFullyQualifiedFilePath()`
 
@@ -81,4 +81,4 @@ As you might expect, the `StepInstance.buildFullyQualifiedFilePath()` takes the 
 
 # Ensure Temporary Files are Cleaned Up
 
-Please ensure that any temporary files are deleted as soon as possible after they have been parsed or otherwise used in the pipeline.  This can easily be achieved using the existing [uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/DeleteFileStep.java) implementation.
+Please ensure that any temporary files are deleted as soon as possible after they have been parsed or otherwise used in the pipeline.  This can easily be achieved using the existing [uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/DeleteFileStep.java) implementation.

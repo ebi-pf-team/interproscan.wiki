@@ -9,8 +9,8 @@ InterProScan 5 makes use of the Java Persistence API (JPA) for database access. 
 
 To provide basic CRUD functionality for any JPA / hibernate Entity bean, a GenericDAO interface and implementation are provided in the **genericjpadao** module:
 
-  * Interface: [uk.ac.ebi.interpro.scan.genericjpadao.GenericDAO](http://code.google.com/p/interproscan/source/browse/trunk/core/generic-jpa-dao/src/main/java/uk/ac/ebi/interpro/scan/genericjpadao/GenericDAO.java)
-  * Implementation: [uk.ac.ebi.interpro.scan.genericjpadao.GenericDAOImpl](http://code.google.com/p/interproscan/source/browse/trunk/core/generic-jpa-dao/src/main/java/uk/ac/ebi/interpro/scan/genericjpadao/GenericDAOImpl.java)
+  * Interface: [uk.ac.ebi.interpro.scan.genericjpadao.GenericDAO](https://github.com/ebi-pf-team/interproscan/tree/master/core/generic-jpa-dao/src/main/java/uk/ac/ebi/interpro/scan/genericjpadao/GenericDAO.java)
+  * Implementation: [uk.ac.ebi.interpro.scan.genericjpadao.GenericDAOImpl](https://github.com/ebi-pf-team/interproscan/tree/master/core/generic-jpa-dao/src/main/java/uk/ac/ebi/interpro/scan/genericjpadao/GenericDAOImpl.java)
 
 This interface and implementation provide methods including:
 
@@ -61,7 +61,7 @@ If you need to develop more complex transactions that are not supported by the G
   1. In the **persistence** module, extend the GenericDAO interface with your own interface that defines the additional DAO method(s) that you require.
   1. In the **persistence** module, implement your new interface - your implementation should extend GenericDAOImpl.
 
-As an example please take a look at the [uk.ac.ebi.interpro.scan.persistence.CoilsFilteredMatchDAO](http://code.google.com/p/interproscan/source/browse/trunk/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/CoilsFilteredMatchDAO.java) class.  This defines a single method:
+As an example please take a look at the [uk.ac.ebi.interpro.scan.persistence.CoilsFilteredMatchDAO](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/CoilsFilteredMatchDAO.java) class.  This defines a single method:
 
 ```
 public interface CoilsFilteredMatchDAO extends GenericDAO<CoilsMatch, Long> {
@@ -76,7 +76,7 @@ public interface CoilsFilteredMatchDAO extends GenericDAO<CoilsMatch, Long> {
 }
 ```
 
-This is then implemented as the [uk.ac.ebi.interpro.scan.persistence.CoilsFilteredMatchDAOImpl](http://code.google.com/p/interproscan/source/browse/trunk/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/CoilsFilteredMatchDAOImpl.java) class, which implements `CoilsFilteredMatchDAO` and extends `GenericDAOImpl` as follows:
+This is then implemented as the [uk.ac.ebi.interpro.scan.persistence.CoilsFilteredMatchDAOImpl](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/CoilsFilteredMatchDAOImpl.java) class, which implements `CoilsFilteredMatchDAO` and extends `GenericDAOImpl` as follows:
 
 ```
 public class CoilsFilteredMatchDAOImpl extends GenericDAOImpl<CoilsMatch, Long> implements CoilsFilteredMatchDAO {
