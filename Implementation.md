@@ -8,9 +8,9 @@ For data persistence to a relational database, we are using the Java Persistence
 
 The figure below illustrates the JMS architecture design at the time of writing. From the perspective of the user, the two most important components in this architecture are the 'Master' and the 'Worker' (of which there may be many.) The Master is responsible for scheduling and tracking the tasks that make up analyses. These tasks are placed on a queue and are taken off the queue by individual Workers,which attempt to complete the task and report success or failure. The use of JMS guarantees that any individual step in an analysis is only performed once.
 
-More documentation of JMS, with details of the I5 architecture can be found in this [PowerPoint presentation](http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/documentation/I5_documentation.pptx)
+More documentation of JMS, with details of the I5 architecture can be found in this [PowerPoint presentation](I5_documentation.pptx)
 
-<img src='http://interproscan.googlecode.com/svn/trunk/core/jms-implementation/documentation/i5_jms_architecture.jpg' width='800px' />
+![JMS implementation](i5_jms_architecture.jpg)
 
   * [Home](http://code.google.com/p/interproscan)
   * [Requirements](Requirements)
