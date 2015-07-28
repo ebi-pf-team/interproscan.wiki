@@ -406,7 +406,7 @@ InterProScan 5 should run through properly without any warnings and it will crea
 
 #### -dp / --disable-precalc (optional)
 
-InterProScan is a computationally expensive program, sometimes taking a couple of minutes to characterise a single sequence.  It calculates matches to InterPro signatures based purely on the amino acid sequence that is submitted to it.  Therefore, 2 identical amino acid sequences will produce identical outputs (although if the sequences differ by just one residue, the outputs may or may not be the same).  We can take advantage of this feature, and increase the speed of InterProScan, by pre-calculating matches for sequences already found in UniProtKB.  When a sequence is submitted to it, InterProScan calculates an MD5 checksum for the amino acid sequence and then uses that checksum to check the [pre-calculated lookup service](https://code.google.com/p/interproscan/wiki/PrecalculatedMatchLookup) to see whether it has already been encountered.  If it has, the pre-calculated results are returned to the user; if not, the InterProScan search algorithms are run against the sequence.
+InterProScan is a computationally expensive program, sometimes taking a couple of minutes to characterise a single sequence.  It calculates matches to InterPro signatures based purely on the amino acid sequence that is submitted to it.  Therefore, 2 identical amino acid sequences will produce identical outputs (although if the sequences differ by just one residue, the outputs may or may not be the same).  We can take advantage of this feature, and increase the speed of InterProScan, by pre-calculating matches for sequences already found in UniProtKB.  When a sequence is submitted to it, InterProScan calculates an MD5 checksum for the amino acid sequence and then uses that checksum to check the [pre-calculated lookup service](PrecalculatedMatchLookup) to see whether it has already been encountered.  If it has, the pre-calculated results are returned to the user; if not, the InterProScan search algorithms are run against the sequence.
 
 By default, InterProScan has this option turned on.  If you wish to turn it off, you should add the "--disable-precalc" option to the command line.  Users also have the option of using an EBI-hosted instance of the look-up service (this is what is enabled by default) or downloading a copy and running it locally.  For more information, read the section on [configuring the match lookup service](#Configuring_the_Pre-calculated_Match_Lookup_Service) below
 
@@ -935,7 +935,7 @@ You can also substitute the server name with an IP address if necessary.
 
 ### Running InterProScan 5 in Cluster Mode
 
-This documentation should be read in conjunction with the information on the page [Running InterProScan 5](https://code.google.com/p/interproscan/wiki/i5RC6HowToRun).
+This documentation should be read in conjunction with the information on the page [Running InterProScan 5](HowToRun).
 
 Starting with version RC4 it is possible to run InterProScan 5 in cluster mode using Java Message Service. Currently we support  [Load Sharing Facility (LSF)](http://en.wikipedia.org/wiki/Platform_LSF) and [Sun Grid Engine](http://en.wikipedia.org/wiki/Oracle_Grid_Engine) (SGE) now known as Oracle Grid Engine. InterProScan 5 has been tested on SGE 8.1.2 running 64 bit linux.
 
