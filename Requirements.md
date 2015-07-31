@@ -6,6 +6,3 @@ Version 5 of InterProScan is being developed with the aim of delivering an open,
   * Ensuring that adding additional member database support to InterProScan will be relatively simple, relying primarily on configuration rather than writing new code for minor changes, or relatively easy coding for more complex changes.
   * Ensuring that the steps involved in any member database pipeline (e.g. the running of binaries, parsing of output, saving of raw results and performing post-processing) are modular and can be run separately, under the control of simple configuration. This will have the added benefit of promoting code reuse.
   * Ensuring that InterProScan can be fitted into a wider third-party pipeline, perhaps being run as a stand-alone process called from the command line.
-
-  * [Home](https://github.com/ebi-pf-team/interproscan/wiki)
-  * [Implementation](Implementation)
