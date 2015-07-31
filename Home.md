@@ -14,17 +14,6 @@ _There are no versions planned for_ **Windows** or **Apple (MAC OS X)** _operati
 
 This is due to constraints in the various third-party binaries that InterProScan runs.
 
-### How is InterProScan 5 different to InterProScan 4?
-InterProScan 5  differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/index.html) in the following ways:
-
-  * New analysis type: [Phobius](http://phobius.sbc.su.se/) for transmembrane and signal peptide prediction
-  * New feature: ability to map InterPro results back to the original nucleotide sequences that were submitted
-  * New feature: option to look up biological pathways that the protein is potentially involved in
-  * New output formats: "IMPACT" XML format and GFF3.0
-  * Improved graphical (HTML and SVG) representations of the protein matches
-
-InterProScan 4.8 is no longer supported or updated. For more details on how to migrate to InterProScan 5 see the [migration page](MigratingInterProScanVersions).
-
 #### LSF Cluster users
 
 Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster.

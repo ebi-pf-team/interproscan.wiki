@@ -1,17 +1,5 @@
 # InterProScan 5 - Frequently Asked Questions
 
-  * InterProScan 5 FAQ
-    * How can I subscribe for the mailing list to get updates?
-    * Did you know that InterPro has a twitter account?
-    * What should I do if one of the binaries included with InterProScan 5 doesn't work on my system?
-    * Where can I find the XSD of the XML output?
-    * How can I migrate from InterProScan 4 to InterProScan 5?
-    * Which cluster does InterProScan 5 support?
-    * Why does InterProScan 5 use blastall 2.2.6 and 2.2.19?
-    * Did you know that [Galaxy](http://galaxyproject.org/) has a wrapper for InterProScan 5?
-    * I get Java errors on running InterProScan 5
-    * How to analyse a huge amount of protein sequences (>3000)?
-
 ### 1.How can I subscribe for the mailing list to get updates?
 
 Like announcements of new releases etc.
@@ -44,9 +32,18 @@ If you are still having problems, please see the section [Compiling binaries](Co
 
 The XML Schema Definition (XSD) is linked under the Extensible Markup Language (XML) section of the [InterProScan5OutputFormats](InterProScan5OutputFormats) page.
 
-### 5.How can I migrate from InterProScan 4 to InterProScan 5?
+### 5. How is InterProScan 5 different from InterProScan 4? How do I migrate?
 
-We created a Wiki page to describe the important changes between v4.x and v5 that will need to be taken into account. You will find it [here](MigratingInterProScanVersions).
+InterProScan 5 differs from [InterProScan v4.x](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/index.html) in the following ways:
+
+  * New analysis type: [Phobius](http://phobius.sbc.su.se/) for transmembrane and signal peptide prediction
+  * New feature: ability to map InterPro results back to the original nucleotide sequences that were submitted
+  * New feature: option to look up biological pathways that the protein is potentially involved in
+  * New output formats: "IMPACT" XML format and GFF3.0
+  * Improved graphical (HTML and SVG) representations of the protein matches
+
+InterProScan 4.8 is no longer supported or updated.
+For more details on how to migrate to InterProScan 5 see the [migration page](MigratingInterProScanVersions).
 
 ### 6.Which cluster does InterProScan 5 support?
 
