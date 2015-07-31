@@ -32,31 +32,6 @@ or update the following line in interproscasn.properties
 binary.prosite.pfscan.path=
 ```
 
-
-## Ncoils
-
-On Ubuntu:
-```
-sudo apt-get install ncoils
-```
-
-Otherwise,
-```
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/coils-2.2/ncoils.tar.gz
-tar -xzvf ncoils.tar.gz
-cd coils
-```
-The follow the steps in the INSTRUCTIONS file
-
-Edit interproscan.properties file to provide the right paths to the binary and the matrix (**Please note** InterProScan 5 only support coils version 2.2),
-```
-//Path to the binary file
-binary.coils.path=
-//Path to the matrix
-coils.new_coil.mat.path.2.2=
-```
-
-
 ## TMHMM
 Download and links to the installation guide can be found at:
 http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm
