@@ -1,7 +1,7 @@
   * User documentation
     * [Introduction](Home)
     * [Requirements](Requirements)
-    * [Release notes](Interproscan5_13_52_ReleaseNotes)
+    * [Release notes](Interproscan5_14_53_ReleaseNotes)
     * [Installation requirements](InstallationRequirements)
     * [How to download a copy](HowToDownload)
     * [How to run InterProScan](HowToRun)
@@ -13,7 +13,7 @@
     * [Running InterProScan in CONVERT mode](ConvertMode)
     * [CPU usage guide](ImprovingPerformance)
     * [Providing your feedback](Feedback)
-    * [Known issues](i5_13_52_KnownIssues)
+    * [Known issues](i5_14_53_KnownIssues)
     * [InterProScan FAQs](FAQ)
     * [Compiling binaries](CompilingBinaries)
     * [Migrating InterProScan from v4 to v5](MigratingInterProScanVersions)
@@ -29,6 +29,7 @@
     * [Precalculated Match Lookup](PrecalculatedMatchLookup)
     * [Cluster mode setup for LSF](LsfClusterModeSetup)
   * Previous releases
+    * [5.13-52.0](i5_13_52)
     * [5.12-52.0](i5_12_52)
     * [5.11-51.0](i5_11_51)
     * [5.10-50.0](i5_10_50)
