@@ -162,7 +162,7 @@ Also illustrated are the `StepInstance` methods `StepInstance.getBottomProtein` 
 
 Two other classes are used in this execution, from the **business** module, a [uk.ac.ebi.interpro.scan.business.sequence.fasta.FastaFileWriter](https://github.com/ebi-pf-team/interproscan/tree/master/core/business/src/main/java/uk/ac/ebi/interpro/scan/business/sequence/fasta/FastaFileWriter.java) object which is responsible for writing out a FASTA file and from the **persistence** module a [uk.ac.ebi.interpro.scan.persistence.ProteinDAO](https://github.com/ebi-pf-team/interproscan/tree/master/core/persistence/src/main/java/uk/ac/ebi/interpro/scan/persistence/ProteinDAO.java) object to allow retrieval of Protein objects from the database.
 
-### Example Step Implementation: RunHmmer3Step
+### Example Step Implementation: RunHmmerBinaryStep
 
 In common with most analyses, Pfam involves running a binary, in this case HMMER3.  Various classes have been developed to support running binaries.  As this type of Step is so common, an abstract Step [uk.ac.ebi.interpro.scan.management.model.implementations.RunBinaryStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/RunBinaryStep.java) for running binaries has been developed that can be extended easily for specific cases.
 
@@ -242,7 +242,7 @@ This is not required for HMMER3, so is not illustrated in the example here.
 
 ### Example Step Implementation: Cleaning Up - Deleting Files
 
-The !PfamA job cleans up after itself on two occasions - the !stepPfamADeleteFastaFile step, which delete the FASTA file following successful completion of the binary step and the !stepPfamADeleteHmmerOutput which deletes the output of the binary step, following successful parsing and persistence of the HMMER3 output.  Both of these steps use the same `Step` implementation: a [uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/DeleteFileStep.java) instance.  The configuration for the !stepPfamADeleteFastaFile `Step` is as follows:
+The !Pfam job cleans up after itself on two occasions - the !stepPfamADeleteFastaFile step, which delete the FASTA file following successful completion of the binary step and the !stepPfamADeleteHmmerOutput which deletes the output of the binary step, following successful parsing and persistence of the HMMER3 output.  Both of these steps use the same `Step` implementation: a [uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/DeleteFileStep.java) instance.  The configuration for the !stepPfamADeleteFastaFile `Step` is as follows:
 
 ```
     <bean id="stepPfamADeleteFastaFile class="uk.ac.ebi.interpro.scan.management.model.implementations.DeleteFileStep" parent="abstractPfamAStep">
