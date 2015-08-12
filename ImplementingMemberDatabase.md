@@ -174,34 +174,58 @@ protected abstract List<String> createCommand(StepInstance stepInstance, String 
 
 Implementations of `RunBinaryStep` implement this method to build the command.
 
-In the Bean definition below, `RunBinaryStep` has been extended by the [uk.ac.ebi.interpro.scan.management.model.implementations.hmmer3.RunHmmer3Step](http://code.google.com/p/interproscan/source/browse/trunk/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/hmmer3/RunHmmer3Step.java).  The bean configuration for this step illustrates how this is configured.
+In the Bean definition below, `RunBinaryStep` has been extended by the [uk.ac.ebi.interpro.scan.management.model.implementations.hmmer.RunHmmerBinaryStep](https://github.com/ebi-pf-team/interproscan/tree/master/core/management/src/main/java/uk/ac/ebi/interpro/scan/management/model/implementations/hmmer/RunHmmerBinaryStep.java).  The bean configuration for this step illustrates how this is configured.
 
 ```
-    <bean id="stepPfamARunHmmer3 class="uk.ac.ebi.interpro.scan.management.model.implementations.hmmer3.RunHmmer3Step" parent="abstractPfamAStep">
-        <property name="dependsUpon" ref="stepPfamAWriteFastaFile"/>
+    <bean id="stepPfamARunHmmer3-27.0"
+          class="uk.ac.ebi.interpro.scan.management.model.implementations.hmmer.RunHmmerBinaryStep"
+          parent="abstractPfamAStep-27.0">
+        <property name="dependsUpon" ref="stepPfamAWriteFastaFile-27.0"/>
         <property name="stepDescription" value="Run HMMER 3 Binary for selected proteins"/>
         <property name="fullPathToBinary" value="${binary.hmmer3.hmmsearch.path}"/>
-        <property name="binarySwitches" value="-Z 9421015 --cut_ga"/>
-        <property name="fullPathToHmmFile" value="${Pfam-A.hmm.path.24.0}"/>
+        <property name="binarySwitches" value="${hmmer3.hmmsearch.switches.pfama} ${hmmer3.hmmsearch.cpu.switch.pfama}"/>
+        <property name="fullPathToHmmFile" value="${pfam-a.hmm.path.27.0}"/>
         <property name="fastaFileNameTemplate" ref="fastaFileNameTemplate"/>
         <property name="retries" value="3"/>
+        <property name="usesFileOutputSwitch" value="true"/>
         <property name="outputFileNameTemplate" ref="rawAnalaysisOutputFileTemplate"/>
+        <property name="requiresDatabaseAccess" value="false"/>
     </bean>
 ```
 
 Note that in this example, the `fastaFileNameTemplate` is the same as that defined for the Fasta file writing step above.  In both cases, this property is set a a reference to a String object, defined as a bean with ID "`fastaFileNameTemplate`"
 
-In addition to this, the `RunHmmer3Step` class defines several additional properties.  The values injected for these properties are then assembled into the complete command (implemented as `List<String>`) by the `RunHmmer3Step.createCommand()` method:
+In addition to this, the `RunHmmerBinaryStep` class defines several additional properties.  The values injected for these properties are then assembled into the complete command (implemented as `List<String>`) by the `RunHmmerBinaryStep.createCommand()` method:
 
 ```
     @Override
     protected List<String> createCommand(StepInstance stepInstance, String temporaryFileDirectory) {
         final String fastaFilePathName = stepInstance.buildFullyQualifiedFilePath(temporaryFileDirectory, this.getFastaFileNameTemplate());
+        final String outputFilePathName = stepInstance.buildFullyQualifiedFilePath(temporaryFileDirectory, this.getOutputFileNameTemplate());
+
         List<String> command = new ArrayList<String>();
-        command.add(this.getFullPathToBinary());
+
+        if (isSingleSeqMode()){
+            command.add(this.getFullPathToHmmScanBinary());
+        }else{
+            command.add(this.getFullPathToBinary());
+        }
         command.addAll(this.getBinarySwitchesAsList());
+        // output file option
+        if(this.isUsesFileOutputSwitch()){
+            command.add("-o");
+            command.add(outputFilePathName);
+        }
+
+        if(useTbloutFormat) {
+            final String tblOutputFilePathName = stepInstance.buildFullyQualifiedFilePath(temporaryFileDirectory, this.getOutputFileNameTbloutTemplate());
+            command.add("--tblout");
+            command.add(tblOutputFilePathName);
+        }
+
         command.add(this.getFullPathToHmmFile());
         command.add(fastaFilePathName);
+
         return command;
     }
 ```
@@ -379,7 +403,7 @@ To unit test the XML Output:
 Add unit test class to the [core/model/src/test/java/uk/ac/ebi/interpro/scan/model](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/java/uk/ac/ebi/interpro/scan/model) package.
 
 2.
-Update the [SignatureLibraryReleaseTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/SignatureLibraryReleaseTest-context.xml) and [MatchesHolderTest-context.xml](http://code.google.com/p/interproscan/source/browse/trunk/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/MatchesHolderTest-context.xml) files.
+Update the [SignatureLibraryReleaseTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/SignatureLibraryReleaseTest-context.xml) and [ProteinMatchesHolderTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/ProteinMatchesHolderTest-context.xml) files.
 
 # Final integration steps
 
