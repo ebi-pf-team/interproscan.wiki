@@ -18,6 +18,7 @@
     * [Migrating InterProScan from v4 to v5](MigratingInterProScanVersions)
     * [Configurable options](ConfigurationOptions)
     * [Cluster mode benchmark run](ClusterModeBenchmarkRun)
+    * [Contact us](Contact)
   * [Developer Documentation](DevDocIntroduction)
     * [Software requirements](Requirements)
     * [Implementation and JMS Architecture](Implementation)
