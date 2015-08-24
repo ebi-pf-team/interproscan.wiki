@@ -1,6 +1,5 @@
   * User documentation
     * [Introduction](Home)
-    * [Requirements](Requirements)
     * [Release notes](Interproscan5_14_53_ReleaseNotes)
     * [Installation requirements](InstallationRequirements)
     * [How to download a copy](HowToDownload)
@@ -20,6 +19,7 @@
     * [Configurable options](ConfigurationOptions)
     * [Cluster mode benchmark run](ClusterModeBenchmarkRun)
   * [Developer Documentation](DevDocIntroduction)
+    * [Software requirements](Requirements)
     * [Implementation and JMS Architecture](Implementation)
     * [Building and Running I5 from Source](DevelopersRunningTestI5)
     * [Implementing a New Member Database Analysis](ImplementingMemberDatabase)
