@@ -1,4 +1,4 @@
-# Contact us
+# How to contact us and stay up-to-date
 
 ### 1. Contact us
 
@@ -6,7 +6,7 @@ For further assistance with installing and using InterProScan please [contact us
 
 ### 2. Subscribe to the mailing list
 
-For the latest InterProScan news, for example announcements of new releases etc. please subscribe to the following mailing list:
+To get the latest InterProScan news, for example to receive announcements of new releases etc. please subscribe to the following mailing list:
 [interproscan-announce mailing list](http://listserver.ebi.ac.uk/mailman/listinfo/interproscan-announce)
 
 
