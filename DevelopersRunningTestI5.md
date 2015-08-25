@@ -1,5 +1,3 @@
-
-
 # Introduction
 
 InterProScan 5 can be run on several architectures, using a number of different RDBMS implementations.  Out of the box however, it is possible to run InterProScan 5 on a single machine, using the built in H2 database.
@@ -11,22 +9,22 @@ This page describes the most simple way of getting up and running with InterProS
 
 ## Prerequisites
 
-  * I5 will **only** run on Linux (32 or 64 bit) as the third-party binaries it uses are largely Linux only (for example HMMER3).
-  * I5 has been developed to run on Java 6.
-  * Use the most up-to-date version of Maven2 (**not** Maven3) to build I5.
+  * InterProScan 5 will **only** run on Linux (32 or 64 bit) as the third-party binaries it uses are largely Linux only (for example HMMER3).
+  * InterProScan 5 has been developed to run on Java 6 and above.
+  * Use Maven 3 (preferably the most up-to-date version) to build InterProScan 5.
 
-## Obtaining / Building I5
+## Obtaining / Building InterProScan 5
 
 The project is located on GitHub: https://github.com/ebi-pf-team/interproscan; current release: 5.14-53.0.
 
   * Either checkout the latest release branch or [download](https://github.com/ebi-pf-team/interproscan/archive/release-5.14-53.0.zip) a snapshot
   * cd into the core directory, where the master pom.xml file (Maven build file) is located.
-  * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for I5.
+  * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for InterProScan 5.
   * Then cd into the jms-implementation directory and run `mvn clean package`
 
-## Running I5
+## Running InterProScan 5
 
-After you have built I5, following the procedure above, you should now change directory to:
+After you have built InterProScan 5, following the procedure above, you should now change directory to:
 
 ```
 cd jms-implementation/target/interproscan-5-dist
@@ -34,7 +32,7 @@ cd jms-implementation/target/interproscan-5-dist
 
 In this directory, you will find a file `interproscan.properties`.  This should work "out of the box", but with a very limited set of models for each member database (as included in the checkout from Subversion).  You may wish to create your own properties file, changing the paths of the member database model files to complete files for a realistic build experience.
 
-You can run I5 using the shell script in the interproscan-5-dist directory:
+You can run InterProScan 5 using the shell script in the interproscan-5-dist directory:
 
 ```
 ./interproscan.sh
@@ -173,9 +171,9 @@ Or if you wish to include InterPro entry & GO mappings, you might modify this to
 ./interproscan.sh -i test_proteins.fasta -b OUT -goterms
 ```
 
-## Debugging I5
+## Debugging InterProScan 5
 
-It is possible to debug I5 using IntelliJ IDEA when running it directly from the shell script in the build environment.
+It is possible to debug InterProScan 5 using IntelliJ IDEA when running it directly from the shell script in the build environment.
 
 ### Configure IntelliJ for debugging
 
@@ -189,10 +187,10 @@ Run the debug confuration in IntellIJ that you set up in the previous step.  Thi
 
 Run the interproscan-debug.sh shell script.
 
-## Obtaining / Building / Running I5 HTML output
+## Obtaining / Building / Running InterProScan 5 HTML output
 
-  * Checkout or download the latest release of I5 as above (Details - Obtaining / Building I5)
+  * Checkout or download the latest release of InterProScan 5 as above (Details - Obtaining / Building InterProScan 5)
   * cd into the core directory, where the master pom.xml file (Maven build file) is located.
-  * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for I5.
+  * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for InterProScan 5.
   * Then cd into the web directory and run `mvn clean install jetty:run-war`
   * View the HTML output for a certain proteins matches and structural matches in a web browser, for example http://localhost:8080/proteins/P38398 or http://localhost:8080/protein-structures/P38398
