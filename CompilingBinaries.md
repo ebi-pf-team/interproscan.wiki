@@ -159,4 +159,4 @@ $ ldd emboss/getorf
 	libc.so.6 => /lib64/libc.so.6 (0x00000034d8600000)
 	/lib64/ld-linux-x86-64.so.2 (0x00000034d7e00000)
 ```
-You will also find a discussion thread about that here [Issue 11 | https://code.google.com/p/interproscan/issues/detail?id=11] (on Google Code).
+You will also find a discussion thread about that here [[Issue 11 | https://code.google.com/p/interproscan/issues/detail?id=11]] (on Google Code).
