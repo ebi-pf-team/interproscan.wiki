@@ -12,7 +12,7 @@
     * [Running InterProScan in CONVERT mode](ConvertMode)
     * [CPU usage guide](ImprovingPerformance)
     * [Providing your feedback](Feedback)
-    * [Known issues](i5_14_53_KnownIssues)
+    * [Known issues](KnownIssues)
     * [InterProScan FAQs](FAQ)
     * [Compiling binaries](CompilingBinaries)
     * [Migrating InterProScan from v4 to v5](MigratingInterProScanVersions)
