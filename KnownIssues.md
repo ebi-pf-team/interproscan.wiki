@@ -24,7 +24,9 @@ Translation stops/asterix at the end of a protein sequence are not stripped off.
 
 We are aware that on some Ubuntu machines, some of the tests in uk.ac.ebi.interpro.scan.persistence package fail when you compile InterProScan. This can be avoided by switching off all unit tests:
 
+```
 mvn -Dmaven.test.skip=true clean install
+```
 
 ###5. Zero e-values for pre-calculated PANTHER and SUPERFAMILY matches
 
