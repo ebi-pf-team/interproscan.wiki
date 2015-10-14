@@ -20,7 +20,7 @@ wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.14-53.0/interproscan-5.14
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.14-53.0/interproscan-5.14-53.0-64-bit.tar.gz5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5.14-53.0-64-bit.tar.gz5
+md5sum -c interproscan-5.14-53.0-64-bit.tar.gz.md5
 # Must return *interproscan-5.14-53.0-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
