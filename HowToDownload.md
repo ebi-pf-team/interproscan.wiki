@@ -4,7 +4,7 @@ To have a complete install of the InterProScan 5 software you need to complete t
 
   1. [Install the core InterProScan software](#1-obtaining-the-core-interproscan-software)
   1. [Install Panther Models](#2-installing-panther-models)
-  1. [Install/configure the  Pre-calculated Match Lookup Service](HowToDownload#3._Using_the_Pre-calculated_Match_Lookup_Service)
+  1. [Install/configure the  Pre-calculated Match Lookup Service](#3-using-the-pre-calculated-match-lookup-service)
 
 ### 1. Obtaining the core InterProScan software
 
