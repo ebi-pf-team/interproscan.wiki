@@ -2,7 +2,7 @@
 
 This page documents the latest list of known issues to be aware of. For assistance with other InterProScan problems, please contact us.
 
-## Open issues in InterProScan 5.14-53.0
+## Open issues in InterProScan 5.15-54.0
 
 We are aware of the following issues, which will be fixed as soon as possible:
 
@@ -27,7 +27,3 @@ We are aware that on some Ubuntu machines, some of the tests in uk.ac.ebi.interp
 ```
 mvn -Dmaven.test.skip=true clean install
 ```
-
-###5. Zero e-values for pre-calculated PANTHER and SUPERFAMILY matches
-
-Zero e-values for pre-calculated PANTHER and SUPERFAMILY matches in the result files (TSV,XML,GFF3).
