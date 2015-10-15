@@ -19,7 +19,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Fixed the Zero e-values for pre-calculated PANTHER and SUPERFAMILY matches.
 
 #### Known Issues
-Documented on the following Wiki page [Known issues](i5_15_54_KnownIssues.md) 
+Documented on the following Wiki page [Known issues](i5_15_54_KnownIssues) 
 
 #### Reporting Issues
 You found a bug? Or do you want to give us your feedback? Please use [EMBL EBI's support form](http://www.ebi.ac.uk/support/interproscan).
