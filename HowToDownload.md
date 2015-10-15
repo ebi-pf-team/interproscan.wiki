@@ -17,7 +17,7 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.15-54.0/interproscan-5.15-54.0-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.15-54.0/interproscan-5.15-54.0-64-bit.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.15-54.0/interproscan-5.15-54.0-64-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
 md5sum -c interproscan-5.15-54.0-64-bit.tar.gz.md5
@@ -32,7 +32,7 @@ md5sum -c interproscan-5.15-54.0-64-bit.tar.gz.md5
 mkdir my_interproscan
 cd my_interproscan
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.15-54.0/interproscan-5.15-54.0-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.15-54.0/interproscan-5.15-54.0-32-bit.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.15-54.0/interproscan-5.15-54.0-32-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
 md5sum -c interproscan-5.15-54.0-32-bit.tar.gz5
