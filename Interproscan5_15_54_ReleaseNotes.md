@@ -8,7 +8,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Data update
   * Synchronized with [InterPro version 54.0](http://www.ebi.ac.uk/interpro/release_notes.html)
-  * An update to Panther (v. 10.0) [(how to get Panther 10.0 data)](https://github.com/ebi-pf-team/interproscan/wiki/HowToDownload#2-installing-panther-models)
+  * An update to Panther (v. 10.0) [(how to get Panther v. 10.0 data)](https://github.com/ebi-pf-team/interproscan/wiki/HowToDownload#2-installing-panther-models)
   * Integration of 2138 new methods from the CATH-Gene3D (2), Pfam (1319), SUPERFAMILY (5), ProDom (7) and PANTHER (805) databases.
 
 #### Other updates
