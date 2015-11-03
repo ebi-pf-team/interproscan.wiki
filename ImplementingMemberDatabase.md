@@ -22,7 +22,7 @@ Once you have implemented your `ModelFileParser` and all your junit tests are wo
 
 # Creating and Committing Dependencies for the Member Database
 
-Google Code Subversion cannot handle very large files.  Member database model files tend to be very large indeed, perhaps 100 MB or even a couple of GB.  It is desirable therefore to create cut-down "test" versions of these files.
+The repository cannot handle very large files.  Member database model files tend to be very large indeed, perhaps 100 MB or even a couple of GB.  It is desirable therefore to create cut-down "test" versions of these files.
 
 The standard build of InterProScan 5 includes test FASTA files.  At the time of writing, the [test file](https://github.com/ebi-pf-team/interproscan/blob/master/core/jms-implementation/support-mini-x86-32/test_proteins.fasta) contains three sequences that have been selected as being exemplary - between them they have hits in most / all of the supported member databases.
 
