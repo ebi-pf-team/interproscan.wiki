@@ -57,3 +57,11 @@ sequence_1|sequence_2	provided_by_user	nucleic_acid	1	3
 Entries with the same identifier and the same sequence will be merged into one.
 
 Please note: non unique identifiers are not supported. InterProScan 5 will exit (with exit code 0) and will print out a list of all non unique identifiers.
+
+###Improving Performance
+
+To improve InterProScan performance while running large nucleotide input files (> 2,000 sequences) you can:
+1) Chunk the input and then send the chunks to InterProScan or
+2) First use an external program to translate your input. There are various options, one of which is emboss-transeq (http://emboss.open-bio.org/rel/rel6/apps/transeq.html) from emboss. If you use transeq then please use the -clean option to change STOP codon positions from '*' to 'X' because Interproscan does not accept sequences with the '*' character.
+
+For tips on configuring the general InterProScan CPU usage see also [improving performance](https://github.com/ebi-pf-team/interproscan/wiki/ImprovingPerformance).
