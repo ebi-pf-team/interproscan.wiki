@@ -12,7 +12,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 399 new methods from the Pfam (273), SUPERFAMILY (23), PANTHER (48), CATH-Gene3D (11), HAMAP (43) and ProDom (1) databases.
 
 #### Fixed issues
-  * Fixed the temporary directory issue related to PANTHER.
+  * Fixed the temporary directory file permission issues related to PANTHER.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
