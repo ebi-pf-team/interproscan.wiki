@@ -27,3 +27,7 @@ We are aware that on some Ubuntu machines, some of the tests in uk.ac.ebi.interp
 ```
 mvn -Dmaven.test.skip=true clean install
 ```
+
+###5. Problems deleting temp directories in distributed master mode
+
+InterProScan can experience problems removing the temporary directories when running in "distributed_master" mode. Although an exception is thrown, the InterProScan analysis should have completed so the results will still be available.
