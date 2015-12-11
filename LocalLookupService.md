@@ -31,8 +31,8 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
 ## Obtaining the Lookup Service
 
 This service is a very large download:
-  * The tar.gz file is **64 GB** (version 5.16-55.0).
-  * Uncompressed it will consume **187 GB**.
+  * The tar.gz file is **85 GB** (version 5.16-55.0).
+  * Uncompressed it will consume **272 GB**.
 
 You are **strongly recommended** to check the md5 checksum (as described below) to ensure that the file has been downloaded correctly.
 
