@@ -123,4 +123,4 @@ If you are behind a firewall that prevents such access and you are unable to con
 precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
 ```
 
-It is important to note that the running version of the Pre-calculated match lookup service will be synchronized with the currently available version of InterProScan 5.
+It is important to note that we run the latest available version of the pre-calculated match lookup service at the EBI. In the event of a new release, you will be required to either install the latest version of InterProScan 5, or to [install the required version of the lookup service locally](LocalLookupService).
