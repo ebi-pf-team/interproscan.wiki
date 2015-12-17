@@ -113,7 +113,7 @@ panther.models.dir=PATH_TO/panther/10.0/model
 
 The pre-calculated match lookup web service is able to provide matches to more than 30 million protein sequences, including all of the sequence in UniProtKB. InterProScan 5 uses this service to retrieve pre-calculated matches, reducing the need for compute on your server and speeding up the response time.
 
-As this is a web service, your servers will need to have external access to http://www.ebi.ac.uk to use it.
+By default InterProScan 5 is configured (in the interproscan.properties file) to use the web service hosted at the EBI. Your servers will need to have external access to http://www.ebi.ac.uk to use it.
 
 If you are behind a firewall that prevents such access and you are unable to configure access, you could
   * **either** [download and install the InterProScan 5 lookup service](LocalLookupService) locally
