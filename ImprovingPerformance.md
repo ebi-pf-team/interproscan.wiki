@@ -32,7 +32,7 @@ panther.binary.cpu.switch=-c 4
 
 The **number of embedded workers** is how many you will initially start
 with, while the **maxnumber** is the highest number of workers that it will
-run at a time. Each embedded worker will run on one core and could start a binary, which will use a maximum of 4 cores in worst case (see above e.g. HMMR 3 binary). In addition the master process will run on one core and 2 cores are reserved for garbage collection (default setting, you can change the setting for garbage collection in your interproscan.sh file).
+run at a time. Each embedded worker will run on one core and could start a binary, which will use a maximum of 4 cores in worst case (see above e.g. HMMER3 binary). In addition the master process will run on one core and 2 cores are reserved for garbage collection (default setting, you can change the setting for garbage collection in your interproscan.sh file).
 So the best way to find out how to set the maxnumber of embedded workers is to subtract 1 core for the master process, 2 cores for garbage collection and 4 cores for each embedded worker from the total number of cores available on your machine.
 
 | **Threads** | **Cores used** |
