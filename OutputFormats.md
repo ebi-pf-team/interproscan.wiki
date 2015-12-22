@@ -47,8 +47,8 @@ The TSV format presents the match data in columns as follows:
   1. Score - is the e-value of the match reported by member database method (<font color='339999'>e.g. 3.1E-52</font>)
   1. Status - is the status of the match (T: true)
   1. Date - is the date of the run
-  1. (InterPro annotations - accession (e.g. IPR002093) - optional column; only displayed if -iprscan option is switched on)
-  1. (InterPro annotations - description (e.g. BRCA2 repeat) - optional column; only displayed if -iprscan option is switched on)
+  1. (InterPro annotations - accession (e.g. IPR002093) - optional column; only displayed if -iprlookup option is switched on)
+  1. (InterPro annotations - description (e.g. BRCA2 repeat) - optional column; only displayed if -iprlookup option is switched on)
   1. (GO annotations (e.g. GO:0005515) - optional column; only displayed if --goterms option is switched on)
   1. (Pathways annotations (e.g. REACT\_71) - optional column; only displayed if --pathways option is switched on)
 
