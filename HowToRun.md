@@ -175,7 +175,7 @@ If you wish to specifically run two or more analyses you can include multiple **
 
 or you can use a single **-appl** option with a comma-separated list of analyses:
 ```
-./interproscan.sh -appl Pfam,PRINTS -i /path/to/sequences.fasta
+./interproscan.sh -appl ProDom,HAMAP,PANTHER,TIGRFAM,SUPERFAMILY,PRINTS,PIRSF,Gene3D,COILS,PROSITEPROFILES,PROSITEPATTERNS,Pfam,SMART,Coils -i /path/to/sequences.fasta
 ```
 
 A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
