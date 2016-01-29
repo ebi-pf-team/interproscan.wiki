@@ -1,8 +1,8 @@
 If InterProScan is taking a long time to run, consider the following:
 
-## Beware of Large Input Files
+## Consider Chunking Large Input Files
 
-If your input FASTA files contains a large number of inputs (especially if you are analysing nucleic acid sequences) then you may wish to consider splitting your input into smaller chunks. You can then submit the individual chunks to InterProScan and collate the results.
+If your input FASTA files contains a large number of sequences (especially nucleic acid sequences) then you may consider splitting your input into smaller chunks. You can then submit the smaller input files to InterProScan and collate the results afterwards.
 
 ## How to configure CPU usage? - Example cases
 
