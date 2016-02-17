@@ -160,3 +160,11 @@ $ ldd emboss/getorf
 	/lib64/ld-linux-x86-64.so.2 (0x00000034d7e00000)
 ```
 You will also find a discussion thread about that here [[Issue 11 | https://code.google.com/p/interproscan/issues/detail?id=11]] (on Google Code).
+
+## ncoils
+
+Instructions for compiling the "ncoils" binary can be found in the src/coils/ncoils/2.2.1/README file in your extracted InterProScan 5 distribution (release 5.17-56.0 onwards).
+
+## fingerPRINTScan
+
+Instructions for compiling the "fingerPRINTScan" binary can be found in the src/prints/fingerprintscan/3597/INSTALL file in your extracted InterProScan 5 distribution (release 5.17-56.0 onwards).
