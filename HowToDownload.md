@@ -8,7 +8,7 @@ To have a complete install of the InterProScan 5 software you need to complete t
 
 ### 1. Obtaining the core InterProScan software
 
-The compressed distribution is approximately **4 GB** and expands to approximately **10 GB**.
+The compressed distribution is approximately **4 GB** and expands to approximately **12 GB**.
 
 Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 
