@@ -12,7 +12,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 281 new methods from the SUPERFAMILY (1), PROSITE profiles (24) and PANTHER (256) databases.
 
 #### Other updates
-  * Upgraded the software dependencies of InterProScan, you will need to upgrade your Java version to Java 8
+  * Implemented support for Java 8 (you will need to upgrade your Java version to Java 8)
 
 #### Fixed issues
   * Fixed issues relating to file permissions and deletion of temporary directories 
