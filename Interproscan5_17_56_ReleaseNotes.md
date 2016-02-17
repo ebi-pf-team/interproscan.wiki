@@ -11,7 +11,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * An update to PROSITE patterns (20.119), PROSITE profiles (20.119).
   * Integration of 281 new methods from the SUPERFAMILY (1), PROSITE profiles (24) and PANTHER (256) databases.
 
-#### Software update
+#### Other updates
   * Upgraded the software dependencies of InterProScan, you will need to upgrade your Java version to Java 8
 
 #### Fixed issues
