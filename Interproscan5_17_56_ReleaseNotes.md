@@ -8,11 +8,14 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Data update
   * Synchronized with [InterPro version 56.0](http://www.ebi.ac.uk/interpro/release_notes.html).
-  * An update to HAMAP (201511.02).
-  * Integration of 399 new methods from the Pfam (273), SUPERFAMILY (1), PANTHER (48), CATH-Gene3D (11), HAMAP (43) and ProDom (1) databases.
+  * An update to PROSITE patterns (20.119), PROSITE profiles (20.119).
+  * Integration of 281 new methods from the SUPERFAMILY (1), PROSITE profiles (24) and PANTHER (256) databases.
+
+#### Software update
+  * Upgraded the software dependencies of InterProScan, you will need to upgrade your Java version to Java 8
 
 #### Fixed issues
-  * Fixed the temporary directory file permission issues related to PANTHER.
+  * Fixed issues relating to file permissions and deletion of temporary directories 
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
