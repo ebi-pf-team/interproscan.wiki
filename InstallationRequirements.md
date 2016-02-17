@@ -54,9 +54,9 @@ Java(TM) SE Runtime Environment (build 1.8.0_60-b27)
 Java HotSpot(TM) Server VM (build 25.60-b23, mixed mode)
 ```
 
-**The latest Interproscan release (v5.17-56.0) will only run with Java version 1.8+.** The third line should include "Java HotSpot (TM)"
+**The latest InterProScan release (v5.17-56.0) will only run with Java version 1.8+.** The third line should include "Java HotSpot (TM)"
 
-_InterProScan 5 will probably work with other Java versions 1.7+.  We have not tested this yet however and cannot support installations using this version of Java._
+_InterProScan 5 will probably work with other Java versions 1.8+.  We have not tested this yet however and cannot support installations using this version of Java._
 
 InterProScan 5 will also work if the version information reports the OpenJDK JVM,  though we have not extensively tested on OpenJDK. If InterProScan 5 fails to run on OpenJDK, you can  obtain and install the Oracle / Sun JVM. (See http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
@@ -64,19 +64,20 @@ InterProScan 5 will also work if the version information reports the OpenJDK JVM
 
 All tests have been run on Ubuntu 12.04.
 
-**Oracle JDK/JRE** for Interproscan 5.17-56.0 
+**Oracle JDK/JRE** for Interproscan 5.17-56.0 or later
 
 |**Version**|**Build**|**Operating System**|**Architecture**|**Status**|
 |:----------|:--------|:-------------------|:---------------|:---------|
 |1.8.074    |1.8.0_74-b02|Linux               |x64             |Works|
 |1.8.060    |1.8.0_60-b27|Linux               |x86             |Works     |
-
+|1.7.*    |-|Linux               |x86             |Doesn't work     |
 
 **OpenJDK** for Interproscan 5.17-56.0 
 
 |**Version**|**Operating System**|**Architecture**|**Status**|Misc|
 |:----------|:-------------------|:---------------|:---------|:---|
 |1.8.0\_66  |Linux               |x64             |Works     |
+|1.7.* |Linux               |x64             |Doesn't work      |
 
 **Oracle JDK/JRE** for Interproscan 5.16-55.0 
 
