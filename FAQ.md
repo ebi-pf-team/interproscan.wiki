@@ -4,7 +4,7 @@
 
 First check that you have the correct distribution for your system (32-bit or 64-bit).
 
-Please note that for some binaries (e.g. blastall and coils) only pre-compiled 32-bit binaries are available, so the 64-bit distribution contains these. This may or may not cause a problem on your system, but if you are using 64-bit Ubuntu you can try this (to enable you to run 32-bit binaries on a 64-bit system):
+Please note that for some binaries (e.g. blastall) only pre-compiled 32-bit binaries are available, so the 64-bit distribution contains these. This may or may not cause a problem on your system. If you are using 64-bit Linux you may need to add the ability to run 32-bit binaries on your particular 64-bit system. E.g. on versions of Ubuntu prior to version 14 you could try this:
 
 ```
 sudo apt-get install ia32-libs-multiarch
