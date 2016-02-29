@@ -405,6 +405,10 @@ Add unit test class to the [core/model/src/test/java/uk/ac/ebi/interpro/scan/mod
 2.
 Update the [SignatureLibraryReleaseTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/SignatureLibraryReleaseTest-context.xml) and [ProteinMatchesHolderTest-context.xml](https://github.com/ebi-pf-team/interproscan/tree/master/core/model/src/test/resources/uk/ac/ebi/interpro/scan/model/ProteinMatchesHolderTest-context.xml) files.
 
+# HTML and SVG output formats
+
+Add required information about the member database to [MatchDataSource.java](https://github.com/ebi-pf-team/interproscan/tree/master/core/web/src/main/java/uk/ac/ebi/interpro/scan/web/model/MatchDataSource.java). Also choose a colour to allocate to it [database.css](https://github.com/ebi-pf-team/interproscan/tree/master/core/web/src/main/webapp/resources/css/database.css).
+
 # Final integration steps
 
 ## Example of how to integrate new model classes to I5
