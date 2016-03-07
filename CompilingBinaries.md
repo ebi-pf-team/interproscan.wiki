@@ -175,4 +175,4 @@ make
 cd <interproscan-dir>
 cp src/prints/fingerprintscan/3597/fingerPRINTScan bin/prints/
 ```
-where <interproscan-dir> is the directory where you have installed InterProScan 5.
+where "<interproscan-dir>" is the directory where you have installed InterProScan 5.
