@@ -172,7 +172,7 @@ Instructions for compiling the "fingerPRINTScan" binary can be found in the src/
 cd src/prints/fingerprintscan/3597/
 ./configure
 make
-cd <interproscan-dir>
+cd _interproscan_dir
 cp src/prints/fingerprintscan/3597/fingerPRINTScan bin/prints/
 ```
-where "<interproscan-dir>" is the directory where you have installed InterProScan 5.
+where "\_interproscan\_dir" is the directory where you have installed InterProScan 5.
