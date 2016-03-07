@@ -167,7 +167,7 @@ Instructions for compiling the "ncoils" binary can be found in the src/coils/nco
 
 ## fingerPRINTScan
 
-Instructions for compiling the "fingerPRINTScan" binary can be found in the src/prints/fingerprintscan/3597/INSTALL file in your extracted InterProScan 5 distribution (release 5.17-56.0 onwards).
+Instructions for compiling the "fingerPRINTScan" binary can be found in the src/prints/fingerprintscan/3597/INSTALL file in your extracted InterProScan 5 distribution (release 5.17-56.0 onwards) and are summarised as below:
 ```
 cd src/prints/fingerprintscan/3597/
 ./configure
@@ -175,3 +175,4 @@ make
 cd <interproscan-dir>
 cp src/prints/fingerprintscan/3597/fingerPRINTScan bin/prints/
 ```
+where <interproscan-dir> is the directory where you have installed InterProScan 5.
