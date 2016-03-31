@@ -4,7 +4,7 @@ InterProScan 5's CONVERT mode allows you to reformat an existing InterProScan XM
 
 **Please note** it is NOT possible to reformat any non-XML format. XML is the richest data type and is therefore the only format which allows us to produce any other format of interest.
 
-For more information on InterProScan formats available see ([output formats | (https://github.com/ebi-pf-team/interproscan/wiki/OutputFormats)]).
+For more information on InterProScan formats available see [output formats](https://github.com/ebi-pf-team/interproscan/wiki/OutputFormats).
 
 To enable InterProScan 5 to run in CONVERT mode you need to set the mode option to 'CONVERT'.
 
