@@ -1,10 +1,10 @@
 ## Running InterProScan 5 in CONVERT mode
 
-The convert mode is designed to work only for XML documents created with the same version. This makes sure we can introduce new schema updates in the future. However the XML schema is stable and will only change, if we need to add new features for instance.
-
-You can use InterProScan 5's CONVERT mode to reformat your XML result file into any other possible output format (TSV, GFF3, SVG and HTML). For compatibility reasons you can also convert XML results into InterProScan 4.8 raw format (RAW). This will give our users enough time to migrate their pipeline to InterProScan 5.
+InterProScan 5's CONVERT mode allows you to reformat an existing InterProScan XML result file into any other possible output format (TSV, GFF3, SVG and HTML). For compatibility reasons you can also convert XML results into InterProScan 4.8 raw format (RAW). This will give our users enough time to migrate their pipeline to InterProScan 5.
 
 **Please note** it is NOT possible to reformat any non-XML format. XML is the richest data type and is therefore the only format which allows us to produce any other format of interest.
+
+For more information on InterProScan output formats see [OutputFormats].
 
 To enable InterProScan 5 to run in CONVERT mode you need to set the mode option to 'CONVERT'.
 
@@ -87,8 +87,3 @@ details.
 ```
 ./interproscan.sh -mode convert -f tsv,gff3,svg,raw -i /path/to/impact.xml -b /path/to/output_file_basename
 ```
-
-### Related issues
-
-  * Issue 27 (on Google Code)
-  * Issue 29 (on Google Code)
