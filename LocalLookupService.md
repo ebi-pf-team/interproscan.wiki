@@ -26,7 +26,7 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
 
   * Recommended minimum 2 cores (processors).
   * 4GB RAM (of which > 2GB will consumed by the service when you run it).
-  * An installation of Java, minimum version 6.
+  * The lookup service version 5.17-56.0 onwards requires Java 8 (previous versions required Java 6 or 7).
 
 ## Obtaining the Lookup Service
 
