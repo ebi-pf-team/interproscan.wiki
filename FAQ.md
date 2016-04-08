@@ -1,5 +1,7 @@
 # InterProScan 5 - Frequently Asked Questions
 
+
+
 ### 1.What should I do if one of the binaries included with InterProScan 5 doesn't work on my system?
 
 First check that you have the correct distribution for your system (32-bit or 64-bit).
@@ -66,3 +68,7 @@ The following guidance I would say is good practice, when you use InterProScan 5
 To give you an example about InterProScan's run time, inhouse we are able to annotate a complete Escherichia coli proteome (~3.000 protein sequences) on our farm (CLUSTER mode) within ~3hours.
 
 If you want to annotate huge ammounts of protein sequences we would strongly recommend to chunk your input sequences into chunks for lets say 3000 sequences. If you are analysing nucleic acid sequences, the chunk size should be even smaller. And then you would run individual InterProScan jobs for each chunk file. That way you make sure you get intermediate results and if lets say your InterProScan program crashes on half way you do not lose everything.
+
+### 8. Should I filter by e-value?
+
+The e-values are specific to each individual InterPro member database and therefore cannot be compared directly, or a single threshold applied to them all.  This is because some member databases use the e-values for post-processing (e.g. SMART, Panther), others just output it as part of their results but actually use other measures for filtering of results (e.g. Pfam and the Hmmer GA cut-off). Therefore as far as InterProScan is concerned, if a match is in the output then it is a match!
