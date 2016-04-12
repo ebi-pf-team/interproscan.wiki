@@ -21,3 +21,7 @@ We are aware that on some Ubuntu machines, some of the tests in uk.ac.ebi.interp
 ```
 mvn -Dmaven.test.skip=true clean install
 ```
+
+###4.  Cluster mode problems on SGE/SLURM
+
+The cluster mode (-mode cluster) on some SGE/SLURM clusters is nor working.
