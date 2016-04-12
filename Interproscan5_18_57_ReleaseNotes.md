@@ -12,7 +12,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 639 new methods from the Pfam (80), SUPERFAMILY (11), ProDom (6), SMART (279) and PANTHER (263) databases.
 
 #### Other updates
-  * A minor update to fingerPRINTScan binary (used for PRINTS analysis) such that it works out of the box on a wider range of modern linux systems.
+  * Minor update to fingerPRINTScan binary (used for PRINTS analysis) such that it works out of the box on a wider range of modern linux systems.
   * Improved performance when analysing large input sets particularly in the default (standalone) mode.
 
 #### Fixed issues
