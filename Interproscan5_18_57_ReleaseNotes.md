@@ -16,7 +16,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Improved performance when analysing large input sets particularly in the default (standalone) mode.
 
 #### Fixed issues
-  *  Fixed an issue when running InterProScan in cluster mode (--mode cluster) on SGE/SLURM, where in certain scenarios InterProScan would run forever.
+  *  Fixed issues encountered when running InterProScan in cluster mode (--mode cluster) on SGE/SLURM, where in certain scenarios InterProScan would run forever.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
