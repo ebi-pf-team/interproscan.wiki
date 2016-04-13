@@ -54,7 +54,7 @@ Java(TM) SE Runtime Environment (build 1.8.0_60-b27)
 Java HotSpot(TM) Server VM (build 25.60-b23, mixed mode)
 ```
 
-**The latest InterProScan release (v5.17-56.0) will only run with Java version 1.8+.** The third line should include "Java HotSpot (TM)"
+**The newer InterProScan releases (v5.17-56.0 or later) will only run with Java version 1.8+.** The third line should include "Java HotSpot (TM)"
 
 _InterProScan 5 will probably work with other Java versions 1.8+.  We have not tested this yet however and cannot support installations using this version of Java._
 
