@@ -35,7 +35,7 @@ wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.18-57.0/interproscan-5.18
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.18-57.0/interproscan-5.18-57.0-32-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5.18-57.0-32-bit.tar.gz5
+md5sum -c interproscan-5.18-57.0-32-bit.tar.gz.md5
 # Must return *interproscan-5.18-57.0-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
@@ -84,7 +84,7 @@ wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-10.0.tar.
 This is a very large file, (approximately 12 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-10.0.tar.gz5
+md5sum -c panther-data-10.0.tar.gz.md5
 # This must return *panther-data-10.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
