@@ -1,5 +1,7 @@
 ## Installation requirements
 
+InterProScan is developed to run on Linux. There are no versions planned for Windows or Apple (MAC OS X) operating systems. This is due to constraints in the various third-party binaries that InterProScan runs.
+
 Note that InterProScan and the individual member database analyses are  processor and memory intensive.
 
 A minimum recommended specification is 2 cores and 4 GB of RAM, which will allow the analysis of perhaps 5 - 10 sequences at one go.
