@@ -56,7 +56,7 @@ make install
 ## Hmmer 3
 
 Instructions for downloading and compiling Hmmer 3.1b1 can be found at:
-http://www.ebi.ac.uk/Tools/hmmer/software
+http://hmmer.org/download.html
 
 ## BLASTALL
 **Version 2.2.6**
