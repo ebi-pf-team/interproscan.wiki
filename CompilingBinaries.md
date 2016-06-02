@@ -3,8 +3,8 @@
 The binaries that we distribute with InterProScan should work on most linux systems. However, in some cases they may not work on a particular system. If this happens you need to compile the binary on your own system in order for it to work.
 
 Once a binary has been compiled you can either:
-- Replace the file(s) in the relevant bin subdirectory in your InterProScan installation
-- Or you can update the location of the binary in the interproscan.properties configuration to point to your newly compiled file(s)
+- Replace the binary in the relevant bin subdirectory in your InterProScan installation with your newly compiled version
+- Or update the location of the binary in your interproscan.properties configuration to point to your newly compiled version
 
 ## Pfscan
 
