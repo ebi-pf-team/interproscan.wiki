@@ -15,7 +15,7 @@ SUPERFAMILY (1), HAMAP (43) and PANTHER (179) databases.
 
 #### Other Updates
   * Improvement on Gene3D analysis performance when processing a large number of input sequences.
-  * A CDD matche will be reported as a "rpsblast-match" in the XML output. The XML schema is defined by an updated XSD file which can be found at http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5/interproscan-model-1.3.xsd
+  * CDD matches are reported as "rpsblast-match" in the XML output. The XML schema is defined by an updated XSD file which can be found at http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5/interproscan-model-1.3.xsd
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
