@@ -251,8 +251,8 @@ Example usage:
 ### Included Analyses
 
 This distribution of InterProScan includes:
-  * [COILS](http://www.ch.embnet.org/software/COILS_form.html)
   * [CDD](http://www.ncbi.nlm.nih.gov/Structure/cdd/cdd.shtml)
+  * [COILS](http://www.ch.embnet.org/software/COILS_form.html)
   * [Gene3D](http://gene3d.biochem.ucl.ac.uk/Gene3D/)
   * [HAMAP](http://hamap.expasy.org/)
   * [PANTHER](http://www.pantherdb.org/)
