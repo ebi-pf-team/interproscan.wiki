@@ -221,10 +221,10 @@ Note that this option **will overwrite** existing files with the same path / nam
 Option that provides mappings from matches to pathway information, which is based on the matched manually curated InterPro entries. (IMPLIES -iprlookup option).
 The different pathways databases that I5 provides cross links
 to are:
-  * MetaCyc
-  * UniPathway
   * KEGG
+  * MetaCyc
   * Reactome
+  * UniPathway
 
 #### -t / --seqtype (optional)
 
