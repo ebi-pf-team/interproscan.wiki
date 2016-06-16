@@ -117,6 +117,7 @@ Available analyses:
                        ProDom (XXXX.X) : ProDom is a comprehensive set of protein domain families automatically generated from the UniProt Knowledge Database.
                         Hamap (XXXXXX.XX) : High-quality Automated and Manual Annotation of Microbial Proteomes
                         SMART (X.X) : SMART allows the identification and analysis of domain architectures based on Hidden Markov Models or HMMs
+                          CDD (X.XX) : Prediction of CDD domains in Proteins
               ProSiteProfiles (XX.XXX) : PROSITE consists of documentation entries describing protein domains, families and functional sites as well as associated patterns and profiles to identify them
               ProSitePatterns (XX.XXX) : PROSITE consists of documentation entries describing protein domains, families and functional sites as well as associated patterns and profiles to identify them
                   SUPERFAMILY (X.XX) : SUPERFAMILY is a database of structural and functional annotation for all proteins and genomes.
@@ -175,7 +176,7 @@ If you wish to specifically run two or more analyses you can include multiple **
 
 or you can use a single **-appl** option with a comma-separated list of analyses:
 ```
-./interproscan.sh -appl ProDom,HAMAP,PANTHER,TIGRFAM,SUPERFAMILY,PRINTS,PIRSF,Gene3D,COILS,PROSITEPROFILES,PROSITEPATTERNS,Pfam,SMART -i /path/to/sequences.fasta
+./interproscan.sh -appl CDD,COILS,Gene3D,HAMAP,PANTHER,Pfam,PIRSF,PRINTS,ProDom,PROSITEPATTERNS,PROSITEPROFILES,SMART,SUPERFAMILY,TIGRFAM -i /path/to/sequences.fasta
 ```
 
 A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
@@ -250,24 +251,25 @@ Example usage:
 ### Included Analyses
 
 This distribution of InterProScan includes:
-  * [ProDom](http://prodom.prabi.fr/prodom/current/html/home.php)
+  * [COILS](http://www.ch.embnet.org/software/COILS_form.html)
+  * [CDD](http://www.ncbi.nlm.nih.gov/Structure/cdd/cdd.shtml)
+  * [Gene3D](http://gene3d.biochem.ucl.ac.uk/Gene3D/)
   * [HAMAP](http://hamap.expasy.org/)
   * [PANTHER](http://www.pantherdb.org/)
-  * [TIGRFAMs](http://www.jcvi.org/cgi-bin/tigrfams/index.cgi)
-  * [SUPERFAMILY](http://supfam.cs.bris.ac.uk/SUPERFAMILY/)
-  * [PRINTS](http://www.bioinf.manchester.ac.uk/dbbrowser/PRINTS/index.php)
-  * [PIRSF](http://pir.georgetown.edu/pirwww/dbinfo/pirsf.shtml)
-  * [Gene3D](http://gene3d.biochem.ucl.ac.uk/Gene3D/)
-  * [COILS](http://www.ch.embnet.org/software/COILS_form.html)
-  * [PROSITE](http://prosite.expasy.org/) (Profiles and Patterns)
   * [Pfam](http://pfam.sanger.ac.uk/)
+  * [PIRSF](http://pir.georgetown.edu/pirwww/dbinfo/pirsf.shtml)
+  * [PRINTS](http://www.bioinf.manchester.ac.uk/dbbrowser/PRINTS/index.php)
+  * [ProDom](http://prodom.prabi.fr/prodom/current/html/home.php)
+  * [PROSITE](http://prosite.expasy.org/) (Profiles and Patterns)
   * [SMART](http://smart.embl-heidelberg.de/) (unlicensed components only by default - this analysis has simplified post-processing that includes an E-value filter, however you should not expect it to give the same match output as the fully licensed version of SMART)
+  * [SUPERFAMILY](http://supfam.cs.bris.ac.uk/SUPERFAMILY/)
+  * [TIGRFAMs](http://www.jcvi.org/cgi-bin/tigrfams/index.cgi)
 
 A number of other analyses are available in InterProScan 5.  These analyses use licensed code and data provided by third parties.  If you wish to run these analyses it will be necessary for you to obtain a licence from the vendor and configure your local InterProScan 5 installation to use these:
   * [Phobius](http://phobius.sbc.su.se/) (licensed software)
+  * [SignalP](http://www.cbs.dtu.dk/services/SignalP/)
   * [SMART](http://smart.embl-heidelberg.de/) (licensed components)
   * [TMHMM](http://www.cbs.dtu.dk/services/TMHMM/)
-  * [SignalP](http://www.cbs.dtu.dk/services/SignalP/)
 
 The InterPro team would like to thank the developers and maintainers of all of these analyses for their valued and on-going support.
 
