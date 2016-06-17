@@ -43,10 +43,10 @@ cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.19-58.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.19-58.0.tar.gz5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.19-58.0.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_5.19-58.0.tar.gz5
+md5sum -c lookup_service_5.19-58.0.tar.gz.md5
 # Must return *lookup_service_5.19-58.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
