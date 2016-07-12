@@ -10,7 +10,7 @@ If your input FASTA files contains a large number of sequences (especially nucle
 
 You want to analysis sequences on a single machine using a certain amount of available cores.
 
-Let's say your super machine has 16 cores available and you want to use all of them. How would you do that?
+Let's say your super machine has 40 cores available and you want to use all or most of the cores. How would you do that?
 
 In your InterProScan properties file edit the following properties to:
 
@@ -18,7 +18,7 @@ In your InterProScan properties file edit the following properties to:
 #Number of embedded workers at start time
 number.of.embedded.workers=1
 #Maximum number of embedded workers
-maxnumber.of.embedded.workers=9
+maxnumber.of.embedded.workers=35
 
 #hmmer cpu options for the different jobs
 hmmer3.hmmsearch.cpu.switch.pfama=--cpu 1
@@ -44,12 +44,12 @@ So the best way to find out how to set the maxnumber of embedded workers is to s
 | **Threads** | **Cores used** |
 |:------------|:---------------|
 |master process|1               |
-|15 embedded worker (15x1)|15              |
-| **total # of cores** | **16**         |
+|35 embedded worker (35x1)|35              |
+| **total # of cores** | **36**         |
 
-So if there are 16 cores on your machine then you should set this number to 15. You could also change the number of CPUs used by the binaries, which will have an impact on how many embedded workers you could maximum have.
+So if there are 40 cores on your machine then you should set this number to 35. You could also change the number of CPUs used by the binaries, which will have an impact on how many embedded workers you could maximum have.
 
-For example, if you set the cpu usage for all binaries to 3, then you would be able to set the maximum number of embedded workers to 5 (1 master core + (5 * 3) embedded worker cores = 16 cores total). This would allow less binary jobs to run simultaneously, but each would run faster than if they were using 1 cpu each.
+For example, if you set the cpu usage for all binaries to 4, then you would be able to set the maximum number of embedded workers 9 (1 master core + (9 * 4) embedded worker cores = 36 cores total). This would allow less binary jobs to run simultaneously, but each would run faster than if they were using 1 cpu each.
 
 #### Case 2: Running InterProScan in CLUSTER mode
 
