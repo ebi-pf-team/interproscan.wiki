@@ -63,11 +63,11 @@ Galaxy tools and workflows for sequence analysis with applications in molecular 
 
 If a simple test of InterProScan 5 fails please check your installed version of Java is suitable, see [installation requirements](InstallationRequirements) for more details.
 
-### 8.How to analyse a huge amount of protein sequences (>3000)?
+### 8.How to analyse a huge amount of protein sequences (>30000)?
 The following guidance I would say is good practice, when you use InterProScan 5 to annotate large sequence sets.
-To give you an example about InterProScan's run time, inhouse we are able to annotate a complete Escherichia coli proteome (~3.000 protein sequences) on our farm (CLUSTER mode) within ~3hours.
+To give you an example about InterProScan's run time, inhouse we are able to annotate a complete Escherichia coli proteome (~3.000 protein sequences) on our farm (CLUSTER mode) within ~2hours.
 
-If you want to annotate huge ammounts of protein sequences we would strongly recommend to chunk your input sequences into chunks for lets say 3000 sequences. If you are analysing nucleic acid sequences, the chunk size should be even smaller. And then you would run individual InterProScan jobs for each chunk file. That way you make sure you get intermediate results and if lets say your InterProScan program crashes on half way you do not lose everything.
+If you want to annotate huge ammounts of protein sequences we would strongly recommend to chunk your input sequences into chunks for lets say 30,000 sequences. If you are analysing nucleic acid sequences, the chunk size should be even smaller. And then you would run individual InterProScan jobs for each chunk file. That way you make sure you get intermediate results and if lets say your InterProScan program crashes on half way you do not lose everything.
 
 ### 8. Should I filter by e-value?
 
