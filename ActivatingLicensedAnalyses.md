@@ -11,16 +11,16 @@ Website: http://phobius.sbc.su.se/
 
 Files required by InterProScan:
 
-./bin/phobius/1.01/decodeanhmm
-./bin/phobius/1.01/phobius.model
-./bin/phobius/1.01/phobius.options
-./bin/phobius/1.01/phobius.pl
+- bin/phobius/1.01/decodeanhmm
+- bin/phobius/1.01/phobius.model
+- bin/phobius/1.01/phobius.options
+- bin/phobius/1.01/phobius.pl
 
 Example inteproscan.properties configuration:
-
+```
 phobius.signature.library.release=1.01
 binary.phobius.pl.path=bin/phobius/1.01/phobius.pl
-
+```
 
 ###SignalP
 
@@ -28,22 +28,22 @@ Website: http://www.cbs.dtu.dk/services/SignalP/
 
 Files required by InterProScan:
 
-./bin/signalp/4.1/signalp
-./bin/signalp/4.1/bin/nnhowplayer.Linux_i386	
-./bin/signalp/4.1/bin/nnhowplayer.Linux_i486	
-./bin/signalp/4.1/bin/nnhowplayer.Linux_i586	
-./bin/signalp/4.1/bin/nnhowplayer.Linux_i686	
-./bin/signalp/4.1/bin/nnhowplayer.Linux_ia64	
-./bin/signalp/4.1/bin/nnhowplayer.Linux_x86_64
+- bin/signalp/4.1/signalp
+- bin/signalp/4.1/bin/nnhowplayer.Linux_i386	
+- bin/signalp/4.1/bin/nnhowplayer.Linux_i486	
+- bin/signalp/4.1/bin/nnhowplayer.Linux_i586	
+- bin/signalp/4.1/bin/nnhowplayer.Linux_i686	
+- bin/signalp/4.1/bin/nnhowplayer.Linux_ia64	
+- bin/signalp/4.1/bin/nnhowplayer.Linux_x86_64
 
 Example inteproscan.properties configuration:
-
+```
 signalp_euk.signature.library.release=4.1
 signalp_gram_positive.signature.library.release=4.1
 signalp_gram_negative.signature.library.release=4.1
 binary.signalp.path=bin/signalp/4.1/signalp
 signalp.perl.library.dir=bin/signalp/4.1/lib
-
+```
 
 ###TMHMM
 
@@ -51,10 +51,11 @@ Website: http://www.cbs.dtu.dk/services/TMHMM/
 
 Files required by InterProScan:
 
-./bin/tmhmm/2.0c/decodeanhmm
-./data/tmhmm/2.0c/TMHMM2.0c.model
+- bin/tmhmm/2.0c/decodeanhmm
+- data/tmhmm/2.0c/TMHMM2.0c.model
 
 Example inteproscan.properties configuration:
-
+```
 tmhmm.signature.library.release=2.0c
 binary.tmhmm.path=bin/tmhmm/2.0c/decodeanhmm
+```
