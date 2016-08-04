@@ -11,6 +11,7 @@
     * [Running InterProScan in CLUSTER Mode](ClusterMode)
     * [Running InterProScan in CONVERT mode](ConvertMode)
     * [CPU usage guide](ImprovingPerformance)
+    * [Activating Licensed Analyses](ActivatingLicensedAnalyses)
     * [Providing your feedback](Feedback)
     * [Known issues](KnownIssues)
     * [InterProScan FAQs](FAQ)
