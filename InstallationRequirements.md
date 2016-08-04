@@ -13,8 +13,8 @@ Software requirements:
   * Python 2.7.x
   * Oracle's Java JDK/JRE version 8 (required by InterProScan 5.17-56.0 onwards). Earlier InterProScan release versions required Java 6 (version 6u4 and above) or Java 7.
   * Environment variables set
-    * JAVA\_HOME should point to the location of the JVM
-    * $JAVA\_HOME/bin should be added to the CLASSPATH
+    * $JAVA\_HOME should point to the location of the JVM
+    * $JAVA\_HOME/bin should be added to the $PATH
 
 #### Which version of Linux am I running?
 
