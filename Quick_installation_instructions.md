@@ -14,7 +14,7 @@ md5sum -c interproscan-5.19-58.0-64-bit.tar.gz.md5
 ```
 ### Extract the tar ball:
 ```
-tar -pxvzf interproscan-5.19-58.0-*-bit.tar.gz
+tar -pxvzf interproscan-5.19-58.0-64-bit.tar.gz
 ```
 ### Test run the application
 #### Change directory into the installation directory
