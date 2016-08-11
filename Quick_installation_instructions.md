@@ -24,9 +24,9 @@ cd interproscan-5.19-58.0
 
 #### Test with using the lookup match service
 ```
-./interproscan.sh - test_all_appl.fasta -b test_all_appl.output.with_lookup
+./interproscan.sh -i test_all_appl.fasta -b test_all_appl.output.with_lookup
 ```
 #### Test without using the lookup match service
 ```
-./interproscan.sh - test_all_appl.fasta -dp -b test_all_appl.output.no_lookup
+./interproscan.sh -i test_all_appl.fasta -dp -b test_all_appl.output.no_lookup
 ```
