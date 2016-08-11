@@ -17,8 +17,16 @@ md5sum -c interproscan-5.19-58.0-64-bit.tar.gz.md5
 tar -pxvzf interproscan-5.19-58.0-*-bit.tar.gz
 ```
 ### Test run the application
+#### Change directory into the installation directory
+```
+cd interproscan-5.19-58.0
+```
+
+#### Test with using the lookup match service
+```
+./interproscan.sh - test_all_appl.fasta -b test_all_appl.output.with_lookup
+```
+#### Test without using the lookup match service
 ```
 ./interproscan.sh - test_all_appl.fasta -dp -b test_all_appl.output.no_lookup
-and also
-./interproscan.sh - test_all_appl.fasta -b test_all_appl.output.with_lookup
 ```
