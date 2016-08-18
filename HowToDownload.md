@@ -1,6 +1,6 @@
 ## Obtaining a copy of InterProScan 5
 
-To have a complete install of the InterProScan 5 software you need to complete the following 3 steps:
+Firstly check your system satisfies the [installation requirements](InstallationRequirements). To install the InterProScan 5 software you then need to complete the following steps:
 
   1. [Install the core InterProScan software](#1-obtaining-the-core-interproscan-software)
   1. [Install Panther Models](#2-installing-panther-models)
