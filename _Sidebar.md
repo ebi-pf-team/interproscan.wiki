@@ -31,6 +31,7 @@
     * [Precalculated Match Lookup](PrecalculatedMatchLookup)
     * [Cluster mode setup for LSF](LsfClusterModeSetup)
   * Previous releases
+    * [5.19-58.0](i5_19_58)
     * [5.18-57.0](i5_18_57)
     * [5.17-56.0](i5_17_56)
     * [5.16-55.0](i5_16_55)
