@@ -12,9 +12,6 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * An update to Pfam version 30.0
   * Integration of 780 new methods from the CDD (687), Pfam (26), SUPERFAMILY (1), PANTHER (46), TIGRFAMs (2), HAMAP (1) and SFLD (17) databases. 
 
-#### Other Updates
-  * 
-
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
 
