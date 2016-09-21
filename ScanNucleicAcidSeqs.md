@@ -62,7 +62,7 @@ Please note: non unique identifiers are not supported. InterProScan 5 will exit 
 
 To improve InterProScan performance while running large nucleotide input files (> 2,000 sequences) you can:
 
-1. Chunk the input and then send the chunks to InterProScan or...
+1. Chunk the input and then send the chunks to InterProScan and/or...
 
 2. First use an external program to translate your input. There are various options, one of which is emboss-transeq (http://emboss.open-bio.org/rel/rel6/apps/transeq.html) from emboss. If you use transeq then please use the -clean option to change STOP codon positions from '*' to 'X' because Interproscan does not accept sequences with the '*' character.
 
