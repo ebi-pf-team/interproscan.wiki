@@ -16,6 +16,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Fixed issues
   *  Re-built the SFLD binaries supplied by default with InterProScan such that they now also work on Red Hat Linux 6.x.
+  *  InterProScan does not block if the user home directory is not defined.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
