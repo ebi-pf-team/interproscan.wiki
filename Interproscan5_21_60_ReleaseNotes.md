@@ -8,7 +8,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Data Update
   * Synchronized with [InterPro version 60.0](http://www.ebi.ac.uk/interpro/release_notes.html).
-  * New member database MobiDB lite (1.0).
+  * New member database MobiDB Lite (1.0).
   * Integration of 107 new methods from the CDD (101) and PANTHER (6) databases.
 
 #### Other updates
