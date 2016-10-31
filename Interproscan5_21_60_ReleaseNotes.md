@@ -12,7 +12,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 107 new methods from the CDD (101) and PANTHER (6) databases.
 
 #### Other updates
-  *  Residue annotation information is now available from the CDD and SFLD databases, which is displayed in the XML and HTML [output formats](https://github.com/ebi-pf-team/interproscan/wiki/OutputFormats) where available. This feature is enabled by default, see also the latest [usage instructions](HowToRun).
+  *  Residue annotation information is now available from the CDD and SFLD databases, which is displayed in the XML and HTML [output formats](https://github.com/ebi-pf-team/interproscan/wiki/OutputFormats) where available. This feature is enabled by default, see also the latest [usage instructions](HowToRun). If you parse InterProScan XML output files then your parsers may need to be changed. 
 
 #### Fixed issues
   *  Re-built the SFLD binaries supplied by default with InterProScan such that they now also work on Red Hat Linux 6.x.
