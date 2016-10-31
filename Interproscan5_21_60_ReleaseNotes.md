@@ -12,6 +12,9 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Residue annotation from the CDD and SFLD databases.
   * Integration of 107 new methods from the CDD (101) and PANTHER (6) databases.
 
+#### Fixed issues
+  *  Re-built the SFLD binaries supplied by default with InterProScan such that they now also work on Red Hat Linux 6.x.
+
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
 
