@@ -105,6 +105,9 @@ interhelp@ebi.ac.uk
                                             input sequences (dna/rna (n)
                                             or protein (p)).  The default
                                             sequence type is protein.
+ -x,--exclude-sites                         Optional, excludes sites from
+                                            the XML output
+
 Copyright (c) EMBL European Bioinformatics Institute, Hinxton, Cambridge,
 UK. (http://www.ebi.ac.uk) The InterProScan software itself is provided
 under the Apache License, Version 2.0
@@ -114,7 +117,8 @@ licensing - please see the individual member database websites for
 details.
 Available analyses:
                       TIGRFAM (XX.X) : TIGRFAMs are protein families based on Hidden Markov Models or HMMs
-                       ProDom (XXXX.X) : ProDom is a comprehensive set of protein domain families automatically generated from the UniProt Knowledge Database.
+                         SFLD (X.X) : SFLDs are protein families based on Hidden Markov Models or HMMs
+                        ProDom (XXXX.X) : ProDom is a comprehensive set of protein domain families automatically generated from the UniProt Knowledge Database.
                         Hamap (XXXXXX.XX) : High-quality Automated and Manual Annotation of Microbial Proteomes
                         SMART (X.X) : SMART allows the identification and analysis of domain architectures based on Hidden Markov Models or HMMs
                           CDD (X.XX) : Prediction of CDD domains in Proteins
@@ -127,6 +131,7 @@ Available analyses:
                         PIRSF (X.XX) : The PIRSF concept is being used as a guiding principle to provide comprehensive and non-overlapping clustering of UniProtKB sequences into a hierarchical order to reflect their evolutionary relationships.
                          Pfam (XX.X) : A large collection of protein families, each represented by multiple sequence alignments and hidden Markov models (HMMs)
                         Coils (X.X) : Prediction of Coiled Coil Regions in Proteins
+                   MobiDBLite (X.X) : Prediction of disordered domains Regions in Proteins
 
 Deactivated analyses:
         SignalP_GRAM_POSITIVE (X.X) : Analysis SignalP_GRAM_POSITIVE-X.X is deactivated, because the following parameters are not set in the interproscan.properties file: binary.signalp.4.0.path
@@ -176,7 +181,7 @@ If you wish to specifically run two or more analyses you can include multiple **
 
 or you can use a single **-appl** option with a comma-separated list of analyses:
 ```
-./interproscan.sh -appl CDD,COILS,Gene3D,HAMAP,PANTHER,Pfam,PIRSF,PRINTS,ProDom,PROSITEPATTERNS,PROSITEPROFILES,SMART,SUPERFAMILY,TIGRFAM -i /path/to/sequences.fasta
+./interproscan.sh -appl CDD,COILS,Gene3D,HAMAP,MobiDBLite,PANTHER,Pfam,PIRSF,PRINTS,ProDom,PROSITEPATTERNS,PROSITEPROFILES,SFLD,SMART,SUPERFAMILY,TIGRFAM -i /path/to/sequences.fasta
 ```
 
 A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
@@ -255,12 +260,14 @@ This distribution of InterProScan includes:
   * [COILS](http://www.ch.embnet.org/software/COILS_form.html)
   * [Gene3D](http://gene3d.biochem.ucl.ac.uk/Gene3D/)
   * [HAMAP](http://hamap.expasy.org/)
+  * [MOBIDB](http://mobidb.bio.unipd.it/)
   * [PANTHER](http://www.pantherdb.org/)
   * [Pfam](http://pfam.sanger.ac.uk/)
   * [PIRSF](http://pir.georgetown.edu/pirwww/dbinfo/pirsf.shtml)
   * [PRINTS](http://www.bioinf.manchester.ac.uk/dbbrowser/PRINTS/index.php)
   * [ProDom](http://prodom.prabi.fr/prodom/current/html/home.php)
   * [PROSITE](http://prosite.expasy.org/) (Profiles and Patterns)
+  * [SFLD](http://sfld.rbvi.ucsf.edu/django/)
   * [SMART](http://smart.embl-heidelberg.de/) (unlicensed components only by default - this analysis has simplified post-processing that includes an E-value filter, however you should not expect it to give the same match output as the fully licensed version of SMART)
   * [SUPERFAMILY](http://supfam.cs.bris.ac.uk/SUPERFAMILY/)
   * [TIGRFAMs](http://www.jcvi.org/cgi-bin/tigrfams/index.cgi)
