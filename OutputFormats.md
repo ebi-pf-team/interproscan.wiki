@@ -100,6 +100,30 @@ XML representation of the matches - this is the richest form of the data. The XM
                 </locations>
             </superfamilyhmmer3-match>
 ...
+            <rpsblast-match>
+                <signature ac="cd08964" desc="L-asparaginase_II" name="L-asparaginase_II">
+                    <models>
+                        <model ac="cd08964" desc="L-asparaginase_II" name="L-asparaginase_II"/>
+                    </models>
+                    <signature-library-release library="CDD" version="3.14"/>
+                </signature>
+                <locations>
+                    <rpsblast-location evalue="8.66035E-152" score="433.09" start="50" end="364">
+                        <sites>
+                            <rpsblast-site description="homotetramer interface" numLocations="51">
+<site-locations>
+    <site-location residue="Y" start="271" end="271"/>
+    <site-location residue="R" start="246" end="246"/>
+    <site-location residue="Y" start="229" end="229"/>
+    ...
+</site-locations>
+                            </rpsblast-site>
+                            ...
+                        </sites>
+                    </rpsblast-location>
+                </locations>
+            </rpsblast-match>
+            ...
         </matches>
     </protein>
 </protein-matches>
