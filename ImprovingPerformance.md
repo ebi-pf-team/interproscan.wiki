@@ -6,7 +6,7 @@ If your input FASTA files contains a large number of sequences (especially nucle
 
 ## How to configure CPU usage? - Example cases
 
-#### Case 1: Running InterProScan in STANDALONE mode
+#### Case 1: Running InterProScan in STANDALONE mode (default)
 
 You want to analysis sequences on a single machine using a certain amount of available cores.
 
