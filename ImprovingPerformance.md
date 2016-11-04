@@ -4,6 +4,13 @@ If InterProScan is taking a long time to run, consider the following:
 
 If your input FASTA files contains a large number of sequences (especially nucleic acid sequences) then you may consider splitting your input into smaller chunks. You can then submit the smaller input files to InterProScan and collate the results afterwards.
 
+## Review Your Command Line Input Options
+
+Do you need all the output InterProScan supplies by default? See [How to run InterProScan](HowToRun) for more details, for example you may consider options such as:
+- Do you require all applications (see -appl option)?
+- Do you require residue level annotation (see -x option)?
+- Make use of the default lookup service, or your own local lookup service to avoid the need for calculating known results again (on by default).
+
 ## How to configure CPU usage? - Example cases
 
 #### Case 1: Running InterProScan in STANDALONE mode (default)
