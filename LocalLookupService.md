@@ -128,10 +128,22 @@ This should return an XML file containing match data (you may need to "view sour
 
 To configure your local installation of InterProScan 5 to use your lookup service, edit the `interproscan.properties` file and set the property `precalculated.match.lookup.service.url` to point to your service.
 
-**For example**, if you are running the server on a machine named **lookup** on **port 8080**, you should set the property as follows:
+Replace **<host>** with the machine name and **<port>** with the port number your server is running on:
 
 ```
-precalculated.match.lookup.service.url=http://lookup:8080
+precalculated.match.lookup.service.url=http://<host>:<port>
+```
+
+**For example**, if you are running the server on a machine named **lookuphost** on **port 8080**, you should set the property as follows:
+
+```
+precalculated.match.lookup.service.url=http://lookuphost:8080
+```
+
+**Or** if you are running the server on locally on **port 8080**, you should set the property as follows:
+
+```
+precalculated.match.lookup.service.url=http://localhost:8080
 ```
 
 You can also substitute the server name with an IP address if necessary.
