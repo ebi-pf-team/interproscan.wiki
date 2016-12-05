@@ -24,7 +24,7 @@ These two equivalent commands will output the results in XML and HTML format.
 
 ## Tab-separated values format (TSV)
 
-Basic tab delimited format. Ouput proteins with a domain hit.
+Basic tab delimited format. Includes only those proteins with a domain hit.
 
 ### Example Output
 ```
