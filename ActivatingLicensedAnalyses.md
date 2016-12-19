@@ -58,4 +58,7 @@ Example inteproscan.properties configuration:
 ```
 tmhmm.signature.library.release=2.0c
 binary.tmhmm.path=bin/tmhmm/2.0c/decodeanhmm
+
+tmhmm.model.path=data/tmhmm/2.0c/TMHMM2.0c.model
+
 ```
