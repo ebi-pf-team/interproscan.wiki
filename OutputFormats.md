@@ -24,7 +24,7 @@ These two equivalent commands will output the results in XML and HTML format.
 
 ## Tab-separated values format (TSV)
 
-Basic tab delimited format.
+Basic tab delimited format. Outputs only those sequences with domain matches.
 
 ### Example Output
 ```
