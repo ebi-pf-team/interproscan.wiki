@@ -109,7 +109,7 @@ property to point to the correct location:
 panther.models.dir=PATH_TO/panther/10.0/model
 ```
 
-### 3. Using the Pre-calculated Match Lookup Service
+### 3. Using the Local Pre-calculated Match Lookup Service (Optional)
 
 The pre-calculated match lookup web service is able to provide matches to more than 30 million protein sequences, including all of the sequence in UniProtKB. InterProScan 5 uses this service to retrieve pre-calculated matches, reducing the need for compute on your server and speeding up the response time.
 
