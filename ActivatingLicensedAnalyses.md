@@ -25,6 +25,8 @@ binary.phobius.pl.path=bin/phobius/1.01/phobius.pl
 ###SignalP
 
 Website: http://www.cbs.dtu.dk/services/SignalP/
+For academic users there is a download site at: http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp 
+Other users are requested to contact software@cbs.dtu.dk.
 
 Files required by InterProScan:
 
