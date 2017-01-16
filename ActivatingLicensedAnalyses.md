@@ -7,7 +7,7 @@ An example of how to activate the Phobius 1.01, SignalP 4.1 and TMHMM 2.0 analys
 
 ###Phobius
 
-Website: http://phobius.sbc.su.se/
+Website: http://phobius.sbc.su.se/data.html
 
 Files required by InterProScan:
 
@@ -51,6 +51,8 @@ signalp.perl.library.dir=bin/signalp/4.1/lib
 ###TMHMM
 
 Website: http://www.cbs.dtu.dk/services/TMHMM/
+
+There is a download page http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm for academic users; other users are requested to contact CBS Software Package Manager at software@cbs.dtu.dk. 
 
 Files required by InterProScan:
 
