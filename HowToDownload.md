@@ -111,11 +111,9 @@ panther.models.dir=PATH_TO/panther/10.0/model
 
 ### 3. Using the Local Pre-calculated Match Lookup Service (Optional)
 
-The pre-calculated match lookup web service is able to provide matches to more than 30 million protein sequences, including all of the sequence in UniProtKB. InterProScan 5 uses this service to retrieve pre-calculated matches, reducing the need for compute on your server and speeding up the response time.
+The pre-calculated match lookup web service is able to provide matches to more than 30 million protein sequences, including all of the sequence in UniProtKB. By default InterProScan 5 is configured (in the interproscan.properties file) to use the web service hosted at the EBI. Your servers will need to have external access to http://www.ebi.ac.uk to use it.
 
-By default InterProScan 5 is configured (in the interproscan.properties file) to use the web service hosted at the EBI. Your servers will need to have external access to http://www.ebi.ac.uk to use it.
-
-If you are behind a firewall that prevents such access and you are unable to configure access, you could
+InterProScan 5 uses this service to retrieve pre-calculated matches, reducing the need for compute on your server and speeding up the response time. If you are behind a firewall that prevents such access and you are unable to configure access, you could
   * **either** [download and install the InterProScan 5 lookup service](LocalLookupService) locally
   * **or** turn off the use of this service, which means the analysis will run locally without any match lookup
 > > To turn off the use of the service, either use the -dp command line option or edit **interproscan.properties** and add a # to the start of the following line to comment out the line or delete the following line, near the bottom of the file:
