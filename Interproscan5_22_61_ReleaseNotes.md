@@ -11,6 +11,8 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * An update to SFLD (2) and PANTHER (11.1).
   * Integration of 4239 new methods from the CDD (286), Pfam (8), SUPERFAMILY (10), PANTHER (3835), CATH-Gene3D (22), SFLD (77) and ProDom (1) databases. 
 
+#### Panther Update
+
 #### Fixed issues
   * Results are reported where available for all sequences in the input (including duplicate sequences, fixing an issue introduced in release 5.20-59.0).
 
