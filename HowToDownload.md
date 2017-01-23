@@ -106,7 +106,8 @@ You may wish to install the Panther data files in a different location on the fi
 property to point to the correct location:
 
 ```
-panther.models.dir=PATH_TO/panther/11.1/model
+panther.models.dir=PATH_TO/panther/11.1/
+panther.hmm.path=PATH_TO/panther/11.1/panther.hmm
 ```
 
 ### 3. Using the Local Pre-calculated Match Lookup Service (Optional)
