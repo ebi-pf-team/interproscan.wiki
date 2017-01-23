@@ -182,3 +182,7 @@ where "\_interproscan\_dir" is the directory where you have installed InterProSc
 ## rpsblast/rpsbproc
 
 The "rpsblast" binary can be obtained from ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.3.0/ and the "rpsbproc" from ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc
+
+## sfld_preprocess/sfld_postprocess
+
+Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries can be found in the src/sfld/1/README file in your extracted InterProScan 5 distribution (release 5.22-61.0 onwards).
