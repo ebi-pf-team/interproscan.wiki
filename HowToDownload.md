@@ -16,38 +16,38 @@ Note that the 32 bit distribution will not work on 64 bit Linux and vice versa.
 ```
 mkdir my_interproscan
 cd my_interproscan
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-64-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-64-bit.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-64-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5.21-60.0-64-bit.tar.gz.md5
-# Must return *interproscan-5.21-60.0-64-bit.tar.gz: OK*
+md5sum -c interproscan-5.22-61.0-64-bit.tar.gz.md5
+# Must return *interproscan-5.22-61.0-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-64-bit.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-64-bit.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-64-bit.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-64-bit.tar.gz))
 
 #### 32 bit distribution
 ```
 mkdir my_interproscan
 cd my_interproscan
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-32-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-32-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-32-bit.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-32-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5.21-60.0-32-bit.tar.gz.md5
-# Must return *interproscan-5.21-60.0-32-bit.tar.gz: OK*
+md5sum -c interproscan-5.22-61.0-32-bit.tar.gz.md5
+# Must return *interproscan-5.22-61.0-32-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-32-bit.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.21-60.0/interproscan-5.21-60.0-32-bit.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-32-bit.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.22-61.0/interproscan-5.22-61.0-32-bit.tar.gz))
 
 As the compressed file is very large, it is **strongly recommended** that you use md5sum to check that the file has been downloaded without errors, as described above.
 
 Extract the tar ball:
 
 ```
-tar -pxvzf interproscan-5.21-60.0-*-bit.tar.gz
+tar -pxvzf interproscan-5.22-61.0-*-bit.tar.gz
 
 # where:
 #     p = preserve the file permissions
@@ -77,15 +77,15 @@ Download the latest Panther data files from the FTP site into the `[InterProScan
 ```
 cd [InterProScan5 home]/data/
 
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-10.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-10.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-11.1.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-11.1.tar.gz.md5
 ```
 
 This is a very large file, (approximately 12 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
-md5sum -c panther-data-10.0.tar.gz.md5
-# This must return *panther-data-10.0.tar.gz: OK*
+md5sum -c panther-data-11.1.tar.gz.md5
+# This must return *panther-data-11.1.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
@@ -96,7 +96,7 @@ Extract the Panther data files to the required location, e.g.
 ```
 cd [InterProScan5 home]/data
 
-tar -pxvzf panther-data-10.0.tar.gz
+tar -pxvzf panther-data-11.1.tar.gz
 ```
 
 #### OPTIONAL: Installing Panther in a different location
@@ -106,7 +106,7 @@ You may wish to install the Panther data files in a different location on the fi
 property to point to the correct location:
 
 ```
-panther.models.dir=PATH_TO/panther/10.0/model
+panther.models.dir=PATH_TO/panther/11.1/model
 ```
 
 ### 3. Using the Local Pre-calculated Match Lookup Service (Optional)
