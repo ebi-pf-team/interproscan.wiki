@@ -6,19 +6,30 @@ This page documents the latest list of known issues to be aware of. For assistan
 
 We are aware of the following issues, which will be fixed as soon as possible:
 
-### 1. Authenticated proxy servers are not supported.
+### 1. CDD/RPSBlast and SFLD errors on older systems.
+
+On older linux systems, you may get rpsblas or sfld_postprocess errors like 
+/usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...)
+
+We have binaries that runs on older linux systems such as redhat 6.x. 
+ For SFLD errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/sfld_binary.zip into bin/sfld/
+ For CDD/rpsblast errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/rpsblast_binary.zip into bin/blast/ncbi-blast-2.3.0+/
+ If you continue to get errors, send us a message http://www.ebi.ac.uk/support/interpro-general-query 
+or compile the relevant binaries for your system by following the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#rpsblastrpsbproc
+ 
+### 2. Authenticated proxy servers are not supported.
 
 At the moment proxy servers requiring authentication are not supported.
 
-### 2. FingerPRINTScan errors on older systems.
+### 3. FingerPRINTScan errors on older systems.
 
 On older linux systems, you may get FingerPRINTScan run errors. To solve this you should follow the instructions on https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#fingerprintscan
 
-### 3.  Translation stops are not stripped off
+### 4.  Translation stops are not stripped off
 
 Translation stops/asterix at the end of a protein sequence are not stripped off.
 
-### 4. Problems building InterProScan from source
+### 5. Problems building InterProScan from source
 
 We are aware that on some Ubuntu machines, some of the tests in uk.ac.ebi.interpro.scan.persistence package fail when you compile InterProScan. This can be avoided by switching off all unit tests:
 
