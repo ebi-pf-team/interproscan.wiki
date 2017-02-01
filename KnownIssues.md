@@ -9,7 +9,7 @@ We are aware of the following issues, which will be fixed as soon as possible:
 ### 1. CDD/RPSBlast and SFLD errors on older systems.
 
 On older linux systems, you may get rpsblas or sfld_postprocess errors like 
-/usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...)
+``` /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...) ```
 
 We have binaries that runs on older linux systems such as redhat 6.x. 
  For SFLD errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/sfld_binary.zip into bin/sfld/
