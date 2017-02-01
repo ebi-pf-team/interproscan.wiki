@@ -14,6 +14,7 @@ On older linux systems, you may get rpsblas or sfld_postprocess errors like
 We have binaries that runs on older linux systems such as redhat 6.x. 
  For SFLD errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/sfld_binary.zip into bin/sfld/
  For CDD/rpsblast errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/rpsblast_binary.zip into bin/blast/ncbi-blast-2.3.0+/
+
  If you continue to get errors, send us a message http://www.ebi.ac.uk/support/interpro-general-query 
 or compile the relevant binaries for your system by following the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#rpsblastrpsbproc
  
