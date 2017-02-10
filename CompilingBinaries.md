@@ -105,6 +105,9 @@ For example:
 ```
 ./configure --disable-shared --without-x --without-java --without-hpdf --without-pngdriver --without-mysql --without-postgresql
 ```
+
+Get EMBOSS sources from EMBOSS [ftp://emboss.open-bio.org/pub/EMBOSS/]
+
 Note: additional options may be required with other versions of EMBOSS, this example uses EMBOSS 6.3.1.
 
 To disable, and thus remove dependencies on, MySQL, Postgres, Axis 2, X11, PDF support (libhpdf) and PNG support (libpng), and thus reduce the dependencies from:
