@@ -100,7 +100,8 @@ If you have problems with unnecessary dependencies and you get error messages li
 bin/nucleotide/getorf: error while loading shared libraries: ...
 ```
 ... then try getting a binary with less dependencies from ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/getorf.zip. Unzip getorf.zip into bin/nucleotide/
-or try compiling EMBOSS with appropriate 'configure' options **might** solve that (but not necessarily).
+
+... or try compiling EMBOSS with appropriate 'configure' options **might** solve that (but not necessarily).
 
 For example:
 ```
