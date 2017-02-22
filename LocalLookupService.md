@@ -1,14 +1,8 @@
-## Installing a Local InterProScan 5 Lookup Service
+## What is the InterProScan 5 Lookup Service?
 
-**Since InterProScan 5RC6**
+The InterProScan match lookup service stores pre-calculated InterProScan results for the sequences in the InterPro database. When InterProScan is queried with a known sequence it retrieves the result from the lookup service and reports the result immediately, thereby reducing compute requirements and improving performance. For sequences not in the lookup service, InterProScan will calculate these from scratch using the various analyses requested by the user.
 
-InterProScan 5 now checks if the lookup server is synchronized with the version of InterProScan 5 that you are running. If the versions are not synchronised InterProScan 5 will exit, with an error message explaining how to sort the problem. This ensures that the lookup service will not return out of date or otherwise incorrect matches.
-
-Improved fault tolerance. If the lookup service is unavailable InterProScan5 will not exit, it will display a warning message and continue to run locally
-
-**Since InterProScan 5RC3**
-
-You can now download and install the InterProScan 5 lookup service locally.
+By default InterProScan is configured to use the lookup service hosted at EBI. However, you can choose to download and install the InterProScan 5 lookup service locally if required.
 
 This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
