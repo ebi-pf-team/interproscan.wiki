@@ -44,7 +44,7 @@ The TSV format presents the match data in columns as follows:
   1. Signature Description (<font color='339999'>e.g. BRCA2 repeat profile</font>)
   1. Start location
   1. Stop location
-  1. Score - is the e-value of the match reported by member database method (<font color='339999'>e.g. 3.1E-52</font>)
+  1. Score - is the e-value (or score) of the match reported by member database method (<font color='339999'>e.g. 3.1E-52</font>)
   1. Status - is the status of the match (T: true)
   1. Date - is the date of the run
   1. (InterPro annotations - accession (e.g. IPR002093) - optional column; only displayed if -iprlookup option is switched on)
