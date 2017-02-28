@@ -1,12 +1,12 @@
 ### Running InterProScan 5 in Cluster Mode
 
+In the "cluster" mode, InterProScan 5 activates a master/worker parallelisation mode which takes advantage of your cluster capabilities to distribute the analysis components on the cluster making large jobs complete faster. The benefits of this mode will be seen with larger inputs (approx >8000 sequences depending on resources). However, for smaller inputs the default "standalone" mode (or "singleseq" mode for one sequence) will still be preferable due to the overhead in initialising InterProScan in cluster mode.
+
 This documentation should be read in conjunction with the information on the page [Running InterProScan 5](HowToRun).
 
-Starting with version RC4 it is possible to run InterProScan 5 in cluster mode using Java Message Service. Currently we support  [Load Sharing Facility (LSF)](http://en.wikipedia.org/wiki/Platform_LSF) and [Sun Grid Engine](http://en.wikipedia.org/wiki/Oracle_Grid_Engine) (SGE) now known as Oracle Grid Engine. InterProScan 5 has been tested on SGE 8.1.2 running 64 bit linux.
+It is possible to run InterProScan 5 in cluster mode using Java Message Service. Currently we support  [Load Sharing Facility (LSF)](http://en.wikipedia.org/wiki/Platform_LSF) and [Sun Grid Engine](http://en.wikipedia.org/wiki/Oracle_Grid_Engine) (SGE) now known as Oracle Grid Engine. InterProScan 5 has been tested on SGE 8.1.2 running 64 bit linux.
 
 You can configure InterProScan 5 to run on other clusters by changing the submission commands below.
-
-In the cluster mode, InterProScan 5 activates a master/worker parallelisation mode which takes advantage of your cluster capabilities to distribute  the analysis components on the cluster making your job complete faster.
 
 
 ### Initial Setup
