@@ -141,3 +141,10 @@ precalculated.match.lookup.service.url=http://localhost:8080
 ```
 
 You can also substitute the server name with an IP address if necessary.
+
+Please note that if you need to access the internet through a proxy server then you will also need to update the following properties:
+
+```
+precalculated.match.lookup.service.proxy.host=
+precalculated.match.lookup.service.proxy.port=3128
+```
