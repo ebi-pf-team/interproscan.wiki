@@ -10,7 +10,7 @@ Software requirements:
 
   * Linux, 32 bit or 64 bit (64 bit recommended).
   * Perl (default on most Linux distributions)
-  * Python 2.7.x
+  * Python 2.7.x only
   * Oracle's Java JDK/JRE version 8 (required by InterProScan 5.17-56.0 onwards). Earlier InterProScan release versions required Java 6 (version 6u4 and above) or Java 7.
   * Environment variables set
     * $JAVA\_HOME should point to the location of the JVM
