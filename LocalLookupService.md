@@ -73,7 +73,7 @@ cd lookup_service_5.22-61.0
 java -Xmx2000m -jar server-5.22-61.0-jetty-console.war
 ```
 
-After a few seconds delay, a new window will open. Set the port number as required and click the "Start" button to start the web service running.
+A new window will open. Set the port number as required and click the "Start" button to start the web service running.
 
 The initialization of the web service usually takes a while, depending on the machine you are running it. After successful initialization you will be forwarded to the 'InterProScan 5 Pre-calculated Match Lookup Service' landing page within your browser and from now on the lookup service is ready to be used.
 
@@ -86,6 +86,10 @@ Note that in the example below, the memory available to Java has been set to 200
 ```
 cd lookup_service_5.22-61.0
 java -Xmx2000m -jar server-5.22-61.0-jetty-console.war  [--option=value] [--option=value]
+
+# Example commands:
+# java -Xmx2000m -jar server-5.22-61.0-jetty-console.war --help
+# java -Xmx2000m -jar server-5.22-61.0-jetty-console.war --headless --port 8080
 ```
 
 Where options include:
@@ -102,7 +106,7 @@ Options:
  --tmpDir /path      - Temporary directory, default is /tmp
 ```
 
-**NOTE** However you run the service, it will take in the region of 1 or 2 minutes to start up.  This is to allow indexing of the Berkeley database, upon which the service runs.
+**NOTE** The lookup service will take around 1 or 2 minutes to start up before it is ready to be used.
 
 ## Testing the service
 
@@ -120,8 +124,8 @@ http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 curl http://localhost:8080/version
 curl http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 
-# Or to test from a different machine replace "localhost" with the fully qualified 
-# machine name (and 8080 with the chosen port number if necessary).
+# Note you can replace "localhost" with the fully qualified  machine name 
+# and 8080 with the required port number if necessary.
 ```
 
 This should return an XML file containing match data (you may need to "view source" on your web browser to see this properly).
@@ -134,6 +138,10 @@ Replace **host** with the machine name and **port** with the port number your se
 
 ```
 precalculated.match.lookup.service.url=http://host:port
+
+# Note: You can check your lookup service URL is accessible using curl on
+# the command line of the machine you will be running InterProScan from
+# For example, "curl http://host:port/" should return the expected HTML source
 ```
 
 **For example**, if you are running the server on a machine named **lookuphost** on **port 8080**, you should set the property as follows:
