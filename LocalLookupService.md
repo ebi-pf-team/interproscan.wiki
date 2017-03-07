@@ -87,8 +87,7 @@ Note that in the example below, the memory available to Java has been set to 200
 cd lookup_service_5.22-61.0
 java -Xmx2000m -jar server-5.22-61.0-jetty-console.war  [--option=value] [--option=value]
 
-# Example commands:
-# java -Xmx2000m -jar server-5.22-61.0-jetty-console.war --help
+# Example command:
 # java -Xmx2000m -jar server-5.22-61.0-jetty-console.war --headless --port 8080
 ```
 
