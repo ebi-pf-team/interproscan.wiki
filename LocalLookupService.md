@@ -106,17 +106,23 @@ Options:
 
 ## Testing the service
 
-Open a browser and use a query such as:
+To test the service:
 
 ```
+# Assuming the lookup service has been started on the same machine and you are using the default port of 8080 then...
+
+# in a web browser:
 http://localhost:8080/version
-or
 http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
+
+# or using curl on the command line:
+curl http://localhost:8080/version
+curl http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
+
+# Or to test from a different machine replace "localhost" with the fully qualified machine name (and 8080 with the chosen port number if necessary).
 ```
 
-You will need to modify the server name ("localhost" in this example) and the server port number so they are the same as your settings.
-
-This should return an XML file containing match data (you may need to "view source" on your browser to see this properly).
+This should return an XML file containing match data (you may need to "view source" on your web browser to see this properly).
 
 ## Configure InterProScan 5 to use your local lookup service
 
