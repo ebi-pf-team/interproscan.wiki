@@ -109,7 +109,8 @@ Options:
 To test the service:
 
 ```
-# Assuming the lookup service has been started on the same machine and you are using the default port of 8080 then...
+# Assuming the lookup service has been started on the same machine and you are using 
+# the default port of 8080 then...
 
 # in a web browser:
 http://localhost:8080/version
@@ -119,7 +120,8 @@ http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 curl http://localhost:8080/version
 curl http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 
-# Or to test from a different machine replace "localhost" with the fully qualified machine name (and 8080 with the chosen port number if necessary).
+# Or to test from a different machine replace "localhost" with the fully qualified 
+# machine name (and 8080 with the chosen port number if necessary).
 ```
 
 This should return an XML file containing match data (you may need to "view source" on your web browser to see this properly).
