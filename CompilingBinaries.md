@@ -6,6 +6,12 @@ Once a binary has been compiled you can either:
 - Replace the binary in the relevant bin subdirectory in your InterProScan installation with your newly compiled version
 - Or update the location of the binary in your interproscan.properties configuration to point to your newly compiled version
 
+## cath-resolve-hits
+
+cath-resolve-hits is a tool written c/c++  and is used as part of the postprocessing for CATH-Gene3D. The binary bundled in InterProScan is compiled on Redhat 7 and if you are using Redhat 6 download the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) and see if it works for you. 
+
+Else compile the binary for your system, follow instructions on http://cath-tools.readthedocs.io/en/latest/build/
+
 ## Pfscan
 
 Pfscan is written in fortran, so a standard make/install will not work.
