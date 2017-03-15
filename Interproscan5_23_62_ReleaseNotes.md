@@ -12,7 +12,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 527 new methods from the CDD (133), Pfam (3), SUPERFAMILY (46), PROSITE profiles (36), PANTHER (139), CATH-Gene3D (23), HAMAP (81), SFLD (64) and ProDom (2) databases.  
 
 #### New features
-  * InterProScan is now also able to output results in a new JSON format. This format is an alternative to the XML output format and is not enabled by default. To obtain JSON output simply include the "json" option in your list of requested output formats, for example "-f json". More information about InterProScan's output formats can be found at https://github.com/ebi-pf-team/interproscan/wiki/OutputFormats
+  * A new JSON format has been added to the list of InterProScan's available [output formats](OutputFormats). This format is an alternative to the XML output and is not enabled by default. To obtain JSON output simply include the "json" option in your list of requested formats, for example "-f json". 
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
