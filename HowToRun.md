@@ -13,11 +13,13 @@ After a short delay, you will see the following **usage instructions**:
 ```
 Welcome to InterProScan-5.XX-XX.X
 usage: java -XX:+UseParallelGC -XX:+AggressiveOpts
-            -XX:+UseFastAccessorMethods -Xms512M -Xmx2048M -jar
+            -XX:+UseFastAccessorMethods -Xms128M -Xmx2048M -jar
             interproscan-5.jar
 
 Please give us your feedback by sending an email to
+
 interhelp@ebi.ac.uk
+
  -appl,--applications <ANALYSES>            Optional, comma separated list
                                             of analyses.  If this option
                                             is not set, ALL analyses will
@@ -49,27 +51,32 @@ interhelp@ebi.ac.uk
                                             service.  All match
                                             calculations will be run
                                             locally.
+ -dra,--disable-residue-annot               Optional, excludes sites from
+                                            the XML, JSON output
  -f,--formats <OUTPUT-FORMATS>              Optional, case-insensitive,
                                             comma separated list of output
                                             formats. Supported formats are
-                                            TSV, XML, GFF3, HTML and SVG.
-                                            Default for protein sequences
-                                            are TSV, XML and GFF3, or for
-                                            nucleotide sequences GFF3 and
-                                            XML.
- -goterms,--goterms                         Optional, switch on look up of
+                                            TSV, XML, JSON, GFF3, HTML and
+                                            SVG. Default for protein
+                                            sequences are TSV, XML and
+                                            GFF3, or for nucleotide
+                                            sequences GFF3 and XML.
+ -goterms,--goterms                         Optional, switch on lookup of
                                             corresponding Gene Ontology
                                             annotation (IMPLIES -iprlookup
                                             option)
+ -help,--help                               Optional, display help
+                                            information
  -i,--input <INPUT-FILE-PATH>               Optional, path to fasta file
                                             that should be loaded on
                                             Master startup. Alternatively,
                                             in CONVERT mode, the
                                             InterProScan 5 XML file to
                                             convert.
- -iprlookup,--iprlookup                     Switch on look up of
+ -iprlookup,--iprlookup                     Also include lookup of
                                             corresponding InterPro
-                                            annotation.
+                                            annotation in the TSV and GFF3
+                                            output formats.
  -ms,--minsize <MINIMUM-SIZE>               Optional, minimum nucleotide
                                             size of ORF to report. Will
                                             only be considered if n is
@@ -93,20 +100,20 @@ interhelp@ebi.ac.uk
                                             Note that specifying an output
                                             file name using this option
                                             OVERWRITES ANY EXISTING FILE.
- -pa,--pathways                             Optional, switch on look up of
+ -pa,--pathways                             Optional, switch on lookup of
                                             corresponding Pathway
                                             annotation (IMPLIES -iprlookup
                                             option)
- -T,--tempdir <TEMP-DIR>                    Optional, specify temporary
-                                            file directory (relative or
-                                            absolute path). The default
-                                            location is temp/.
  -t,--seqtype <SEQUENCE-TYPE>               Optional, the type of the
                                             input sequences (dna/rna (n)
                                             or protein (p)).  The default
                                             sequence type is protein.
- -x,--exclude-sites                         Optional, excludes sites from
-                                            the XML output
+ -T,--tempdir <TEMP-DIR>                    Optional, specify temporary
+                                            file directory (relative or
+                                            absolute path). The default
+                                            location is temp/.
+ -version,--version                         Optional, display version
+                                            number
 
 Copyright (c) EMBL European Bioinformatics Institute, Hinxton, Cambridge,
 UK. (http://www.ebi.ac.uk) The InterProScan software itself is provided
