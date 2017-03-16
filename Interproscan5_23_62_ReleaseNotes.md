@@ -13,6 +13,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### New features
   * A new JSON format has been added to the list of InterProScan's available [output formats](OutputFormats). This format is an alternative to the XML output and is not enabled by default. To obtain JSON output simply include the "json" option in your list of requested formats, for example "-f json". 
+  * To display the version number of the InterProScan software you are running you can use the new input option "-version" or "--version". For example, "./interproscan.sh -version".
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
