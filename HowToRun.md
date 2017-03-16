@@ -256,10 +256,13 @@ Example usage:
 ./interproscan.sh -T /path/to/temp-directory -i /path/to/sequences.fasta
 ```
 
-#### -x /--exclude-sites (optional)
+#### -dra / --disable-residue-annot  (optional)
 
 Optionally, you can prevent InterProScan from calculating the residue level annotations and displaying in the output where available. If you don't require this information then disabling the feature will improve performance and result in smaller output files.
 
+#### -version / --version  (optional)
+
+Display the version number of the InterProScan software you are running.
 
 ---
 
