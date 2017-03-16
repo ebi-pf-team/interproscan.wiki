@@ -2,13 +2,14 @@
 
 In this version of InterProScan, you can retrieve output in any of the following five formats:
 
-  * TSV: a simple tab-delimited file format
-  * XML: the new "IMPACT" XML format ([XSD available here](http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5)).
+  * TSV: A simple tab-delimited file format
+  * XML: The "IMPACT" XML format ([XSD available here](http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5)).
+  * JSON: Full output of results in JSON format
   * GFF3: The [GFF 3.0](http://gmod.org/wiki/GFF#GFF3_Format) format
   * HTML: An HTML representation of the protein matches
   * SVG: An Scalable Vector Graphics representation of the protein matches
 
-Previous versions of InterProScan 5 (I5RC1 - I5RC6) could only output data for nucleotide sequences in XML and GFF3. This has now changed and InterProScan 5 can output results for nucleotide sequences in all formats. **Please note** you can only trace protein match positions to the original nucleotide sequence with GFF3 and XML.
+InterProScan 5 can output results for protein and nucleotide sequences in all formats. **Please note** you can only trace protein match positions to the original nucleotide sequence with GFF3, XML and JSON outputs.
 
 You can override the default output formats using the **-f** option, e.g.:
 
