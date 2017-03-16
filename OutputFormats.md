@@ -130,6 +130,74 @@ XML representation of the matches - this is the richest form of the data. The XM
 </protein-matches>
 ```
 
+## JavaScript Object Notation (JSON)
+
+JSON representation of the matches - an alternative to XML format.
+
+### Example Output
+```
+[{
+  "sequence" : "MSKIGKSIRLERIIDRKTRKTVIVPMDHGLTVGPIPGLIDLAAAVDKVAEGGANAVLGHMGLPLYGHRGYGKDVGLIIHLSASTSLGPDANHKVLVTRVEDAIRVGADGVSIHVNVGAEDEAEMLRDLGMVARRCDLWGMPLLAMMYPRGAKVRSEHSVEYVKHAARVGAELGVDIVKTNYTGSPETFREVVRGCPAPVVIAGGPKMDTEADLLQMVYDAMQAGAAGISIGRNIFQAENPTLLTRKLSKIVHEGYTPEEAARLKL",
+  "md5" : "88d47cc807fe8e977130b0cc93e0bd61",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "PIRSF038992",
+      "name" : "Aldolase_Ia",
+      "description" : null,
+      "type" : null,
+      "signatureLibraryRelease" : {
+        "library" : "PIRSF",
+        "version" : "3.01"
+      },
+      "models" : {
+        "PIRSF038992" : {
+          "accession" : "PIRSF038992",
+          "name" : "Aldolase_Ia",
+          "description" : null,
+          "key" : "PIRSF038992"
+        }
+      },
+      "entry" : {
+        "accession" : "IPR002915",
+        "name" : "DeoC/FbaB/lacD_aldolase",
+        "description" : "DeoC/FbaB/ lacD aldolase",
+        "type" : "FAMILY",
+        "goXRefs" : [ {
+          "identifier" : "GO:0016829",
+          "name" : "lyase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION"
+        } ],
+        "pathwayXRefs" : [ {
+          "identifier" : "R-HSA-71336",
+          "name" : "Pentose phosphate pathway (hexose monophosphate shunt)",
+          "databaseName" : "Reactome"
+        }, {
+          "identifier" : "R-HSA-6798695",
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 265,
+      "hmmStart" : 2,
+      "hmmEnd" : 262,
+      "hmmBounds" : "INCOMPLETE",
+      "hmmLength" : 0,
+      "evalue" : 3.3E-94,
+      "score" : 302.6,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 265
+    } ],
+    "evalue" : 3.0E-94,
+    "score" : 302.7
+  }, {
+    ...
+}]
+```
+
 ## Generic Feature Format Version 3 (GFF3)
 
 The GFF3 format is a flat tab-delimited file, which is much richer then the TSV output format. It allows you to trace back from matches to predicted proteins and to nucleic acid sequences. It also contains a FASTA format representation of the predicted protein sequences and their matches. You will find a documentation of all the columns and attributes used on http://www.sequenceontology.org/gff3.shtml.
