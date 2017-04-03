@@ -13,7 +13,7 @@ On older linux systems, you may get rpsblas or sfld_postprocess errors like
 
 We have binaries that run on older linux systems such as redhat 6.x. 
  * For SFLD errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/sfld_binary.zip into bin/sfld/
- * For Gene3D copy the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) as bin/gene3d/cath-resolve-hits
+ * For Gene3D copy the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) into bin/gene3d/4.1.0/ and rename it to bin/gene3d/4.1.0/cath-resolve-hits
  * For CDD/rpsblast errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/rpsblast_binary.zip into bin/blast/ncbi-blast-2.3.0+/
 
  If you continue to get errors, send us a message http://www.ebi.ac.uk/support/interpro-general-query 
