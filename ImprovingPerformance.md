@@ -26,21 +26,6 @@ In your InterProScan properties file edit the following properties to:
 number.of.embedded.workers=1
 #Maximum number of embedded workers
 maxnumber.of.embedded.workers=35
-
-#hmmer cpu options for the different jobs
-hmmer3.hmmsearch.cpu.switch.pfama=--cpu 1
-hmmer3.hmmsearch.cpu.switch.tigrfam=--cpu 1
-hmmer3.hmmsearch.cpu.switch.gene3d=--cpu 1
-hmmer3.hmmsearch.cpu.switch.superfamily=--cpu 1
-
-hmmer2.hmmpfam.cpu.switch.smart=--cpu 1
-hmmer2.hmmpfam.cpu.switch.pirsf=--cpu 1
-
-#blastall cpu options
-blastall.cpu.switch.pirsf=-a 1
-
-#panther binary cpu options (for blastall and hmmsearch)
-panther.binary.cpu.switch=-c 1
 ```
 
 The **number of embedded workers** is how many you will initially start
