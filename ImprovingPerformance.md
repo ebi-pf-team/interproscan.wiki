@@ -8,7 +8,7 @@ If your input FASTA files contains a large number of sequences (especially nucle
 
 Do you need all the output InterProScan supplies by default? See [How to run InterProScan](HowToRun) for more details, for example you may consider options such as:
 - Which result data are you interested in, do you require all applications (see -appl option)?
-- Do you require the residue level annotation (see -x option)?
+- Do you require the residue level annotation (see -dra option)?
 - Make use of the default lookup service, or your own local lookup service to avoid the need for calculating known results again (on by default).
 
 ## How to configure CPU usage? - Example cases
