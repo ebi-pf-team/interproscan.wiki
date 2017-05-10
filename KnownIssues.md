@@ -2,7 +2,7 @@
 
 This page documents the latest list of known issues to be aware of. For assistance with other InterProScan problems, please contact us.
 
-## Open issues in InterProScan 5.23-62.0
+## Open issues in InterProScan
 
 We are aware of the following issues, which will be fixed as soon as possible:
 
