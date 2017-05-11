@@ -8,7 +8,7 @@ A minimum recommended specification is 2 cores and 4 GB of RAM, which will allow
 
 Software requirements:
 
-  * Linux, 32 bit or 64 bit (64 bit recommended).
+  * 64-bit Linux
   * Perl (default on most Linux distributions)
   * Python 2.7.x only
   * Oracle's Java JDK/JRE version 8 (required by InterProScan 5.17-56.0 onwards). Earlier InterProScan release versions required Java 6 (version 6u4 and above) or Java 7.
