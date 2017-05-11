@@ -18,7 +18,7 @@ Software requirements:
 
 #### Which version of Linux am I running?
 
-To determine if you have a 32 bit or a 64 bit distribution, enter on the command line:
+To determine if you have a 32-bit or a 64-bit system, enter on the command line:
 
 ```
 uname -a
@@ -26,13 +26,13 @@ uname -a
 
 The exact response will depend upon the hardware vendor & architecture, however typical responses may look like:
 
-**64 Bit** as hinted by x86\_64
+**64-bit** as hinted by x86\_64
 ```
 $ uname -a
 Linux bob.com 2.6.32-358.6.2.el6.x86_64 #1 SMP Tue May 14 15:48:21 EDT 2013 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
-**32 Bit** as hinted by i686
+**32-bit** as hinted by i686
 ```
 $ uname -a
 Linux jim.com 2.6.32-50-generic-pae #112-Ubuntu SMP Tue Jul 9 20:44:31 UTC 2013 i686 GNU/Linux
