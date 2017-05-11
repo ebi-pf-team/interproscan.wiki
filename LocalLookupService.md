@@ -25,8 +25,8 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
 ## Obtaining the Lookup Service
 
 This service is a very large download:
-  * The tar.gz file is **140 GB** (version 5.23-62.0).
-  * Uncompressed it will consume more than **440 GB**.
+  * The tar.gz file is **141 GB** (version 5.24-63.0).
+  * Uncompressed it will consume more than **381 GB**.
 
 You are **strongly recommended** to check the md5 checksum (as described below) to ensure that the file has been downloaded correctly.
 
@@ -36,21 +36,21 @@ mkdir i5_lookup_service
 cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.23-62.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.23-62.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.24-63.0.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.24-63.0.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_5.23-62.0.tar.gz.md5
-# Must return *lookup_service_5.23-62.0.tar.gz: OK*
+md5sum -c lookup_service_5.24-63.0.tar.gz.md5
+# Must return *lookup_service_5.24-63.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.23-62.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.23-62.0.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.24-63.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.24-63.0.tar.gz))
 
 Extract the tarball:
 
 ```
-tar -pxvzf lookup_service_5.23-62.0.tar.gz
+tar -pxvzf lookup_service_5.24-63.0.tar.gz
 
 # where:
 #     p = preserve the file permissions
@@ -69,8 +69,8 @@ If you are running it on a machine with a desktop interface and just want to tes
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_5.23-62.0
-java -Xmx2000m -jar server-5.23-62.0-jetty-console.war
+cd lookup_service_5.24-63.0
+java -Xmx2000m -jar server-5.24-63.0-jetty-console.war
 ```
 
 A new window will open. Set the port number as required and click the "Start" button to start the web service running.
@@ -84,11 +84,11 @@ It is most likely that you will want to run the lookup service "headless", i.e. 
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_5.23-62.0
-java -Xmx2000m -jar server-5.23-62.0-jetty-console.war  [--option=value] [--option=value]
+cd lookup_service_5.24-63.0
+java -Xmx2000m -jar server-5.24-63.0-jetty-console.war  [--option=value] [--option=value]
 
 # Example command:
-# java -Xmx2000m -jar server-5.23-62.0-jetty-console.war --headless --port 8080
+# java -Xmx2000m -jar server-5.24-63.0-jetty-console.war --headless --port 8080
 ```
 
 Where options include:
