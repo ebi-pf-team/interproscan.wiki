@@ -206,7 +206,7 @@ The GFF3 format is a flat tab-delimited file, which is much richer then the TSV 
 ```
 a-zA-Z0-9.:^*$@!+_?-|.
 ```
-1. http://www.sequenceontology.org/gff3.shtml)
+1. http://www.sequenceontology.org/gff3.shtml
 
 ### Example Output
 
