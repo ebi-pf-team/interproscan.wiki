@@ -136,9 +136,10 @@ All tests have been run on Ubuntu 12.04.
 |1.6.0\_02  |-        |Linux               |amd64           |Doesn't work|
 
 **OpenJDK**
+
 |**Version**|**Operating System**|**Architecture**|**Status**|Misc|
 |:----------|:-------------------|:---------------|:---------|:---|
-|1.7.0\_25  |Linux               |x64             |Works     |
-|1.6.0\_30  |Linux               |i686            |Works     |
-|1.6.0\_27  |Linux               |x64             |Works     |
+|1.7.0\_25  |Linux               |x64             |Works     |:---|
+|1.6.0\_30  |Linux               |i686            |Works     |:---|
+|1.6.0\_27  |Linux               |x64             |Works     |:---|
 |1.6.0\_24  |Linux (Red Hat Distribution)|x64             |Doesn't work|Reported by user|
