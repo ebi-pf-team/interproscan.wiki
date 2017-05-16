@@ -40,6 +40,42 @@ Linux jim.com 2.6.32-50-generic-pae #112-Ubuntu SMP Tue Jul 9 20:44:31 UTC 2013 
 
 If you are still in any doubt, ask your systems administrator.
 
+#### Testing your Perl installation
+
+To test that Perl is installed, enter on the command line
+
+```
+perl -version
+```
+
+This should report a version of Perl is available, similar to:
+
+```
+This is perl, v5.10.1 (*) built for i486-linux-gnu-thread-multi
+
+Copyright 1987-2009, Larry Wall
+
+...etc
+```
+
+A default Perl installation is sufficient: no third party Perl modules need to be installed.
+
+#### Testing your Python installation
+
+To test that Python is installed, enter on the command line
+
+```
+python --version
+```
+
+This should report a version of Python is available, similar to:
+
+```
+Python 2.7.8
+```
+
+A default Python installation is sufficient: no third party Python modules need to be installed.
+
 #### Testing the Java environment
 
 To test your environment, enter on the command line
@@ -106,40 +142,3 @@ All tests have been run on Ubuntu 12.04.
 |1.6.0\_30  |Linux               |i686            |Works     |
 |1.6.0\_27  |Linux               |x64             |Works     |
 |1.6.0\_24  |Linux (Red Hat Distribution)|x64             |Doesn't work|Reported by user|
-
-
-#### Testing your Perl installation
-
-To test that Perl is installed, enter on the command line
-
-```
-perl -version
-```
-
-This should report a version of Perl is available, similar to:
-
-```
-This is perl, v5.10.1 (*) built for i486-linux-gnu-thread-multi
-
-Copyright 1987-2009, Larry Wall
-
-...etc
-```
-
-A default Perl installation is sufficient: no third party Perl modules need to be installed.
-
-#### Testing your Python installation
-
-To test that Python is installed, enter on the command line
-
-```
-python --version
-```
-
-This should report a version of Python is available, similar to:
-
-```
-Python 2.7.8
-```
-
-A default Python installation is sufficient: no third party Python modules need to be installed.
