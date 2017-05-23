@@ -28,7 +28,7 @@ http://gcc.gnu.org/wiki/GFortranBinaries
 Next, download the source code and compile
 
 ```
-wget ftp://lausanne.isb-sib.ch/pub/software/unix/pftools/pft2.3/pft2.3.5.d.tar.gz
+wget ftp://ftp.lausanne.isb-sib.ch/pub/software/unix/pftools/pft2.3/pft2.3.5.d.tar.gz
 tar -xzf pft2.3.5.d.tar.gz
 cd pftools/
 make io.o pfscan pfsearch
