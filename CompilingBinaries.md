@@ -8,7 +8,8 @@ Once a binary has been compiled you can either:
 
 ## cath-resolve-hits
 
-cath-resolve-hits is a tool written c/c++  and is used as part of the postprocessing for CATH-Gene3D. The binary bundled in InterProScan is compiled on Redhat 7 and if you are using Redhat 6 download the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) and see if it works for you. 
+cath-resolve-hits is a tool written c/c++  and is used as part of the postprocessing for CATH-Gene3D. The binary bundled in InterProScan is compiled on Redhat 7 and if you are using Redhat 6 download the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) and add the following to the interproscan.properties file: 
+cath.resolve.hits.switches.gene3d=--input-format=hmmer_domtblout
 
 Else compile the binary for your system, follow instructions on http://cath-tools.readthedocs.io/en/latest/build/
 
