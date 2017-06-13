@@ -152,12 +152,14 @@ The latest analysis versions can be obtained by running the InterProScan script 
 
 ### InterProScan 5 test run
 
-This distribution of InterProScan 5 provides a set of protein test sequences, which you can use to check how InterProScan 5 behaves on your system. Run the following commands:
+This distribution of InterProScan 5 provides a set of protein test sequences, which you can use to check how InterProScan 5 behaves on your system. Run the following two test case commands:
 
 ```
 ./interproscan.sh -i test_proteins.fasta -f tsv
 ./interproscan.sh -i test_proteins.fasta -f tsv -dp
 ```
+
+The first test should create an output file with the default file name test_proteins.fasta.tsv, and the second would then create test_proteins.fasta_1.tsv (since the default filename already exists).
 
 **What should you get?**
 
