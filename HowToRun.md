@@ -152,10 +152,11 @@ The latest analysis versions can be obtained by running the InterProScan script 
 
 ### InterProScan 5 test run
 
-This distribution of InterProScan 5 provides a set of protein test sequences, which you can use to check how InterProScan 5 behaves on your system. Run the following command:
+This distribution of InterProScan 5 provides a set of protein test sequences, which you can use to check how InterProScan 5 behaves on your system. Run the following commands:
 
 ```
 ./interproscan.sh -i test_proteins.fasta -f tsv
+./interproscan.sh -i test_proteins.fasta -f tsv -dp
 ```
 
 **What should you get?**
