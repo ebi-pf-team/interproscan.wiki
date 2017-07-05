@@ -8,6 +8,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Data Update
   * Synchronized with [InterPro version 64.0](http://www.ebi.ac.uk/interpro/release_notes.html).
+  * The addition of 658 new InterPro entries.
   * An update to CDD (v. 3.16).
   * Integration of 1259 new methods from the CDD (460), Pfam (436), SUPERFAMILY (4), PANTHER (146), CATH-Gene3D (19), PIRSF (17) and ProDom (177) databases.  
 
