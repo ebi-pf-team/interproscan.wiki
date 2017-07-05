@@ -15,7 +15,7 @@ We have binaries that run on older linux systems such as redhat 6.x.
  * For SFLD errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/rh6/sfld_binary.zip into bin/sfld/
  * For Gene3D copy the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) into bin/gene3d/4.1.0/ and rename it to bin/gene3d/4.1.0/cath-resolve-hits. Further add the following to the interproscan.properties file :
 cath.resolve.hits.switches.gene3d=--input-format=hmmer_domtblout
- * For CDD/rpsblast errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/rh6/rpsblast_binary.zip into bin/blast/ncbi-blast-2.3.0+/
+ * For CDD/rpsblast errors, follow the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#rpsblastrpsbproc
 
  If you continue to get errors, send us a message http://www.ebi.ac.uk/support/interpro-general-query 
 or compile the relevant binaries for your system by following the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#rpsblastrpsbproc
