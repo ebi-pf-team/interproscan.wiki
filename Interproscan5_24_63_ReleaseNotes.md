@@ -17,7 +17,7 @@ This page documents the latest list of known issues to be aware of. For assistan
 
 ## Open issues in InterProScan 5 (**version 5.24-63.0**)
 
-We are aware of the following issues, which will be fixed as soon as possible:
+We are aware of the following issues:
 
 ### 1. CDD/RPSBlast, Gene3D and SFLD errors on older systems.
 
