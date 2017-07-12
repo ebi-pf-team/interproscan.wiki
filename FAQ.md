@@ -65,7 +65,7 @@ The e-values are specific to each individual InterPro member database and theref
 
 ### 9. Why do I see "Pre-calculated match lookup service failed - analysis proceeding to run locally"?
 
-This is a warning to say that the match lookup service you are trying to use could not be found at this time, therefore InterProScan will calculate the results locally on your system instead. It's not an error as InterProScan will still run, however is likely to result in slower performance. 
+This is a warning to say that the match lookup service you are trying to use could not be found at this time, therefore InterProScan will calculate the results locally on your system instead. In this situation InterProScan will continue run, however this is likely to result in slower performance than normal. 
 
 This warning could occur because the lookup service your installation of InterProScan is configured to use is either:
 * Not or no longer compatible with your version of InterProScan.
