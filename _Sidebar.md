@@ -14,7 +14,7 @@
     * [Activating Licensed Analyses](ActivatingLicensedAnalyses)
     * [Providing your feedback](Feedback)
     * [Known issues](KnownIssues)
-    * [InterProScan FAQs](FAQ)
+    * [FAQs](FAQ)
     * [Compiling binaries](CompilingBinaries)
     * [Migrating InterProScan from v4 to v5](MigratingInterProScanVersions)
     * [Configurable options](ConfigurationOptions)
