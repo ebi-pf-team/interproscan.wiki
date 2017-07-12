@@ -15,7 +15,7 @@ If you disable the lookup service then calculations will always be performed loc
 * Use the "-dp" command line option.
 * Set the "precalculated.match.lookup.service.url=" property in your interproscan.properties configuration file (to an empty value).
 
-## Installing your own lookup service locally
+## Installing the lookup service locally
 
 You can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
