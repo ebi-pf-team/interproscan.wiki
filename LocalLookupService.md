@@ -23,9 +23,6 @@ You can choose to download and install the InterProScan 5 lookup service locally
   * Control over the scale of the service.  The service is extremely responsive (a few milliseconds per sequence request) and a single web server will cope with a high load, however if you expect to put the service under a very high load, you may chose to run the service in parallel on multiple machines, potentially with load balancing.
   * Run the service behind your firewall for maximum security.
 
-The lookup service is run using the [Jetty](http://jetty.codehaus.org/jetty/) web server.
-
-To make it as easy as possible for you to run the web service, with little or no setup, Jetty is run and configured using the [Simplericity Jetty Console](http://simplericity.com/2009/11/10/1257880778509.html).
 
 ## System requirements
 
