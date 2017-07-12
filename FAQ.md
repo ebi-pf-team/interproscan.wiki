@@ -4,17 +4,7 @@
 
 ### 1.What should I do if one of the binaries included with InterProScan 5 doesn't work on my system?
 
-First check that you have the correct distribution for your system (32-bit or 64-bit).
-
-Please note that for some binaries (e.g. blastall) only pre-compiled 32-bit binaries are available, so the 64-bit distribution contains these. This may or may not cause a problem on your system. If you are using 64-bit Linux you may need to add the ability to run 32-bit binaries on your particular 64-bit system. E.g. on versions of Ubuntu prior to version 14 you could try this:
-
-```
-sudo apt-get install ia32-libs-multiarch
-...or...
-sudo apt-get install ia32-libs
-```
-
-If you are still having problems, please see the section [Compiling binaries](CompilingBinaries) for instructions on how to compile the various binaries on your own system.
+Please see the section [Compiling binaries](CompilingBinaries) for instructions on how to compile the various binaries on your own system.
 
 ### 2.Where can I find the XSD of the XML output?
 
@@ -72,3 +62,7 @@ If you want to annotate huge ammounts of protein sequences we would strongly rec
 ### 8. Should I filter by e-value?
 
 The e-values are specific to each individual InterPro member database and therefore cannot be compared directly, or a single threshold applied to them all.  This is because some member databases use the e-values for post-processing (e.g. SMART, Panther), others just output it as part of their results but actually use other measures for filtering of results (e.g. Pfam and the Hmmer GA cut-off). Therefore as far as InterProScan is concerned, if a match is in the output then it is a match!
+
+### 9. Why do I see "Pre-calculated match lookup service failed - analysis proceeding to run locally"?
+
+This is a warning to say that the match lookup service you are trying to use could not be found at this time therefore InterProScan will calculate the results locally on your system instead (slower).
