@@ -2,10 +2,6 @@
 
 The InterProScan match lookup service stores pre-calculated InterProScan results for the sequences in the InterPro database. When InterProScan is queried with a known sequence it retrieves the result from the lookup service and reports the result immediately, thereby reducing compute requirements and improving performance. For sequences not in the lookup service, InterProScan will calculate these from scratch using the various analyses requested by the user.
 
-If you disable the lookup service then calculations will always be performed locally. To disable the service you could either:
-* Use the "-dp" command line option.
-* Set the "precalculated.match.lookup.service.url=" property in your interproscan.properties configuration file (to an empty value).
-
 The default interproscan.properties configuration will use the lookup service hosted at EBI (which will be the most recent version [http://www.ebi.ac.uk/interpro/match-lookup/version](http://www.ebi.ac.uk/interpro/match-lookup/version), only compatible with the most recent InterProScan release):
 
 ```
@@ -15,6 +11,10 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 precalculated.match.lookup.service.proxy.host=
 precalculated.match.lookup.service.proxy.port=3128
 ```
+If you disable the lookup service then calculations will always be performed locally. To disable the service you could either:
+* Use the "-dp" command line option.
+* Set the "precalculated.match.lookup.service.url=" property in your interproscan.properties configuration file (to an empty value).
+
 ## Installing your own lookup service locally
 
 You can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
