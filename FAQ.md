@@ -68,7 +68,7 @@ The e-values are specific to each individual InterPro member database and theref
 This is a warning to say that the match lookup service you are trying to use could not be found at this time, therefore InterProScan will calculate the results locally on your system instead. In this situation InterProScan will continue run, however this is likely to result in slower performance than normal. 
 
 This warning could occur because the lookup service your installation of InterProScan is configured to use is either:
-* Not or no longer compatible with your version of InterProScan.
+* Not (or no longer) compatible with your version of InterProScan.
 * Is not accessible through your internet, proxy or firewall system configuration.
 * Is temporarily down.
 
