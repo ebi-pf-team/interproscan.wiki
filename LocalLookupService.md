@@ -6,7 +6,7 @@ If you disable the lookup service then calculations will always be performed loc
 * Use the "-dp" command line option.
 * Set the "precalculated.match.lookup.service.url=" property in your interproscan.properties configuration file (to an empty value).
 
-By default InterProScan is configured to use the lookup service hosted at EBI (which will be the most recent version [http://www.ebi.ac.uk/interpro/match-lookup/version], only compatible with the most recent InterProScan release). 
+The default interproscan.properties configuration will use the lookup service hosted at EBI (which will be the most recent version [http://www.ebi.ac.uk/interpro/match-lookup/version](http://www.ebi.ac.uk/interpro/match-lookup/version), only compatible with the most recent InterProScan release):
 
 ```
 precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
