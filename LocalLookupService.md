@@ -16,7 +16,7 @@ precalculated.match.lookup.service.proxy.host=
 precalculated.match.lookup.service.proxy.port=3128
 ```
 
-However, you can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
+You can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
   * A dedicated service.  You will not be competing with other users for access to the service.
   * Control over the scale of the service.  The service is extremely responsive (a few milliseconds per sequence request) and a single web server will cope with a high load, however if you expect to put the service under a very high load, you may chose to run the service in parallel on multiple machines, potentially with load balancing.
