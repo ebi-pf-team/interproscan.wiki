@@ -15,6 +15,7 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 precalculated.match.lookup.service.proxy.host=
 precalculated.match.lookup.service.proxy.port=3128
 ```
+## Installing your own lookup service locally
 
 You can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
@@ -26,7 +27,7 @@ The lookup service is run using the [Jetty](http://jetty.codehaus.org/jetty/) we
 
 To make it as easy as possible for you to run the web service, with little or no setup, Jetty is run and configured using the [Simplericity Jetty Console](http://simplericity.com/2009/11/10/1257880778509.html).
 
-## System Requirements
+## System requirements
 
 Because of the very large size of the Berkeley database used by the Lookup Service, you are recommended to observe the following minimum requirements:
 
@@ -34,7 +35,7 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
   * 4GB RAM (of which > 2GB will consumed by the service when you run it).
   * The lookup service version 5.17-56.0 onwards requires Java 8 (previous versions required Java 6 or 7).
 
-## Obtaining the Lookup Service
+## Obtaining the lookup service
 
 This service is a very large download:
   * The tar.gz file is **160 GB** (version 5.25-64.0).
