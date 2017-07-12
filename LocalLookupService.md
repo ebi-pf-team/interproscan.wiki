@@ -6,7 +6,17 @@ If you disable the lookup service then calculations will always be performed loc
 * Use the "-dp" command line option.
 * Set the "precalculated.match.lookup.service.url=" property in your interproscan.properties configuration file (to an empty value).
 
-By default InterProScan is configured to use the lookup service hosted at EBI (which will be the most recent version, only compatible with the most recent InterProScan release). However, you can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
+By default InterProScan is configured to use the lookup service hosted at EBI (which will be the most recent version [http://www.ebi.ac.uk/interpro/match-lookup/version], only compatible with the most recent InterProScan release). 
+
+```
+precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
+
+#proxy set up
+precalculated.match.lookup.service.proxy.host=
+precalculated.match.lookup.service.proxy.port=3128
+```
+
+However, you can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
   * A dedicated service.  You will not be competing with other users for access to the service.
   * Control over the scale of the service.  The service is extremely responsive (a few milliseconds per sequence request) and a single web server will cope with a high load, however if you expect to put the service under a very high load, you may chose to run the service in parallel on multiple machines, potentially with load balancing.
