@@ -2,7 +2,9 @@ If InterProScan is taking a long time to run, consider the following:
 
 ## Consider Chunking Large Input Files
 
-If your input FASTA files contains a large number of sequences (especially nucleic acid sequences) then you may consider splitting your input into smaller chunks. You can then submit the smaller input files to InterProScan and process the results afterwards.
+If your FASTA input files contains a large number of sequences then you may consider splitting your input into smaller chunks (depends on resources, but batches of 10,000 protein sequences is a suggested starting point). You can then submit the smaller input files to InterProScan and process the results afterwards.
+
+For DNA/RNA sequences a much smaller number is suggested (e.g. 1,000 sequences). However for improved performance you could translate these using an external tool and then submit the necessary protein sequences instead, see [ScanNucleicAcidSeqs](running nucleic acid sequences) for more information.
 
 ## Review Your Command Line Input Options
 
