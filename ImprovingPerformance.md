@@ -4,14 +4,14 @@ If InterProScan is taking a long time to run, consider the following:
 
 If your FASTA input files contains a large number of sequences then you may consider splitting your input into smaller chunks (depends on resources, but batches of 10,000 protein sequences is a suggested starting point). You can then submit the smaller input files to InterProScan and process the results afterwards.
 
-For DNA/RNA sequences a much smaller number is suggested (e.g. 1,000 sequences). However for improved performance you could translate these using an external tool and then submit the necessary protein sequences instead, see [ScanNucleicAcidSeqs](running nucleic acid sequences) for more information.
+For DNA/RNA sequences a much smaller number is suggested (e.g. 1,000 sequences). However for improved performance you could translate these using an external tool and then submit the necessary protein sequences instead, see [running nucleic acid sequences](ScanNucleicAcidSeqs) for more information.
 
 ## Review Your Command Line Input Options
 
 Do you need all the output InterProScan supplies by default? See [How to run InterProScan](HowToRun) for more details, for example you may consider options such as:
 - Which result data are you interested in, do you require all applications (see -appl option)?
-- Do you require the residue level annotation (see -dra option)?
-- Make use of the default lookup service, or your own local lookup service to avoid the need for calculating known results again (on by default).
+- Do you require the residue level annotation? If not this calculation can be disabled with the -dra option.
+- Make use of the default lookup service, or your own local lookup service to avoid the need for calculating known results again (on by default, [read more](LocalLookupService#what-is-the-interproscan-5-lookup-service)).
 
 ## How to configure CPU usage? - Example cases
 
