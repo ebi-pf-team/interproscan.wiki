@@ -17,7 +17,7 @@ cath.resolve.hits.switches.gene3d=--input-format=hmmer_domtblout
  * For CDD/rpsblast errors, you should follow the instructions on how to compile rpsblast/rpsbproc as found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
  If you continue to get errors, send us a message http://www.ebi.ac.uk/support/interpro-general-query 
-or compile the relevant binaries for your system by following the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cddsrpsblastrpsbproc
+or compile the relevant binaries for your system by following the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cdds-rpsblastrpsbproc
  
 ### 2. Authenticated proxy servers are not supported.
 
