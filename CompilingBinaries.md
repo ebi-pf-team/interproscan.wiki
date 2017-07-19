@@ -194,7 +194,7 @@ where "\_interproscan\_dir" is the directory where you have installed InterProSc
 
 ## CDDs rpsblast/rpsbproc
 
-instructions on how to compile rpsblast/rpsbproc are summarised version is as follows:
+instructions on how to compile rpsblast/rpsbproc for interproscan are summarised as follows:
 ```
 mkdir cddblast
 cd cddblast
