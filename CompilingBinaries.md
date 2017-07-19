@@ -192,7 +192,7 @@ cp src/prints/fingerprintscan/3597/fingerPRINTScan bin/prints/
 ```
 where "\_interproscan\_dir" is the directory where you have installed InterProScan 5.
 
-## rpsblast/rpsbproc
+## CDDs rpsblast/rpsbproc
 
 instructions on how to compile rpsblast/rpsbproc can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
