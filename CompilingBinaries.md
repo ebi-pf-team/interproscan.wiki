@@ -198,11 +198,13 @@ instructions on how to compile rpsblast/rpsbproc can be found here: ftp://ftp.nc
 
 the summarised version is as follows:
 ```
+mkdir cddblast
+cd cddblast
 wget ftp://ftp.ncbi.nih.gov/blast/executables/LATEST/ncbi-blast-2.6.0+-src.tar.gz
 tar xvzf ncbi-blast-2.6.0+-src.tar.gz
 cd ncbi-blast-2.6.0+-src/c++/src/app/
 wget -r --no-parent -l 1 -np -nd -nH -P rpsbproc ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-src/
-#edit Makefile.in and make sure the SUB_PROJ has two entries as follows: SUB_PROJ = blast rpsbproc
+#edit Makefile.in and make sure SUB_PROJ is assigned two applications as follows: SUB_PROJ = blast rpsbproc
 cd ../../
 ./configure
 /usr/bin/make
