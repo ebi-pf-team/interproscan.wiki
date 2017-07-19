@@ -196,6 +196,21 @@ where "\_interproscan\_dir" is the directory where you have installed InterProSc
 
 instructions on how to compile rpsblast/rpsbproc can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
+the summarised version is as follows:
+```
+wget ftp://ftp.ncbi.nih.gov/blast/executables/LATEST/ncbi-blast-2.6.0+-src.tar.gz
+tar xvzf ncbi-blast-2.6.0+-src.tar.gz
+cd ncbi-blast-2.6.0+-src/c++/src/app/
+wget -r --no-parent -l 1 -np -nd -nH -P rpsbproc ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-src/
+#edit Makefile.in and make sure the SUB_PROJ has two entries as follows: SUB_PROJ = blast rpsbproc
+cd ../../
+./configure
+/usr/bin/make
+#after compilation is complete
+cp ReleaseMT/bin/rpsblast <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
+cp ReleaseMT/bin/rpsbproc <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
+```
+
 ## sfld_preprocess/sfld_postprocess
 
 Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries can be found in the src/sfld/1/README file in your extracted InterProScan 5 distribution (release 5.22-61.0 onwards).
