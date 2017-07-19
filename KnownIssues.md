@@ -11,7 +11,7 @@ We are aware of the following issues, which will be fixed as soon as possible:
 On older linux systems, you may get rpsblas or sfld_postprocess errors like 
 ``` /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...) ```
 
-We have binaries that run on older linux systems such as redhat 6.x. 
+There are Gene3D binaries that run on older linux systems such as redhat 6.x. For CDD you will have to compile the sources. 
  * For Gene3D copy the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) into bin/gene3d/4.1.0/ and rename it to bin/gene3d/4.1.0/cath-resolve-hits. Further add the following to the interproscan.properties file :
 cath.resolve.hits.switches.gene3d=--input-format=hmmer_domtblout
  * For CDD/rpsblast errors, you should follow the instructions on how to compile rpsblast/rpsbproc as found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
