@@ -194,9 +194,7 @@ where "\_interproscan\_dir" is the directory where you have installed InterProSc
 
 ## CDDs rpsblast/rpsbproc
 
-instructions on how to compile rpsblast/rpsbproc can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
-
-the summarised version is as follows:
+instructions on how to compile rpsblast/rpsbproc are summarised version is as follows:
 ```
 mkdir cddblast
 cd cddblast
@@ -212,6 +210,7 @@ cd ../../
 cp ReleaseMT/bin/rpsblast <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
 cp ReleaseMT/bin/rpsbproc <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
 ```
+the complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
 ## sfld_preprocess/sfld_postprocess
 
