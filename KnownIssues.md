@@ -6,12 +6,13 @@ This page documents the latest list of known issues to be aware of. For assistan
 
 We are aware of the following issues, which will be fixed as soon as possible:
 
-### 1. CDD/RPSBlast and Gene3D  errors on older systems.
+### 1. CDD/RPSBlast, Gene3D and SFLD errors on older systems.
 
 On older linux systems, you may get rpsblas or sfld_postprocess errors like 
 ``` /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...) ```
 
-There are Gene3D binaries that run on older linux systems such as redhat 6.x. For CDD you will have to compile the sources. 
+There are SFLD, Gene3D binaries that run on older linux systems such as redhat 6.x. For CDD you will have to compile the sources. 
+* For SFLD errors, copy the files in ftp://ftp.ebi.ac.uk/pub/databases/interpro/iprscan/5/bin/rh6/sfld_binary.zip into bin/sfld/
  * For Gene3D copy the following binary (https://github.com/UCLOrengoGroup/cath-tools/releases/download/v0.12.26/cath-resolve-hits.centos6) into bin/gene3d/4.1.0/ and rename it to bin/gene3d/4.1.0/cath-resolve-hits. Further add the following to the interproscan.properties file :
 cath.resolve.hits.switches.gene3d=--input-format=hmmer_domtblout
  * For CDD/rpsblast errors, you should follow the instructions on how to compile rpsblast/rpsbproc as found here: https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cdds-rpsblastrpsbproc
