@@ -133,8 +133,9 @@ http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 curl http://localhost:8080/version
 curl http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 
-# Note you can replace "localhost" with the fully qualified  machine name 
-# and 8080 with the required port number if necessary.
+# To access your lookup service from another machine replace "localhost" with 
+# the fully qualified name of the machine where the lookup service is running.
+# The Linux command "uname -n" can be used to find the machine name.
 ```
 
 This should return an XML file containing match data (you may need to "view source" on your web browser to see this properly).
