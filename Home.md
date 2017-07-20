@@ -7,7 +7,7 @@ Users who have novel nucleotide or protein sequences that they wish to functiona
 
 ### Supported Platforms
 
-  * 64-bit Linux
+  * 64-bit Linux that meets the [installation requirements](Installation requirements)
 
 _There are no versions planned for_ **Windows** or **Apple (MAC OS X)** _operating systems._
 
