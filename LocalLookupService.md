@@ -34,6 +34,8 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
 
 ## Obtaining the lookup service
 
+Version 5.25-64.0 of the lookup service is only compatible with version 5.25-64.0 of InterProScan.
+
 This service is a very large download:
   * The tar.gz file is **160 GB** (version 5.25-64.0).
   * Uncompressed it will consume more than **431 GB**.
@@ -139,6 +141,8 @@ curl http://localhost:8080/matches?md5=2E38C8D754C63117A4FA5F5E44F2194E
 ```
 
 This should return an XML file containing match data (you may need to "view source" on your web browser to see this properly).
+
+If you leave it running then the lookup service is now ready to receive any requests that may come it's way.
 
 ## Configure InterProScan 5 to use your local lookup service
 
