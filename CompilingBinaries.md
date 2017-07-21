@@ -199,6 +199,9 @@ instructions on how to compile rpsblast/rpsbproc for interproscan are summarised
 mkdir cddblast
 cd cddblast
 wget ftp://ftp.ncbi.nih.gov/blast/executables/LATEST/ncbi-blast-2.6.0+-src.tar.gz
+wget ftp://ftp.ncbi.nih.gov/blast/executables/LATEST/ncbi-blast-2.6.0+-src.tar.gz.md5
+md5sum -c ncbi-blast-2.6.0+-src.tar.gz.md5
+# Above command should return "ncbi-blast-2.6.0+-src.tar.gz: OK"
 tar xvzf ncbi-blast-2.6.0+-src.tar.gz
 cd ncbi-blast-2.6.0+-src/c++/src/app/
 wget -r --no-parent -l 1 -np -nd -nH -P rpsbproc ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-src/
