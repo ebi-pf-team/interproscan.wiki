@@ -13,6 +13,10 @@ _There are no versions planned for_ **Windows** or **Apple (MAC OS X)** _operati
 
 This is due to constraints in the various third-party binaries that InterProScan runs.
 
+### To Install and Run InterProScan
+
+For more information about  using InterProScan please see the page links on the right, for example [how to download a copy](HowToDownload) and [how to run InterProScan](HowToRun).
+
 #### LSF Cluster users
 
 Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster.
