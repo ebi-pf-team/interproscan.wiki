@@ -19,5 +19,4 @@ For more information about  using InterProScan please see the page links on the 
 
 #### LSF Cluster users
 
-Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster.
-Full details of this can be found in [Running in Cluster Mode](ClusterMode)
+As an alternative to the default "standalone" mode, Interproscan 5 allows components of the analysis to be farmed out on an LSF or SGE cluster. Full details of this can be found in [Running in Cluster Mode](ClusterMode)
