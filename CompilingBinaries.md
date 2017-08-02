@@ -195,6 +195,14 @@ where "\_interproscan\_dir" is the directory where you have installed InterProSc
 ## CDDs rpsblast/rpsbproc
 
 instructions on how to compile rpsblast/rpsbproc for interproscan are summarised as follows:
+
+First check the c++ compiler version
+```
+c++ --version
+```
+if the c++ version is less than 4.8 compilation will most likely fail and you should upgrade to a c++ compiler  version 4.8 or above.
+
+If you have a c++ version 4.8 or above then follow the instructions below.
 ```
 mkdir cddblast
 cd cddblast
