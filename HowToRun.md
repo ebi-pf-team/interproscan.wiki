@@ -239,7 +239,6 @@ to are:
   * KEGG
   * MetaCyc
   * Reactome
-  * UniPathway
 
 #### -t / --seqtype (optional)
 
