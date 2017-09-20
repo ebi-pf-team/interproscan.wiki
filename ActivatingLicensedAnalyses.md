@@ -1,11 +1,11 @@
-##Activating Phobius/SignalP/TMHMM analyses
+## Activating Phobius/SignalP/TMHMM analyses
 
 By default the Phobius, SignalP and TMHMM member database analyses are deactivated because they contain licensed components. In order to activate these analyses please obtain the relevant license and files from the provider (ensuring the software version numbers are the same as those supported by your current InterProScan installation).
 
 An example of how to activate the Phobius 1.01, SignalP 4.1 and TMHMM 2.0 analyses with InterProScan 5.19-58.0 is given below. Files can be placed in any location as long as your interproscan.properties configuration is updated accordingly.
 
 
-###Phobius
+### Phobius
 
 Website: http://phobius.sbc.su.se/data.html
 
@@ -22,7 +22,7 @@ phobius.signature.library.release=1.01
 binary.phobius.pl.path=bin/phobius/1.01/phobius.pl
 ```
 
-###SignalP
+### SignalP
 
 Website: http://www.cbs.dtu.dk/services/SignalP/
 
@@ -48,7 +48,7 @@ binary.signalp.path=bin/signalp/4.1/signalp
 signalp.perl.library.dir=bin/signalp/4.1/lib
 ```
 
-###TMHMM
+### TMHMM
 
 Website: http://www.cbs.dtu.dk/services/TMHMM/
 
