@@ -1,3 +1,5 @@
+# Being updated ... 3 Oct 2017
+
 ## What is the InterProScan 5 Lookup Service?
 
 The InterProScan match lookup service stores pre-calculated InterProScan results for the sequences in the InterPro database. When InterProScan is queried with a known sequence it retrieves the result from the lookup service and reports the result immediately, thereby reducing compute requirements and improving performance. For sequences not in the lookup service, InterProScan will calculate these from scratch using the various analyses requested by the user.
@@ -34,10 +36,10 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
 
 ## Obtaining the lookup service
 
-Version 5.25-64.0 of the lookup service is only compatible with version 5.25-64.0 of InterProScan. Instructions below are for installing the latest version, you can download previous versions of the lookup service from [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/).
+Version 5.26-65.0 of the lookup service is only compatible with version 5.26-65.0 of InterProScan. Instructions below are for installing the latest version, you can download previous versions of the lookup service from [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/).
 
 This service is a very large download:
-  * The tar.gz file is **160 GB** (version 5.25-64.0).
+  * The tar.gz file is **160 GB** (version 5.26-65.0).
   * Uncompressed it will consume more than **431 GB**.
 
 You are **strongly recommended** to check the md5 checksum (as described below) to ensure that the file has been downloaded correctly.
@@ -48,21 +50,21 @@ mkdir i5_lookup_service
 cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.25-64.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.25-64.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.26-65.0.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.26-65.0.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_5.25-64.0.tar.gz.md5
-# Must return *lookup_service_5.25-64.0.tar.gz: OK*
+md5sum -c lookup_service_5.26-65.0.tar.gz.md5
+# Must return *lookup_service_5.26-65.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.25-64.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.25-64.0.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.26-65.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.26-65.0.tar.gz))
 
 Extract the tarball:
 
 ```
-tar -pxvzf lookup_service_5.25-64.0.tar.gz
+tar -pxvzf lookup_service_5.26-65.0.tar.gz
 
 # where:
 #     p = preserve the file permissions
@@ -81,8 +83,8 @@ If you are running it on a machine with a desktop interface and just want to tes
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_5.25-64.0
-java -Xmx2000m -jar server-5.25-64.0-jetty-console.war
+cd lookup_service_5.26-65.0
+java -Xmx2000m -jar server-5.26-65.0-jetty-console.war
 ```
 
 A new window will open. Set the port number as required and click the "Start" button to start the web service running.
@@ -96,11 +98,11 @@ It is most likely that you will want to run the lookup service "headless", i.e. 
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_5.25-64.0
-java -Xmx2000m -jar server-5.25-64.0-jetty-console.war  [--option=value] [--option=value]
+cd lookup_service_5.26-65.0
+java -Xmx2000m -jar server-5.26-65.0-jetty-console.war  [--option=value] [--option=value]
 
 # Example command:
-# java -Xmx2000m -jar server-5.25-64.0-jetty-console.war --headless --port 8080
+# java -Xmx2000m -jar server-5.26-65.0-jetty-console.war --headless --port 8080
 ```
 
 Where options include:
