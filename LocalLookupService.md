@@ -11,7 +11,12 @@ precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-looku
 precalculated.match.lookup.service.proxy.host=
 precalculated.match.lookup.service.proxy.port=3128
 ```
-If you disable the lookup service then calculations will always be performed locally. To disable the service you could either:
+The default lookup service will not be used (therefore all calculations are performed locally instead) if:
+* The version number of the service does not match your version of InterProScan.
+* The service cannot be accessed (e.g. for firewall reasons or it is temporarily unavailable).
+* You disable the lookup feature.
+
+To disable the service you could either:
 * Use the "-dp" command line option.
 * Set the "precalculated.match.lookup.service.url=" property in your interproscan.properties configuration file (to an empty value).
 
