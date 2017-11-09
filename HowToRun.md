@@ -186,7 +186,7 @@ By default, **all** available analyses are run, however if you wish to restrict 
 If you wish to specifically run two or more analyses you can include multiple **-appl** arguments:
 
 ```
-./interproscan.sh -appl Pfam-27.0 -appl PRINTS-42.0 -i /path/to/sequences.fasta
+./interproscan.sh -appl Pfam-31.0 -appl PRINTS-42.0 -i /path/to/sequences.fasta
 ```
 
 or you can use a single **-appl** option with a comma-separated list of analyses:
