@@ -206,8 +206,8 @@ If you have a c++ version 4.8 or above then follow the instructions below.
 ```
 mkdir cddblast
 cd cddblast
-wget ftp://ftp.ncbi.nih.gov/blast/executables/LATEST/ncbi-blast-2.6.0+-src.tar.gz
-wget ftp://ftp.ncbi.nih.gov/blast/executables/LATEST/ncbi-blast-2.6.0+-src.tar.gz.md5
+wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.6.0/ncbi-blast-2.6.0+-src.tar.gz
+wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.6.0/ncbi-blast-2.6.0+-src.tar.gz.md5
 md5sum -c ncbi-blast-2.6.0+-src.tar.gz.md5
 # Above command should return "ncbi-blast-2.6.0+-src.tar.gz: OK" if download successful
 tar xvzf ncbi-blast-2.6.0+-src.tar.gz
