@@ -17,8 +17,7 @@ There are SFLD, Gene3D binaries that run on older linux systems such as redhat 6
 cath.resolve.hits.switches.gene3d=--input-format=hmmer_domtblout
  * For CDD/rpsblast errors, you should follow the instructions on how to compile rpsblast/rpsbproc as found here: https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cdds-rpsblastrpsbproc
 
- If you continue to get errors, send us a message http://www.ebi.ac.uk/support/interpro-general-query 
-or compile the relevant binaries for your system by following the instruction https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cdds-rpsblastrpsbproc
+If you continue to get errors you can try compiling the necessary binaries for your system as documented in https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries or send us a message http://www.ebi.ac.uk/support/interpro-general-query 
  
 ### 2. Authenticated proxy servers are not supported.
 
