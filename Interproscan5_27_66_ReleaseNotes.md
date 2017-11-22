@@ -13,7 +13,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 1031 new methods from the CDD (140), Pfam (3), PROSITE profiles (22), PANTHER (806), HAMAP (58) and ProDom (2) databases. 
 
 #### Bug Fixes
-  * Fixed a scenario where InterProScan could get stuck while processing the Gene3D and SUPERFAMILY analyses for large numbers of input seqeuences.
+  * Fixed a scenario where InterProScan could get stuck while processing the CATH-Gene3D and SUPERFAMILY analyses for large numbers of input seqeuences.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
