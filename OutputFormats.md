@@ -187,7 +187,6 @@ JSON representation of the matches - an alternative to XML format.
       "hmmStart" : 2,
       "hmmEnd" : 262,
       "hmmBounds" : "INCOMPLETE",
-      "hmmLength" : 0,
       "evalue" : 3.3E-94,
       "score" : 302.6,
       "envelopeStart" : 1,
