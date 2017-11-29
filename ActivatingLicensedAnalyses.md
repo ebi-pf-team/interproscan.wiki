@@ -50,7 +50,9 @@ signalp.perl.library.dir=bin/signalp/4.1/lib
 
 Please confirm that the following line in the "signalp" binary is set to the required location:
 ```
-$ENV{SIGNALP} = 'bin/signalp/4.1';
+BEGIN {
+    $ENV{SIGNALP} = 'bin/signalp/4.1';
+}
 ```
 
 ### TMHMM
