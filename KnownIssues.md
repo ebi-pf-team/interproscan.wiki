@@ -8,7 +8,7 @@ We are aware of the following issues, which will be fixed as soon as possible:
 
 ### 1. CDD/RPSBlast, Gene3D and SFLD errors on older or new systems.
 
-On older linux systems or latest releases, you may get rpsblas or sfld_postprocess errors like 
+On older linux systems or latest releases, you may get rpsblast or sfld_postprocess errors like 
 ``` /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...) ```
 
 There are SFLD, Gene3D binaries that run on older linux systems such as redhat 6.x. For CDD/RPSBlast you will have to compile the sources. 
