@@ -122,7 +122,7 @@ Options:
  --tmpDir /path      - Temporary directory, default is /tmp
 ```
 
-**NOTE** The lookup service will take around 1 or 2 minutes to start up before it is ready to be used.
+**NOTE** The lookup service will take around 5 to 10 minutes to start up before it is ready to be used (when the logs say "Started").
 
 ## Testing the service
 
