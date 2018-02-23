@@ -13,7 +13,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 1362 new methods from the CATH-Gene3D (853), CDD (238), SUPERFAMILY (47), PANTHER (217), Pfam (3) and SFLD (4) databases.
 
 #### New Features
-  * TODO
+  * HMM length and HMM bounds are now populated for all HMMER based analyses where possible - note this results in a slight change of JSON and XML format http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5/
 
 #### Bug Fixes
   * TODO
