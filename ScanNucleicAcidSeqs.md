@@ -34,7 +34,10 @@ or run the following commands:
 ````
 
 ### Selecting the ORFs to analyse
-For improved performance, Interproscan will select the longest 12 ORFs predicted for each nucleic acid sequence. This can be changed using the new "binary.getorf.parser.filtersize=12" setting in the interproscan.properties file
+For improved performance, Interproscan will select the longest 12 ORFs predicted for each nucleic acid sequence. This can be changed using the new "binary.getorf.parser.filtersize" setting in the interproscan.properties file
+```
+binary.getorf.parser.filtersize=12
+```
 
 ### Which output formats are supported?
 
