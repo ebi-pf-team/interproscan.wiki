@@ -21,16 +21,18 @@ binary.getorf.path=/path/to/bin/nucleotide/getorf
 ### How can I scan nucleic acid sequences in InterProScan 5?
 
 ```
+./interproscan.sh -t n -i /path/to/nucleic_acid_sequences.fasta 
+```
+
+or run the following commands:
+````
 #translate the nucleic_acid_sequences
 ./bin/nucleotides/translate -i /path/to/nucleic_acid_sequences.fasta -o /path/to/output_orfs_sequences.fasta
 #if output_orfs_sequences.fasta has more than 32,000 sequences then chunk the file then send the chunks to InterProScan 
 #run InterProScan on the translated output
 ./interproscan.sh -i /path/to/output_orfs_sequences.fasta
-```
-or run the following command:
-```
-./interproscan.sh -t n -i /path/to/nucleic_acid_sequences.fasta 
-```
+````
+
 
 ### Which output formats are supported?
 
