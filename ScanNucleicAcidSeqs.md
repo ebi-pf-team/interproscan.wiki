@@ -33,6 +33,8 @@ or run the following commands:
 ./interproscan.sh -i /path/to/output_orfs_sequences.fasta
 ````
 
+### Selecting the ORFs to analyse
+For improved performance, Interproscan will select the longest 12 ORFs predicted for each nucleic acid sequence. This can be changed using the new "binary.getorf.parser.filtersize=12" setting in the interproscan.properties file
 
 ### Which output formats are supported?
 
