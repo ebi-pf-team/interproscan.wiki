@@ -72,7 +72,7 @@ Entries with the same identifier and the same sequence will be merged into one.
 
 Please note: non unique identifiers are not supported. InterProScan 5 will exit (with exit code 0) and will print out a list of all non unique identifiers.
 
-###Improving Performance
+### Improving Performance
 
 InterProScan does not select the best ORF from the getorf output, instead it takes all the ORFs generated and inputs them for analysis. This means analysing nucleotide sequences is much slower that analysing protein sequences. 
 
