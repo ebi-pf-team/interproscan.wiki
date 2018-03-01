@@ -13,10 +13,11 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Integration of 1362 new methods from the CATH-Gene3D (853), CDD (238), SUPERFAMILY (47), PANTHER (217), Pfam (3) and SFLD (4) databases.
 
 #### New Features
-  * HMM length and HMM bounds are now populated for all HMMER based analyses where possible
+
   * Rather than including all models assigned to a signature (e.g. for CATH-Gene3D and SUPERFAMILY) InterProScan will now only include the model responsible for the match
   * These changes will result in a slight change of JSON and XML output format http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5
-  * Improvements in nucleotide sequence search, a new "binary.getorf.parser.filtersize=12" setting in the interproscan.properties file will instruct InterProScan to only process the x longest ORFs for each nucleotide sequence (resulting in improved performance)
+  * HMM length and HMM bounds are now populated for all HMMER based analyses where possible
+  * Improvements in nucleotide sequence search, including an option to select N longest ORFs for each nucleotide sequence (see https://github.com/ebi-pf-team/interproscan/wiki/ScanNucleicAcidSeqs#selecting-the-orfs-to-analyse)
 
 #### Bug Fixes
   * Nucleotide sequence search: InterProScan no longer hangs for nucleotide sequence inputs 
