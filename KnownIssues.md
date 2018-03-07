@@ -6,16 +6,16 @@ This page documents the latest list of known issues to be aware of. For assistan
 
 We are aware of the following issues, which will be fixed as soon as possible:
 
-### 1. CDD/RPSBlast, Gene3D  errors on older or new systems.
+### 1. CDD/RPSBlast errors on older or new systems.
 
-On older linux systems or latest releases, you may get rpsblast or sfld_postprocess errors like 
+On older linux systems or latest releases, you may get rpsblast errors like 
 ``` /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by bin/...) ```
 
-There are Gene3D binaries that run on older linux systems such as redhat 6.x. For CDD/RPSBlast you will have to compile the sources. 
- * For Gene3D, download cath-resolve-hits v0.15.2  that corresponds to your system from the following page https://github.com/UCLOrengoGroup/cath-tools/releases/tag/v0.15.2 into bin/gene3d/4.2.0/ and rename it to bin/gene3d/4.2.0/cath-resolve-hits. 
- * For CDD/rpsblast errors, you should follow the instructions on how to compile rpsblast/rpsbproc as found here: https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cdds-rpsblastrpsbproc
+For CDD/RPSBlast you will have two choices:
+ * download the ncbi-blast-2.6.0+ tarball from NCBI and  extract rpsblast and copy to bin/blast/ncbi-blast-2.6.0+/   OR
+ * follow the instructions on how to compile rpsblast/rpsbproc as found here: https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries#cdds-rpsblastrpsbproc
 
-If you continue to get errors you can try compiling the necessary binaries for your system as documented in https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries or send us a message http://www.ebi.ac.uk/support/interpro-general-query 
+If you continue to get errors even after compiling the necessary binaries for your system as documented in https://github.com/ebi-pf-team/interproscan/wiki/CompilingBinaries send us a message http://www.ebi.ac.uk/support/interpro-general-query 
  
 ### 2. Authenticated proxy servers are not supported.
 
