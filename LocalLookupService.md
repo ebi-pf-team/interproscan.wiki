@@ -43,7 +43,7 @@ Version 5.27-67.0 of the lookup service is only compatible with version 5.28-67.
 
 This service is a very large download:
   * The tar.gz file is **200 GB** (version 5.28-67.0).
-  * Uncompressed it will consume more than **650 GB**.
+  * Uncompressed it will consume more than **520 GB**.
 
 You are **strongly recommended** to check the md5 checksum (as described below) to ensure that the file has been downloaded correctly.
 
