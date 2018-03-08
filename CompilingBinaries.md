@@ -71,9 +71,9 @@ Download and unpack the suitable 32-bit OR 64-bit binary for your system, for ex
 
 ```
 a)
-wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/2.2.6/blast-2.2.6-ia32-linux.tar.gz
+wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/legacy.NOTSUPPORTED/2.2.6/blast-2.2.6-ia32-linux.tar.gz
 b)
-wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/2.2.6/blast-2.2.6-ia64-linux.tar.gz
+wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/legacy.NOTSUPPORTED/2.2.6/blast-2.2.6-ia64-linux.tar.gz
 tar -xzf blast-2.2.6-ia<bit-version>-linux.tar.gz
 ```
 
@@ -83,7 +83,7 @@ binary.blastall.2.2.6.path=
 ```
 
 **Note:**
-If no suitable binary is available for your system at [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/2.2.6/](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/2.2.6/) then you can try to compile the source code yourself on your system. The source can be found in the corresponding version of the NCBI toolkit at
+If no suitable binary is available for your system at [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/legacy.NOTSUPPORTED/2.2.6/](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/legacy.NOTSUPPORTED/2.2.6/) then you can try to compile the source code yourself on your system. The source can be found in the corresponding version of the NCBI toolkit at
 [ftp://ftp.ncbi.nlm.nih.gov/toolbox/ncbi_tools/old/20030421/](ftp://ftp.ncbi.nlm.nih.gov/toolbox/ncbi_tools/old/20030421/)
 
 If you are curious about why InterProScan 5 uses two different versions of the blastall binary, please see the [FAQ](FAQ).
