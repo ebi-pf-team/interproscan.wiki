@@ -50,3 +50,8 @@ For example, if you set the cpu usage for all binaries to 4, then you would be a
 You want to analysis sequences on a cluster/farm and you would like to set the number of reserved cores for each node.
 
 See https://github.com/ebi-pf-team/interproscan/wiki/ClusterMode
+
+## Configure to analyse fewer ORFs (applies to nucleic acid sequences only)
+
+For nucleic acid sequences, consider [reducing the number of ORFs to analyse](https://github.com/ebi-pf-team/interproscan/wiki/ScanNucleicAcidSeqs#selecting-the-orfs-to-analyse).
+
