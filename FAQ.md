@@ -28,9 +28,13 @@ For more details on how to migrate to InterProScan 5 see the [migration page](Mi
 In theory InterProScan 5 is written flexible enough to run on any cluster platform and not only on LSF and SGE. But LSF and SGE are the only platforms we can test here at the EBI. We had feedback from users who run it successfully on a PBS cluster.
 For further info on how to configure your cluster version please follow the [documentation](InterProScan5ClusterMode).
 
-### 5.Why does InterProScan 5 use blastall 2.2.6 and 2.2.19?
+### 5.Can I use different binary versions than listed?
 
-InterProScan 5 contains the same versions of blastall as used by the member database analyses, so that the output results returned are as the member database intended. The PIRSF and Panther analyses use blastall 2.2.6, ProDom uses 2.2.19. There is a small chance that using different versions of blastall will have a slight effect on the output results. If you are having problems running the provided versions of blastall on your system, please follow these [instructions](CompilingBinaries).
+InterProScan 5 is designed to run with the same binaries used by the supported member database analysis versions. This ensures that the output results returned are as the member database intended. This is why for example you will find multiple versions of HMMER (e.g. for the SMART and Pfam analyses) bundled with InterProScan. 
+
+Swapping the binary versions is not recommended because InterProScan may fail if the input/output of the binary has changed and is no longer recognised. Even if no errors are thrown, you would be running with an unsupported binary and we cannot guarantee the results would match what the analysis intended.
+
+If you are having problems running the provided versions of certain binaries on your system, please follow these [instructions](CompilingBinaries).
 
 ### 6.Is there Galaxy has a wrapper for InterProScan 5?
 
