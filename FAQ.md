@@ -32,7 +32,7 @@ For further info on how to configure your cluster version please follow the [doc
 
 InterProScan 5 is designed to run with the same binaries used by the supported member database analysis versions. This ensures that the output results returned are as the member database intended. This is why for example you will find multiple versions of HMMER (e.g. for the SMART and Pfam analyses) bundled with InterProScan and referenced in the interproscan.properties configuration file. 
 
-Swapping the binary versions is not recommended because InterProScan may fail if the input/output of the binary has changed and is no longer recognised. Even if no errors are thrown, you would be running with an unsupported binary and we cannot guarantee the results would match what the analysis intended.
+Swapping the binary versions is not recommended because InterProScan may fail if the input/output of the binary has changed and is no longer recognised. Even if no errors are thrown, you would be running with an unexpected binary and we cannot guarantee the results would match what the analysis intended.
 
 If you are having problems running the provided versions of certain binaries on your system, please follow these [instructions](CompilingBinaries).
 
