@@ -6,6 +6,8 @@ Once a binary has been compiled you can either:
 - Replace the binary in the relevant bin subdirectory in your InterProScan installation with your newly compiled version
 - Or update the location of the binary in your interproscan.properties configuration to point to your newly compiled version
 
+InterProScan is designed to work with the same binary versions as used by the supported member database analyses. Therefore it is important to use the binary version numbers listed below, see [the FAQ](https://github.com/ebi-pf-team/interproscan/wiki/FAQ#5can-i-use-different-binary-versions-than-listed) for more information.
+
 ## cath-resolve-hits
 
 cath-resolve-hits is a tool written c/c++  and is used as part of the postprocessing for CATH-Gene3D. The binary bundled in InterProScan should work on most systems. If you get errors, download cath-resolve-hits v0.15.2  that corresponds to your system from the following page https://github.com/UCLOrengoGroup/cath-tools/releases/tag/v0.15.2 into bin/gene3d/4.2.0/ and rename it to bin/gene3d/4.2.0/cath-resolve-hits. 
@@ -14,9 +16,7 @@ If the precompiled binary doesnt' solve your problems, compile the binary for yo
 
 ## Pfscan
 
-Pfscan is written in fortran, so a standard make/install will not work.
-
-First, you have to install gfortran.
+Pfscan is written in fortran, so you may need to install gfortran.
 On Ubuntu this can easily be done by:
 ```
 sudo apt-get install gfortran
