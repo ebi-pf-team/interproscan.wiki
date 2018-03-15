@@ -1,6 +1,6 @@
 ## Running InterProScan 5
 
-Once you have uncompressed your download, you can run it directly from the command line.
+Once you have [uncompressed your download](HowToDownload), you can run InterProScan directly from the command line.
 
 
 Run the supplied shell script.  If you run this script with no arguments, you will be presented with the usage instructions:
