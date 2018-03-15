@@ -1,6 +1,6 @@
 # Install and compiling binaries used in Interproscan
 
-The binaries that we distribute with InterProScan should work on most linux systems. However, in some cases they may not work on a particular system. If this happens you need to compile the binary on your own system in order for it to work.
+The binaries that we distribute with InterProScan should work on most linux systems. However, in some cases they may not work on a particular system. If you are [trying to run InterProScan](HowToRun) and you get an error you may need to compile the binary on your own system in order for it to work.
 
 Once a binary has been compiled you can either:
 - Replace the binary in the relevant bin subdirectory in your InterProScan installation with your newly compiled version
