@@ -176,7 +176,7 @@ You will also find a discussion thread about that here [[Issue 11 | https://code
 
 ## ncoils
 
-Instructions for compiling the "ncoils" binary can be found in the src/coils/ncoils/2.2.1/README file in your extracted InterProScan 5 distribution (release 5.17-56.0 onwards).
+Instructions for compiling the "ncoils" binary can be found in the src/coils/ncoils/2.2.1/README file in your [extracted InterProScan 5 distribution](HowToDownload) (release 5.17-56.0 onwards).
 
 ## fingerPRINTScan
 
@@ -223,4 +223,4 @@ the complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/
 
 ## sfld_preprocess/sfld_postprocess
 
-Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries can be found in the src/sfld/1/README file in your extracted InterProScan 5 distribution (release 5.22-61.0 onwards).
+Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries can be found in the src/sfld/1/README file in your [extracted InterProScan 5 distribution](HowToDownload) (release 5.22-61.0 onwards).
