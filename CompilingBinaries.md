@@ -8,15 +8,20 @@ Once a binary has been compiled you can either:
 
 InterProScan is designed to work with the same binary versions as used by the supported member database analyses. Therefore it is important to use the binary version numbers listed below, see [the FAQ](https://github.com/ebi-pf-team/interproscan/wiki/FAQ#5can-i-use-different-binary-versions-than-listed) for more information.
 
-## cath-resolve-hits
+## cath-resolve-hits (used by CATH-Gene3D)
 
 cath-resolve-hits is a tool written c/c++  and is used as part of the postprocessing for CATH-Gene3D. The binary bundled in InterProScan should work on most systems. If you get errors, download cath-resolve-hits v0.15.2  that corresponds to your system from the following page https://github.com/UCLOrengoGroup/cath-tools/releases/tag/v0.15.2 into bin/gene3d/4.2.0/ and rename it to bin/gene3d/4.2.0/cath-resolve-hits. 
 
 If the precompiled binary doesnt' solve your problems, compile the binary for your system by following instructions on http://cath-tools.readthedocs.io/en/latest/build/
 
-## Pfscan
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+cath.resolve.hits.path=bin/gene3d/4.2.0/cath-resolve-hits
+```
 
-Pfscan is written in fortran, so you may need to install gfortran.
+## Pfscan/Pfsearch (used by ProSite Profiles, ProSite Patterns and HAMAP)
+
+Pfscan and pfsearch are written in fortran, so you may need to install gfortran.
 On Ubuntu this can easily be done by:
 ```
 sudo apt-get install gfortran
@@ -33,20 +38,13 @@ tar -xzf pft2.3.5.d.tar.gz
 cd pftools/
 make io.o pfscan pfsearch
 ```
-
-Then, either copy the pfsearch binary to your\_interpro\_dir/bin/prosite/
-or update the following line in interproscasn.properties
+Then either replace the relevant files with your new ones or update the relevant interproscan.properties values to point at the new file locations. The default property values are:
 ```
-binary.prosite.pfscan.path=
+binary.prosite.pfscan.path=bin/prosite/pfscan
+binary.prosite.pfsearch.path=bin/prosite/pfsearch
 ```
 
-## TMHMM
-Download and links to the installation guide can be found at:
-http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm
-
-Note - you need to apply for a license in order to install this software
-
-## Hmmer 2
+## Hmmer 2 (used by SMART)
 
 ```
 wget ftp://selab.janelia.org/pub/software/hmmer/2.3.2/hmmer-2.3.2.tar.gz
@@ -58,13 +56,25 @@ make check
 make install
 ```
 
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+binary.hmmer2.hmmsearch.path=bin/hmmer/hmmer2/2.3.2/hmmsearch
+binary.hmmer2.hmmpfam.path=bin/hmmer/hmmer2/2.3.2/hmmpfam
+```
 
-## Hmmer 3
+## Hmmer 3 (used by CATH-Gene3D, HAMAP, PANTHER, Pfam, PIRSF, SFLD, SUPERFAMILY and TIGRFAMs)
 
 Instructions for downloading and compiling Hmmer 3.1b1 can be found at:
 http://hmmer.org/download.html
 
-## BLASTALL
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+binary.hmmer3.path=bin/hmmer/hmmer3/3.1b1
+binary.hmmer3.hmmscan.path=bin/hmmer/hmmer3/3.1b1/hmmscan
+binary.hmmer3.hmmsearch.path=bin/hmmer/hmmer3/3.1b1/hmmsearch
+```
+
+## BLASTALL (used by ProDom)
 **Version 2.2.19**
 
 Download and unpack the suitable 32-bit OR 64-bit binary for your system, for example:
@@ -77,9 +87,9 @@ wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/legacy.NOTSUPPORTED/2.2.19/bla
 tar -xzf blast-2.2.19-ia<bit-version>-linux.tar.gz
 ```
 
-Update the following line in interproscasn.properties
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
 ```
-binary.blast.2.2.19.path=
+binary.blast.2.2.19.path=bin/blast/2.2.19
 ```
 
 **Note:**
@@ -87,7 +97,7 @@ If no suitable binary is available for your system at [ftp://ftp.ncbi.nlm.nih.go
 [ftp://ftp.ncbi.nlm.nih.gov/toolbox/ncbi_tools/old/20081116/](ftp://ftp.ncbi.nlm.nih.gov/toolbox/ncbi_tools/old/20081116/)
 
 
-## EMBOSS getorf
+## EMBOSS getorf (for nucleic acid sequence search)
 
 InterProScan 5 takes advantage of the Open Reading Frame (ORF) prediction tool Emboss getorf.
 
@@ -173,11 +183,21 @@ $ ldd emboss/getorf
 ```
 You will also find a discussion thread about that here [[Issue 11 | https://code.google.com/p/interproscan/issues/detail?id=11]] (on Google Code).
 
-## ncoils
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+binary.getorf.path=bin/nucleotide/getorf
+```
+
+## ncoils (used by Coils)
 
 Instructions for compiling the "ncoils" binary can be found in the src/coils/ncoils/2.2.1/README file in your [extracted InterProScan 5 distribution](HowToDownload) (release 5.17-56.0 onwards).
 
-## fingerPRINTScan
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+binary.coils.path=bin/ncoils/2.2.1/ncoils
+```
+
+## fingerPRINTScan (used by PRINTS)
 
 Instructions for compiling the "fingerPRINTScan" binary can be found in the src/prints/fingerprintscan/3597/INSTALL file in your extracted InterProScan 5 distribution (release 5.17-56.0 onwards) and are summarised as below:
 ```
@@ -189,9 +209,14 @@ cp src/prints/fingerprintscan/3597/fingerPRINTScan bin/prints/
 ```
 where "\_interproscan\_dir" is the directory where you have installed InterProScan 5.
 
-## CDDs rpsblast/rpsbproc
+If you choose not to replace the relevant binary with your new one then instead you can update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+binary.fingerprintscan.path=bin/prints/fingerPRINTScan
+```
 
-instructions on how to compile rpsblast/rpsbproc for interproscan are summarised as follows:
+## rpsblast/rpsbproc (used by CDD)
+
+Instructions on how to compile rpsblast/rpsbproc for interproscan are summarised as follows:
 
 First check the c++ compiler version
 ```
@@ -218,8 +243,23 @@ cd ../../
 cp ReleaseMT/bin/rpsblast <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
 cp ReleaseMT/bin/rpsbproc <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
 ```
-the complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
+The complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
-## sfld_preprocess/sfld_postprocess
+If you choose not to replace the relevant binary with your new one then instead you can update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+binary.rpsblast.path=bin/blast/ncbi-blast-2.6.0+/rpsblast
+binary.rpsbproc.path=bin/blast/ncbi-blast-2.6.0+/rpsbproc
+```
+
+## sfld_preprocess/sfld_postprocess (used by SFLD)
 
 Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries can be found in the src/sfld/1/README file in your [extracted InterProScan 5 distribution](HowToDownload) (release 5.22-61.0 onwards).
+
+Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+```
+sfld.postprocess.command=bin/sfld/sfld_postprocess
+```
+
+## Phobius, TMHMM or SignalP
+
+By default the Phobius, SignalP and TMHMM member database analyses are deactivated because they contain licensed components. For instructions on how to activate these analyses, obtain the relevant licenses and compile the binaries please see "[Included Analyses](#included-analyses)".
