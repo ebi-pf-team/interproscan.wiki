@@ -262,4 +262,4 @@ sfld.postprocess.command=bin/sfld/sfld_postprocess
 
 ## Phobius, TMHMM or SignalP
 
-By default the Phobius, SignalP and TMHMM member database analyses are deactivated because they contain licensed components. For instructions on how to activate these analyses, obtain the relevant licenses and compile the binaries please see "[activating licensed analyses](#ActivatingLicensedAnalyses)".
+By default the Phobius, SignalP and TMHMM member database analyses are deactivated because they contain licensed components. For instructions on how to activate these analyses, obtain the relevant licenses and compile the binaries please see "[activating licensed analyses](ActivatingLicensedAnalyses)".
