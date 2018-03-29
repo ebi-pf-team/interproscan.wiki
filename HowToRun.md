@@ -194,7 +194,7 @@ or you can use a single **-appl** option with a comma-separated list of analyses
 ./interproscan.sh -appl CDD,COILS,Gene3D,HAMAP,MobiDBLite,PANTHER,Pfam,PIRSF,PRINTS,ProDom,PROSITEPATTERNS,PROSITEPROFILES,SFLD,SMART,SUPERFAMILY,TIGRFAM -i /path/to/sequences.fasta
 ```
 
-A list of all available analyses is in the section "[Included Analyses](#Included_Analyses)"
+A list of all available analyses is in the section "[Included Analyses](#included-analyses)"
 
 #### -i / --fasta _sequence\_file_
 
