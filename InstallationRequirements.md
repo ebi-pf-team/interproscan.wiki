@@ -84,7 +84,7 @@ Python 2.7.8
 
 A default Python installation is sufficient: no third party Python modules need to be installed.
 
-Alternatively there is a property that could be changed in your interproscan.properties file to point at a suitable Perl installation, the default value is:
+Alternatively there is a property that could be changed in your interproscan.properties file to point at a suitable Python installation, the default value is:
 
 ```
 python.command=python
