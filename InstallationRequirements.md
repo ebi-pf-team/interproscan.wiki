@@ -4,21 +4,23 @@ InterProScan is developed to run on Linux. There are no versions planned for Win
 
 Note that InterProScan and the individual member database analyses are  processor and memory intensive.
 
-A minimum recommended specification is 2 cores and 4 GB of RAM, which will allow the analysis of perhaps 5 - 10 sequences at one go.
+A minimum specification  requirement is a machine with 2 cores and 4 GB of RAM, which will allow the analysis of a small number of sequences at a time. However the more resources the faster the analysis/more sequences can be analysed at a time.
 
 Software requirements:
 
   * 64-bit Linux
-  * Perl (default on most Linux distributions)
+  * Perl 5 (default on most Linux distributions)
   * Python 2.7.x only
-  * Oracle's Java JDK/JRE version 8 (required by InterProScan 5.17-56.0 onwards). Earlier InterProScan release versions required Java 6 (version 6u4 and above) or Java 7.
+  * Oracle's Java JDK/JRE version 8 (InterProScan 5.17-56.0 onwards). 
   * Environment variables set
     * $JAVA\_HOME should point to the location of the JVM
     * $JAVA\_HOME/bin should be added to the $PATH
 
+### How to check these on a system?
+
 #### Which version of Linux am I running?
 
-To determine if you have a 32-bit or a 64-bit system, enter on the command line:
+InterProScan has been prepared with 64-bit binaries. To determine if you have a 32-bit or a 64-bit system, enter on the command line:
 
 ```
 uname -a
@@ -42,7 +44,7 @@ If you are still in any doubt, ask your systems administrator.
 
 #### Testing your Perl installation
 
-To test that Perl is installed, enter on the command line
+To test that Perl 5 is installed, enter on the command line
 
 ```
 perl -version
@@ -60,9 +62,15 @@ Copyright 1987-2009, Larry Wall
 
 A default Perl installation is sufficient: no third party Perl modules need to be installed.
 
+Alternatively there is a property that could be changed in your interproscan.properties file to point at a suitable Perl installation, the default value is:
+
+```
+perl.command=perl
+```
+
 #### Testing your Python installation
 
-To test that Python is installed, enter on the command line
+To test that Python 2.7.x is installed, enter on the command line
 
 ```
 python --version
@@ -75,6 +83,12 @@ Python 2.7.8
 ```
 
 A default Python installation is sufficient: no third party Python modules need to be installed.
+
+Alternatively there is a property that could be changed in your interproscan.properties file to point at a suitable Perl installation, the default value is:
+
+```
+python.command=python
+```
 
 #### Testing the Java environment
 
@@ -92,17 +106,17 @@ Java(TM) SE Runtime Environment (build 1.8.0_60-b27)
 Java HotSpot(TM) Server VM (build 25.60-b23, mixed mode)
 ```
 
-**The newer InterProScan releases (v5.17-56.0 or later) will only run with Java version 1.8+.** The third line should include "Java HotSpot (TM)"
+**InterProScan release 5.17-56.0 or later will only run with Java version 1.8+.** The third line should include "Java HotSpot (TM)"
 
-_InterProScan 5 will probably work with other Java versions 1.8+.  We have not tested this yet however and cannot support installations using this version of Java._
+InterProScan 5 will also work if the version information reports the OpenJDK JVM,  though we have not extensively tested on OpenJDK. If InterProScan 5 fails to run on OpenJDK, you can  obtain and install the Oracle/Sun JVM (JRE or JDK is suitable, see http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-InterProScan 5 will also work if the version information reports the OpenJDK JVM,  though we have not extensively tested on OpenJDK. If InterProScan 5 fails to run on OpenJDK, you can  obtain and install the Oracle / Sun JVM. (See http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+InterProScan releases prior to 5.17-56.0 required Java 6 or 7.
 
-##### Java versions we have tested
+##### Appendix - Historical Java version testing information
 
-All tests have been run on Ubuntu 12.04.
+Historical information about Java versions confirmed to work/not work. Included for information only.
 
-**Oracle JDK/JRE** for Interproscan 5.17-56.0 or later
+**Oracle JDK/JRE** for InterProScan 5.17-56.0 or later
 
 |**Version**|**Build**|**Operating System**|**Architecture**|**Status**|
 |:----------|:--------|:-------------------|:---------------|:---------|
@@ -110,14 +124,14 @@ All tests have been run on Ubuntu 12.04.
 |1.8.060    |1.8.0_60-b27|Linux               |x86             |Works     |
 |1.7.*    |-|Linux               |x86             |Doesn't work     |
 
-**OpenJDK** for Interproscan 5.17-56.0 
+**OpenJDK** for Interproscan 5.17-56.0 or later
 
 |**Version**|**Operating System**|**Architecture**|**Status**|Misc|
 |:----------|:-------------------|:---------------|:---------|:---|
 |1.8.0\_66  |Linux               |x64             |Works     |
 |1.7.* |Linux               |x64             |Doesn't work      |
 
-**Oracle JDK/JRE** for Interproscan 5.16-55.0 
+**Oracle JDK/JRE** for InterProScan 5.16-55.0 or before
 
 |**Version**|**Build**|**Operating System**|**Architecture**|**Status**|
 |:----------|:--------|:-------------------|:---------------|:---------|
@@ -135,7 +149,7 @@ All tests have been run on Ubuntu 12.04.
 |1.6.0\_03  |-        |Linux               |amd64           |Doesn't work|
 |1.6.0\_02  |-        |Linux               |amd64           |Doesn't work|
 
-**OpenJDK**
+**OpenJDK** for InterProScan 5.16-55.0 or before
 
 |**Version**|**Operating System**|**Architecture**|**Status**|Misc|
 |:----------|:-------------------|:---------------|:---------|:---|
