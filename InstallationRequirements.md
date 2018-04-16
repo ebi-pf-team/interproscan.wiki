@@ -118,7 +118,7 @@ InterProScan releases prior to 5.17-56.0 required Java 6 or 7.
 
 ##### Appendix - Historical Java version testing information
 
-Historical information about Java versions confirmed to work/not work. Included for information only.
+Any Oracle/Open JDK/JRE with Java 1.8.x should work with InterProScan. Historical information about Java versions tested and confirmed to work/not work include below for information but this is not an exhaustive list!
 
 **Oracle JDK/JRE** for InterProScan 5.17-56.0 or later
 
