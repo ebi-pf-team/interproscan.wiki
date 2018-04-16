@@ -94,7 +94,7 @@ Alternatively you could change the value of the 'python.command' property in you
 python.command=python
 ```
 
-#### Testing the Java environment
+#### 4. Testing the Java environment
 
 To test your environment, enter on the command line
 
