@@ -17,8 +17,12 @@ Software requirements:
     * $JAVA\_HOME/bin should be added to the $PATH
 
 ### How to check these on a system?
+1. [Which version of Linux am I running?](#1-which-version-of-linux-am-i-running)
+2. [Testing your Perl installation](#2-testing-your-perl-installation)
+3. [Testing your Python installation](#3-testing-your-python-installation)
+4. [Testing the Java environment](#4-testing-the-java-environment)
 
-#### Which version of Linux am I running?
+#### 1. Which version of Linux am I running?
 
 InterProScan has been prepared with 64-bit binaries. To determine if you have a 32-bit or a 64-bit system, enter on the command line:
 
@@ -42,7 +46,7 @@ Linux jim.com 2.6.32-50-generic-pae #112-Ubuntu SMP Tue Jul 9 20:44:31 UTC 2013 
 
 If you are still in any doubt, ask your systems administrator.
 
-#### Testing your Perl installation
+#### 2. Testing your Perl installation
 
 To test that Perl 5 is installed, enter on the command line
 
@@ -68,7 +72,7 @@ Alternatively you could change the value of the 'perl.command' property in your 
 perl.command=perl
 ```
 
-#### Testing your Python installation
+#### 3. Testing your Python installation
 
 To test that Python 2.7.x is installed, enter on the command line
 
