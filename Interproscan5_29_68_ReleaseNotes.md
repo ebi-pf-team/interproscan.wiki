@@ -15,7 +15,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 #### New Features
 
   * The previous 5.28-67.0 release saw the XML and JSON InterProScan output format updated to only include the model responsible for the match (rather than including all models assigned to a signature). In 5.29-68.0 this model information is now also included in the HTML and JSON output.
-  * The supplied interproscan.properties configuration file has been simplified (with any unused or redundant properties removed).
+  * The supplied interproscan.properties configuration file has been simplified (with unused or redundant properties removed).
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
