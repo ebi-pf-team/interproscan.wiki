@@ -102,6 +102,7 @@ InterProScan 5 uses this service to retrieve pre-calculated matches, reducing th
 If you are behind a firewall that prevents such access and you are unable to configure access, you could
   * **either** [download and install the InterProScan 5 lookup service](LocalLookupService) locally
   * **or** turn off the use of this service, which means the analysis will run locally without any match lookup
+
 To turn off the use of the service, either use the -dp command line option or edit **interproscan.properties** and add a # to the start of the following line to comment out the line or delete the following line, near the bottom of the file:
 ```
 precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
