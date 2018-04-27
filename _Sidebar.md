@@ -1,6 +1,6 @@
   * User documentation
     * [Introduction](Home)
-    * [Release notes](Interproscan5_28_67_ReleaseNotes)
+    * [Release notes](Interproscan5_29_68_ReleaseNotes)
     * [Installation requirements](InstallationRequirements)
     * [How to download a copy](HowToDownload)
     * [How to run InterProScan](HowToRun)
@@ -31,6 +31,7 @@
     * [Precalculated Match Lookup](PrecalculatedMatchLookup)
     * [Cluster mode setup for LSF](LsfClusterModeSetup)
   * Previous releases
+    * [5.28-67.0](Interproscan5_28_67_ReleaseNotes)
     * [5.27-66.0](Interproscan5_27_66_ReleaseNotes)
     * [5.26-65.0](Interproscan5_26_65_ReleaseNotes)
     * [5.25-64.0](Interproscan5_25_64_ReleaseNotes)
