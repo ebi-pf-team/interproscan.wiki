@@ -8,8 +8,6 @@ Firstly check your system satisfies the [installation requirements](Installation
 
 ### 1. Obtaining the core InterProScan software
 
-The compressed distribution is approximately **9 GB** and expands to approximately **61 GB**.
-
 #### 64 bit distribution
 ```
 mkdir my_interproscan
@@ -64,7 +62,7 @@ wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-12.0.tar.
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/panther-data-12.0.tar.gz.md5
 ```
 
-This is a very large file, (approximately 12 GB) so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
+This is a very large file so it is **strongly recommended** that you check the MD5 checksum on the file after you have downloaded it:
 
 ```
 md5sum -c panther-data-12.0.tar.gz.md5
