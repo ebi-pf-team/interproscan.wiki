@@ -118,7 +118,30 @@ Options:
  --tmpDir /path      - Temporary directory, default is /tmp
 ```
 
-**NOTE** The lookup service will take around 5 to 10 minutes to start up before it is ready to be used (when the logs say "Started").
+## Waiting for the lookup service to start
+
+The lookup service is very large and could take 30 minutes or more to start, depending on resources. Example output from a successful startup is given below:
+
+```
+$ java -Xmx2000m -jar server-5.29-68.0-jetty-console.war
+10242 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Added web application on path / from war /example/path/to/server-5.29-68.0-jetty-console.war
+10243 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Starting web application on port 8080
+10245 [Thread-2] INFO org.eclipse.jetty.server.Server - jetty-8.1.12.v20130726
+10818 [Thread-2] INFO org.eclipse.jetty.plus.webapp.PlusConfiguration - No Transaction manager found - if your webapp requires one, please configure one.
+12226 [Thread-2] INFO org.eclipse.jetty.webapp.StandardDescriptorProcessor - NO JSP Support for /, did not find org.apache.jasper.servlet.JspServlet
+12243 [Thread-2] INFO / - No Spring WebApplicationInitializer types detected on classpath
+12344 [Thread-2] INFO / - Initializing Spring root WebApplicationContext
+Initializing BerkeleyDB Match Database (creating indexes): Please wait...
+Initializing BerkeleyDB MD5 Database (creating indexes): Please wait...
+1049793 [Thread-2] INFO / - Initializing Spring FrameworkServlet 'mvc'
+Initializing BerkeleyDB Match Database (creating indexes): Please wait...
+Initializing BerkeleyDB MD5 Database (creating indexes): Please wait...
+1050000 [Thread-2] INFO org.eclipse.jetty.server.AbstractConnector - Started @0.0.0.0:8080
+```
+
+Note a "Address already in use" error would indicate that the lookup service (or another existing service) appears to be already running on that machine and port. Either stop the existing service, or configure the lookup service to use a different port using the --port option.
+
+Once successfully started the service will wait, ready to receive any requests that are passed it's way. It will continue listening for requests until the service is stopped. To confirm all is runnning correctly you can now test the service.
 
 ## Testing the service
 
