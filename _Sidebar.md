@@ -1,6 +1,6 @@
   * User documentation
     * [Introduction](Home)
-    * [Release notes](Interproscan5_29_68_ReleaseNotes)
+    * [Release notes](Interproscan5_30_69_ReleaseNotes)
     * [Installation requirements](InstallationRequirements)
     * [How to download a copy](HowToDownload)
     * [How to run InterProScan](HowToRun)
