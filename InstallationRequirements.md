@@ -10,8 +10,8 @@ Software requirements:
 
   * 64-bit Linux
   * Perl 5 (default on most Linux distributions)
-  * Python 3
-  * Oracle's Java JDK/JRE version 8 (InterProScan 5.17-56.0 onwards). 
+  * Python 3 (InterPRoScan 5.30-69.0 onwards)
+  * Oracle's Java JDK/JRE version 8 (InterProScan 5.17-56.0 onwards)
   * Environment variables set
     * $JAVA\_HOME should point to the location of the JVM
     * $JAVA\_HOME/bin should be added to the $PATH
