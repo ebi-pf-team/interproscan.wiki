@@ -10,7 +10,7 @@ Software requirements:
 
   * 64-bit Linux
   * Perl 5 (default on most Linux distributions)
-  * Python 2.7.x only
+  * Python 3
   * Oracle's Java JDK/JRE version 8 (InterProScan 5.17-56.0 onwards). 
   * Environment variables set
     * $JAVA\_HOME should point to the location of the JVM
@@ -74,24 +74,24 @@ perl.command=perl
 
 #### 3. Testing your Python installation
 
-To test that Python 2.7.x is installed, enter on the command line
+To test that Python 3 is installed, enter on the command line
 
 ```
-python --version
+python3 --version
 ```
 
 This should report a version of Python is available, similar to:
 
 ```
-Python 2.7.8
+Python 3.5.1
 ```
 
 A default Python installation is sufficient: no third party Python modules need to be installed.
 
-Alternatively you could change the value of the 'python.command' property in your interproscan.properties configuration file to point at a suitable Python installation, the default value is:
+You could also change the value of the 'python3.command' property in your interproscan.properties configuration file to point at a suitable Python installation, the default value is:
 
 ```
-python.command=python
+python3.command=python3
 ```
 
 #### 4. Testing the Java environment
