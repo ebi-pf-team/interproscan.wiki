@@ -4,7 +4,7 @@ In the "cluster" mode, InterProScan 5 activates a master/worker parallelisation 
 
 This documentation should be read in conjunction with the information on the page [Running InterProScan 5](HowToRun).
 
-Currently we support  [Load Sharing Facility (LSF)](http://en.wikipedia.org/wiki/Platform_LSF) and [Sun Grid Engine](http://en.wikipedia.org/wiki/Oracle_Grid_Engine) (SGE) now known as Oracle Grid Engine. InterProScan 5 has been tested on SGE 8.1.2 running 64 bit linux.
+Currently we support  [Load Sharing Facility (LSF)](http://en.wikipedia.org/wiki/Platform_LSF) and [Sun Grid Engine](http://en.wikipedia.org/wiki/Oracle_Grid_Engine) (SGE) now known as Oracle Grid Engine. InterProScan 5 has been tested on SGE 8.1.2 running 64 bit linux. However, currently "clustermode" is not as fault tolerant as the default "standalone" mode, so we recommend the more stable "standalone" mode.
 
 You can configure InterProScan 5 to run on other clusters by changing the submission commands below.
 
