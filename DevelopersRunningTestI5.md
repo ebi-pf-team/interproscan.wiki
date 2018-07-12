@@ -17,7 +17,7 @@ This page describes the most simple way of getting up and running with InterProS
 
 The project is located on GitHub: https://github.com/ebi-pf-team/interproscan; current release: 5.14-53.0.
 
-  * Either checkout the latest release branch or [download](https://github.com/ebi-pf-team/interproscan/archive/release-5.14-53.0.zip) a snapshot
+  * Either checkout the latest release branch or [download](https://github.com/ebi-pf-team/interproscan/archive/release-5.30-69.0.zip) a snapshot
   * cd into the core directory, where the master pom.xml file (Maven build file) is located.
   * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for InterProScan 5.
   * Then cd into the jms-implementation directory and run `mvn clean package`
@@ -30,7 +30,7 @@ After you have built InterProScan 5, following the procedure above, you should n
 cd jms-implementation/target/interproscan-5-dist
 ```
 
-In this directory, you will find a file `interproscan.properties`.  This should work "out of the box", but with a very limited set of models for each member database (as included in the checkout from Subversion).  You may wish to create your own properties file, changing the paths of the member database model files to complete files for a realistic build experience.
+In this directory, you will find a file `interproscan.properties`.  This should work "out of the box", but with a very limited set of models for each member database (as included in the checkout from Git).  You may wish to create your own properties file, changing the paths of the member database model files to complete files for a realistic build experience.
 
 You can run InterProScan 5 using the shell script in the interproscan-5-dist directory:
 
