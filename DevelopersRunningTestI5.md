@@ -9,13 +9,13 @@ This page describes the most simple way of getting up and running with InterProS
 
 ## Prerequisites
 
-  * InterProScan 5 will **only** run on Linux (32 or 64 bit) as the third-party binaries it uses are largely Linux only (for example HMMER3).
+  * InterProScan 5 will **only** run on Linux (64 bit) as the third-party binaries it uses are largely Linux only (for example HMMER3).
   * InterProScan 5 has been developed to run on Java 6 and above.
   * Use Maven 3 (preferably the most up-to-date version) to build InterProScan 5.
 
 ## Obtaining / Building InterProScan 5
 
-The project is located on GitHub: https://github.com/ebi-pf-team/interproscan; current release: 5.14-53.0.
+The project is located on GitHub: https://github.com/ebi-pf-team/interproscan; current release: 5.30-69.0.
 
   * Either checkout the latest release branch or [download](https://github.com/ebi-pf-team/interproscan/archive/release-5.30-69.0.zip) a snapshot
   * cd into the core directory, where the master pom.xml file (Maven build file) is located.
