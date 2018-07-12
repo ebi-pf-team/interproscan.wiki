@@ -18,7 +18,7 @@ This page describes the most simple way of getting up and running with InterProS
 The project is located on GitHub: https://github.com/ebi-pf-team/interproscan; current release: 5.30-69.0.
 
   * Either checkout the latest release branch or [download](https://github.com/ebi-pf-team/interproscan/archive/release-5.30-69.0.zip) a snapshot
-  * cd into the core directory, where the master pom.xml file (Maven build file) is located.
+  * cd into the _core_ directory, where the master pom.xml file (Maven build file) is located.
   * Run `mvn clean install` to build and install (into your local Maven repository) all of the modules for InterProScan 5.
   * Then cd into the jms-implementation directory and run `mvn clean package`
 
