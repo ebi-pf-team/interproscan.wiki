@@ -33,12 +33,6 @@ or run the following commands:
 ./interproscan.sh -i /path/to/output_orfs_sequences.fasta
 ````
 
-### Selecting the ORFs to analyse
-For improved performance, Interproscan will select the longest 12 ORFs predicted for each nucleic acid sequence. This can be changed using the new "binary.getorf.parser.filtersize" setting in the interproscan.properties file
-```
-binary.getorf.parser.filtersize=12
-```
-
 ### Which output formats are supported?
 
 Supported output formats are GFF3 and XML, which allow you to trace back from the match to the position inside your nucleic acid sequence. Other InterProScan 5 output formats like SVG,HTML and TSV are not available for nucleic acid sequence analysis.
@@ -74,7 +68,7 @@ Please note: non unique identifiers are not supported. InterProScan 5 will exit 
 
 ### Improving Performance
 
-InterProScan does not select the best ORF from the getorf output, instead it takes all the ORFs generated and inputs them for analysis. This means analysing nucleotide sequences is much slower that analysing protein sequences. 
+InterProScan does not select the best ORF from the getorf output, instead it takes the ORFs generated and inputs them for analysis (see also the binary.getorf.parser.filtersize property mentioned below). This means analysing nucleotide sequences can take much longer than analysing protein sequences. 
 
 To improve InterProScan performance while running large nucleotide input files (> 1,000 sequences) you can:
 
@@ -84,3 +78,10 @@ and/or...
 
 2. Chunk the input and then send the chunks to InterProScan 
 For tips on configuring the general InterProScan CPU usage see also [improving performance](https://github.com/ebi-pf-team/interproscan/wiki/ImprovingPerformance).
+
+#### Selecting the ORFs to analyse
+
+For improved performance, Interproscan will select the longest 12 ORFs predicted for each nucleic acid sequence. This can be changed using the new "binary.getorf.parser.filtersize" setting in the interproscan.properties file
+```
+binary.getorf.parser.filtersize=12
+```
