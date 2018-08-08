@@ -1,6 +1,6 @@
-TODO
+## Change log for InterProScan JSON output format
 
-## InterProScan 5.31-70.0
+### InterProScan 5.31-70.0
 
 In InterProScan 5.30-69.0 a MobiDB Lite match would consist of the following output:
 
