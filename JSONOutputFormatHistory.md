@@ -25,7 +25,7 @@ In InterProScan 5.30-69.0 a MobiDB Lite match would consist of the following out
   }
 ```
 
-As of InterProScan 5.31-70.0 the following changes affect the JSON output:
+Changes in InterProScan 5.31-70.0 have the following impact on the JSON output:
 * A 'location' will always consist of one or more 'location-fragments' [applies to all analyses]. Most locations will only have one fragment, however multiple fragments are possible in Pfam, CATH-Gene3D and SUPERFAMILY analyses where discontinuous domains are present.
 * A 'location' may have an optional 'sequence-feature' [only applies to MobiDB Lite locations].
 * The 'type' was removed from the 'signature' as these were never populated [applies to all analyses].
