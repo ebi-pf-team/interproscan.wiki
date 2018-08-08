@@ -47,7 +47,7 @@ Example new output:
     "locations" : [ {
       "start" : 1508,
       "end" : 1530,
-      "sequenceFeature" : "Polyampholyte",
+      "sequence-feature" : "Polyampholyte",
       "location-fragments" : [ {
         "start" : 1508,
         "end" : 1530,
