@@ -40,7 +40,7 @@ Example new output:
       "description" : "consensus disorder prediction",
       "signatureLibraryRelease" : {
         "library" : "MOBIDB_LITE",
-        "version" : "1.5"
+        "version" : "2.0"
       },
       "entry" : null
     },
@@ -51,7 +51,7 @@ Example new output:
       "location-fragments" : [ {
         "start" : 1508,
         "end" : 1530,
-        "bounds" : "c"
+        "dc-status" : "CONTINUOUS"
       } ]
     } ],
     "model-ac" : "mobidb-lite"
