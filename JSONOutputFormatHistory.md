@@ -39,6 +39,8 @@ A 'location-fragment' will contain a start and stop position, and a 'dc-status' 
 
 3. The 'type' was removed from the 'signature' as these were never populated [applies to all analyses].
 
+4. For a HMMER3 based 'location' a 'postProcessed' boolean attribute now indicates whether the raw binary output was subject to analysis specific post-processing [applies to HMMER3 based analyses only].
+
 Example new output:
 
 ```
