@@ -7,7 +7,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 ### What’s New
 
 #### Data Update
-  * Synchronized with [InterPro version 69.0](http://www.ebi.ac.uk/interpro/release_notes.html).
+  * Synchronized with [InterPro version 70.0](http://www.ebi.ac.uk/interpro/release_notes.html).
   * The addition of 662 InterPro entries.
   * An update to SFLD (4) and MobiDB Lite (2.0).
   * Integration of 886 new methods from the CATH-Gene3D (5), CDD (43), HAMAP (1), PANTHER (689), Pfam (119), PIRSF (1), PRINTS (2), ProDom (3), SFLD (22) and SMART (1) databases.
