@@ -10,11 +10,13 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Synchronized with [InterPro version 69.0](http://www.ebi.ac.uk/interpro/release_notes.html).
   * The addition of 662 InterPro entries.
   * An update to SFLD (4) and MobiDB Lite (2.0).
-    Integration of 886 new methods from the CATH-Gene3D (5), CDD (43), HAMAP (1), PANTHER (689), Pfam (119), PIRSF (1), PRINTS (2), ProDom (3), SFLD (22) and SMART (1) databases.
+  * Integration of 886 new methods from the CATH-Gene3D (5), CDD (43), HAMAP (1), PANTHER (689), Pfam (119), PIRSF (1), PRINTS (2), ProDom (3), SFLD (22) and SMART (1) databases.
 
 #### New Features
 
-  * Discontinuous domains.
+  * InterProScan XML and JSON outputs now include location fragment information, to assist with the modelling of discontinuous domains.
+  * Additional sequence feature information provided for MobiDB Lite.
+  * Full details about output format changes are described in [JSON format changes](JSONOutputFormatHistory) .
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
