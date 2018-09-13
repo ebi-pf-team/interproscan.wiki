@@ -18,6 +18,10 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Additional sequence feature information provided for MobiDB Lite.
   * Full details about output format changes for this release are described in [JSON format changes](JSONOutputFormatHistory) .
 
+#### Bug fixes
+
+  * Replaced the "rpsblast" binary shipped with InterProScan with a repackaged version that will work on a larger number of systems out of the box (without the need to recompile).
+
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
 
