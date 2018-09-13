@@ -16,7 +16,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
   * InterProScan XML and JSON outputs now include location fragment information, to assist with the modelling of discontinuous domains.
   * Additional sequence feature information provided for MobiDB Lite.
-  * Full details about output format changes for this release are described in [JSON format changes](JSONOutputFormatHistory) .
+  * Read more about output format changes for this release in [JSON format changes](JSONOutputFormatHistory).
 
 #### Bug fixes
 
