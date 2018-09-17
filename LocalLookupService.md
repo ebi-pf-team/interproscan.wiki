@@ -1,3 +1,6 @@
+**Note: Lookup service for InterProScan 5.31-70.0 coming soon**
+
+
 ## What is the InterProScan 5 Lookup Service?
 
 The InterProScan match lookup service stores pre-calculated InterProScan results for the sequences in the InterPro database. When InterProScan is queried with a known sequence it retrieves the result from the lookup service and reports the result immediately, thereby reducing compute requirements and improving performance. For sequences not in the lookup service, InterProScan will calculate these from scratch using the various analyses requested by the user.
