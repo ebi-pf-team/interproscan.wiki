@@ -132,7 +132,7 @@ XML representation of the matches - this is the richest form of the data. The XM
 
 ## JavaScript Object Notation (JSON)
 
-JSON representation of the matches - an alternative to XML format.
+JSON representation of the matches - an alternative to XML format. As new releases are made public, the changes to the expected JSON format are documented in [JSON output format history](JSONOutputFormatHistory).
 
 ### Example Output
 ```
