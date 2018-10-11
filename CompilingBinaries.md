@@ -264,7 +264,9 @@ make
 make check
 
 cd <interproscan_install_dir>/src/sfld/1.1
-#In the Makefile replace the path in EASEL_DIR with the 'easel' subdir of the hmmer distribution (e.g. /path/to/hmmer-3.1b2/easel). Then run
+```
+In the Makefile replace the path in EASEL_DIR with the 'easel' subdir of the hmmer distribution (e.g. /path/to/hmmer-3.1b2/easel). Then run
+```
 make
 ```
 Then replace the relevant binary with your new one.
