@@ -253,11 +253,23 @@ binary.rpsbproc.path=bin/blast/ncbi-blast-2.6.0+/rpsbproc
 
 ## sfld_preprocess/sfld_postprocess (used by SFLD)
 
-Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries can be found in the src/sfld/1/README file in your [extracted InterProScan 5 distribution](HowToDownload) (release 5.22-61.0 onwards).
-
-Then either replace the relevant binary with your new one or update the relevant interproscan.properties values to point at the new file location. The default property values are:
+Instructions for compiling the "sfld_preprocess" and "sfld_postprocess" binaries:  
 ```
-sfld.postprocess.command=bin/sfld/sfld_postprocess
+cd <interproscan_install_dir>/src/ 
+wget http://eddylab.org/software/hmmer3/3.1b2/hmmer-3.1b2.tar.gz
+tar xf hmmer-3.1b2.tar.gz
+cd hmmer-3.1b2
+./configure
+make
+make check
+
+cd <interproscan_install_dir>/src/sfld/1.1
+#In the Makefile replace the path in EASEL_DIR with the 'easel' subdir of the hmmer distribution (e.g. /path/to/hmmer-3.1b2/easel). Then run
+make
+```
+Then replace the relevant binary with your new one.
+```
+cp sfld_postprocess <interproscan_install_dir>/bin/sfld/
 ```
 
 ## Phobius, TMHMM or SignalP
