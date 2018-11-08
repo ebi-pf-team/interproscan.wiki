@@ -15,7 +15,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Bug fixes
 
-  * Changes behind the scenes to improve the stability and performance of the pre-calculated match lookup service used by InterProScan.
+  * Improved the stability and performance of the pre-calculated match lookup service used by InterProScan.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
