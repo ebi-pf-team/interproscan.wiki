@@ -70,7 +70,7 @@ Please note: non unique identifiers are not supported. InterProScan 5 will exit 
 
 InterProScan does not select the best ORF from the getorf output, instead it takes the ORFs generated and inputs them for analysis (see also the binary.getorf.parser.filtersize property mentioned below). This means analysing nucleotide sequences can take much longer than analysing protein sequences. 
 
-To improve InterProScan performance while running large nucleotide input files (> 1,000 sequences) you can:
+To improve InterProScan performance while running large nucleotide input files (> 2,000 sequences) you can:
 
 1. First use an external program to translate your input. This is the best approach. There are various options, one of which is emboss-transeq (http://emboss.open-bio.org/rel/rel6/apps/transeq.html) from emboss. If you use transeq then please use the -clean option to change STOP codon positions from '*' to 'X' because Interproscan does not accept sequences with the '*' character.
 
