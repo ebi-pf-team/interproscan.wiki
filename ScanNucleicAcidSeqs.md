@@ -79,6 +79,8 @@ and/or...
 2. Chunk the input and then send the chunks to InterProScan 
 For tips on configuring the general InterProScan CPU usage see also [improving performance](https://github.com/ebi-pf-team/interproscan/wiki/ImprovingPerformance).
 
+We are working to improve the performance of InterProScan to handle larger input sizes.
+
 #### Selecting the ORFs to analyse
 
 For improved performance, Interproscan will select the longest 12 ORFs predicted for each nucleic acid sequence. This can be changed using the new "binary.getorf.parser.filtersize" setting in the interproscan.properties file
