@@ -31,6 +31,7 @@
     * [Precalculated Match Lookup](PrecalculatedMatchLookup)
     * [Cluster mode setup for LSF](LsfClusterModeSetup)
   * Previous releases
+    * [5.32-71.0](Interproscan5_32_71_ReleaseNotes)
     * [5.31-70.0](Interproscan5_31_70_ReleaseNotes)
     * [5.30-69.0](Interproscan5_30_69_ReleaseNotes)
     * [5.29-68.0](Interproscan5_29_68_ReleaseNotes)
