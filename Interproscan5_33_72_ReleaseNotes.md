@@ -17,7 +17,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Bug fixes
 
-  * Unknown text characters in signature description data are now replaced with '???' to avoid errors when running InterProScan on some locales.
+  * Unknown text characters in signature description data are now replaced with '???' to avoid potential errors when running InterProScan on certain locales.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
