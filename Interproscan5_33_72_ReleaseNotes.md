@@ -15,6 +15,10 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
   * Further improved the performance of the pre-calculated match lookup service used by InterProScan.
 
+#### Bug fixes
+
+  * Unknown text characters in signature description data are now replaced with '???' to avoid errors when running InterProScan on some locales.
+
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
 
