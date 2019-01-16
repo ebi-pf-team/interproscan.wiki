@@ -11,7 +11,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * The addition of 1171 InterPro entries.
   * Integration of 1233 new methods from the CDD (5), PANTHER (10) and Pfam (1218) databases.
 
-#### Bug fixes
+#### New features
 
   * Further improved the performance of the pre-calculated match lookup service used by InterProScan.
 
