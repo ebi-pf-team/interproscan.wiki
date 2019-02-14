@@ -61,7 +61,8 @@ UPI0002E0D40B	f91cb3cf61f2d7c7f5aaf6ea04e07868	370	SFLD-4	SFLDS00057	46	367	1	T	
 UPI0002E0D40B	f91cb3cf61f2d7c7f5aaf6ea04e07868	370	CDD-3.16	cd08964	50	364	51	Y	271	271	homotetramer interface
 ...
 ```
- 
+ The TSV Per Residue annotation format presents the residue sites data in columns as follows:
+
   1. Protein Accession (<font color='339999'>e.g. P51587</font>)
   1. Sequence MD5 digest (<font color='339999'>e.g. 14086411a2cdf1c4cba63020e1622579</font>)
   1. Sequence Length (<font color='339999'>e.g. 3418</font>)          
