@@ -59,7 +59,7 @@ The TSV format presents the match data in columns as follows:
   1. Sequence MD5 digest (<font color='339999'>e.g. 14086411a2cdf1c4cba63020e1622579</font>)
   1. Sequence Length (<font color='339999'>e.g. 3418</font>)          
   1. Analysis (<font color='339999'>e.g. CDD / SFLD </font>)
-  1. Signature Accession (<font color='339999'>e.g. PF09103 / G3DSA:2.40.50.140</font>)
+  1. Signature Accession (<font color='339999'>e.g. SFLDS00057 / cd08964</font>)
   1. Start Location   
   1. Stop Location       
   1. Number of Residue Sites           
