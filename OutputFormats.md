@@ -54,7 +54,14 @@ The TSV format presents the match data in columns as follows:
   1. (Pathways annotations (e.g. REACT\_71) - optional column; only displayed if --pathways option is switched on)
 
 ## Per Residue annotation: Tab-separated values format (TSV.SITES)
- if the following option is used: `-etra,--enable-tsv-residue-annot`    
+ if the following option is used: `-etra,--enable-tsv-residue-annot`   
+### Example Output
+```
+UPI0002E0D40B	f91cb3cf61f2d7c7f5aaf6ea04e07868	370	SFLD-4	SFLDS00057	46	367	1	T	60	60	 nucleophile
+UPI0002E0D40B	f91cb3cf61f2d7c7f5aaf6ea04e07868	370	CDD-3.16	cd08964	50	364	51	Y	271	271	homotetramer interface
+...
+```
+ 
   1. Protein Accession (<font color='339999'>e.g. P51587</font>)
   1. Sequence MD5 digest (<font color='339999'>e.g. 14086411a2cdf1c4cba63020e1622579</font>)
   1. Sequence Length (<font color='339999'>e.g. 3418</font>)          
