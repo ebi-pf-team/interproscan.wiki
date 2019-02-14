@@ -53,6 +53,21 @@ The TSV format presents the match data in columns as follows:
   1. (GO annotations (e.g. GO:0005515) - optional column; only displayed if --goterms option is switched on)
   1. (Pathways annotations (e.g. REACT\_71) - optional column; only displayed if --pathways option is switched on)
 
+## Per Residue annotation: Tab-separated values format (TSV.SITES)
+ if the following option is used: `-etra,--enable-tsv-residue-annot`    
+  1. Protein Accession (<font color='339999'>e.g. P51587</font>)
+  1. Sequence MD5 digest (<font color='339999'>e.g. 14086411a2cdf1c4cba63020e1622579</font>)
+  1. Sequence Length (<font color='339999'>e.g. 3418</font>)          
+  1. Analysis (<font color='339999'>e.g. CDD / SFLD </font>)
+  1. Signature Accession (<font color='339999'>e.g. PF09103 / G3DSA:2.40.50.140</font>)
+  1. Start Location   
+  1. Stop Location       
+  1. Number of Residue Sites           
+  1. Residue Name 
+  1. Residue Start Position                           
+  1. Residue End Position                            
+  1. Residue Description            Residue description
+
 ## Extensible Markup Language (XML)
 
 XML representation of the matches - this is the richest form of the data. The XML Schema Definition (XSD) is available [here](http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5).
