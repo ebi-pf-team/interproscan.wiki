@@ -8,12 +8,12 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Data Update
   * Synchronized with [InterPro version 73.0](http://www.ebi.ac.uk/interpro/release_notes.html).
-  * The addition of 1171 InterPro entries.
-  * Integration of 1233 new methods from the CDD (5), PANTHER (10) and Pfam (1218) databases.
+  * The addition of ?? InterPro entries.
+  * Integration of ?? new methods from the ?? databases.
 
 #### Bug fixes
 
-  * Updated to the standard Perl path in the ProDom ProDomBlast3i.pl script [Issue #83](https://github.com/ebi-pf-team/interproscan/issues/83).
+  * Updated to the standard Perl path in the ProDom ProDomBlast3i.pl script: [Issue #83](https://github.com/ebi-pf-team/interproscan/issues/83).
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
