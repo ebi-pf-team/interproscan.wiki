@@ -53,7 +53,9 @@ The path where this is extracted will be referred to below as `[InterProScan5 ho
 
 #### Download the Panther model data
 
-Download the latest Panther data files from the FTP site into the `[InterProScan5 home]/data/` directory:
+Please check the [version compatibility](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/data/VERSION_COMPATIBILITY) to ensure that the version of PANTHER you download is compatible with the version of InterProScan you are running.
+
+To download the latest Panther data files from the FTP site into the `[InterProScan5 home]/data/` directory:
 
 ```
 cd [InterProScan5 home]/data/
