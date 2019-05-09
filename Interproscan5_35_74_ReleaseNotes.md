@@ -10,7 +10,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * Synchronized with [InterPro version 74.0](http://www.ebi.ac.uk/interpro/release_notes.html).
   * The addition of 156 InterPro entries.
   * Integration of 174 new methods from the CATH-Gene3D (100), CDD (28) and PANTHER (46) databases.
-  * Deprecation of the ProDom (2006.1) database.
+  * Deprecation of the ProDom (2006.1) database. 
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
