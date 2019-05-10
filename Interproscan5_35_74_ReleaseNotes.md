@@ -14,7 +14,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
 
 #### Software Changes
   * By default InterProScan will continue to run all configured analyses. A new "-exclappl" or "--excl-applications" command line option allows you to specify a list of analyses you **do not** want InterProScan to run (providing an alternative to the existing "-appl" or "--applications" option which specifies those you **do** want to run).
-  * The ProDom analysis has been deprecated and is no longer ran by default. However, the deprecated analysis can still be included if required, using the "-incldepappl ProDom" or "--incl-dep-applications ProDom" command line option.
+  * The ProDom analysis has been deprecated and is no longer ran by default. However, the deprecated analysis can still be included if required, for example by using the "-incldepappl ProDom" or "--incl-dep-applications ProDom" command line option.
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
