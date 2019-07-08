@@ -1,6 +1,6 @@
 ## Release Notes
 
-**4th July 2019**. We are pleased to announce the release of InterProScan 5 (**version 5.35-75.0**).
+**4th July 2019**. We are pleased to announce the release of InterProScan 5 (**version 5.36-75.0**).
 
 This release of InterProScan 5 includes a data update (using InterPro version **75.0** data).
 
