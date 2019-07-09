@@ -39,6 +39,8 @@ Because of the very large size of the Berkeley database used by the Lookup Servi
 
 ## Obtaining the lookup service
 
+**Version 5.36-75.0 of the lookup service coming soon!**
+
 Version 5.35-74.0 of the lookup service is only compatible with version 5.35-74.0 of InterProScan. Instructions below are for installing the latest version, you can download previous versions of the lookup service from [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/).
 
 This service is a very large download! You are **strongly recommended** to check the md5 checksum (as described below) to ensure that the file has been downloaded correctly.
