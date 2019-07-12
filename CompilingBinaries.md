@@ -225,6 +225,8 @@ c++ --version
 if the c++ version is less than 4.8 compilation will most likely fail and you should upgrade to a c++ compiler  version 4.8 or above.
 
 If you have a c++ version 4.8 or above then follow the instructions below.
+
+**TODO** Update documentation for InterProScan 5.36-75.0 (CDD 3.17) which now requires ncbi-blast-2.9.0+ [Issue #98](https://github.com/ebi-pf-team/interproscan/issues/98):
 ```
 mkdir cddblast
 cd cddblast
