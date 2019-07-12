@@ -226,24 +226,24 @@ if the c++ version is less than 4.8 compilation will most likely fail and you sh
 
 If you have a c++ version 4.8 or above then follow the instructions below.
 
-**TODO** Update documentation for InterProScan 5.36-75.0 (CDD 3.17) which now requires ncbi-blast-2.9.0+ [Issue #98](https://github.com/ebi-pf-team/interproscan/issues/98):
 ```
 mkdir cddblast
 cd cddblast
-wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.6.0/ncbi-blast-2.6.0+-src.tar.gz
-wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.6.0/ncbi-blast-2.6.0+-src.tar.gz.md5
-md5sum -c ncbi-blast-2.6.0+-src.tar.gz.md5
-# Above command should return "ncbi-blast-2.6.0+-src.tar.gz: OK" if download successful
-tar xvzf ncbi-blast-2.6.0+-src.tar.gz
-cd ncbi-blast-2.6.0+-src/c++/src/app/
-wget -r --no-parent -l 1 -np -nd -nH -P rpsbproc ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-src/
+wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.9.0/ncbi-blast-2.9.0+-src.tar.gz
+wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.9.0/ncbi-blast-2.9.0+-src.tar.gz.md5
+md5sum -c ncbi-blast-2.9.0+-src.tar.gz.md5
+# Above command should return "ncbi-blast-2.9.0+-src.tar.gz: OK" if download successful
+tar xvzf ncbi-blast-2.9.0+-src.tar.gz
+cd ncbi-blast-2.9.0+-src/c++/src/app/
+wget ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-0.5.0-src.tar.gz
+tar xvzf rpsbproc-0.5.0-src.tar.gz
 #edit Makefile.in and make sure SUB_PROJ is assigned two applications as follows: SUB_PROJ = blast rpsbproc
 cd ../../
 ./configure
 /usr/bin/make
 #after compilation is complete
-cp ReleaseMT/bin/rpsblast <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
-cp ReleaseMT/bin/rpsbproc <interproscan_install_dir>/bin/blast/ncbi-blast-2.6.0+/
+cp ReleaseMT/bin/rpsblast <interproscan_install_dir>/bin/blast/ncbi-blast-2.9.0+/
+cp ReleaseMT/bin/rpsbproc <interproscan_install_dir>/bin/blast/ncbi-blast-2.9.0+/
 ```
 The complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
