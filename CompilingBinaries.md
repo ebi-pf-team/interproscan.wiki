@@ -249,8 +249,8 @@ The complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/
 
 If you choose not to replace the relevant binary with your new one then instead you can update the relevant interproscan.properties values to point at the new file location. The default property values are:
 ```
-binary.rpsblast.path=bin/blast/ncbi-blast-2.6.0+/rpsblast
-binary.rpsbproc.path=bin/blast/ncbi-blast-2.6.0+/rpsbproc
+binary.rpsblast.path=bin/blast/ncbi-blast-2.9.0+/rpsblast
+binary.rpsbproc.path=bin/blast/ncbi-blast-2.9.0+/rpsbproc
 ```
 
 ## sfld_preprocess/sfld_postprocess (used by SFLD)
