@@ -216,7 +216,7 @@ binary.fingerprintscan.path=bin/prints/fingerPRINTScan
 
 ## rpsblast/rpsbproc (used by CDD)
 
-If you cannot use the prebuilt rpsblast from [ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.9.0/] and rpsbproc from [ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-0.5.0-x64-linux.tar.gz] then instructions on how to compile rpsblast/rpsbproc for InterProScan are summarised as follows:
+If you cannot use the prebuilt rpsblast from [ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.9.0/](ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.9.0/) and rpsbproc from [ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-0.5.0-x64-linux.tar.gz](ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-0.5.0-x64-linux.tar.gz) then instructions on how to compile rpsblast/rpsbproc for InterProScan are summarised as follows:
 
 First check the c++ compiler version
 ```
