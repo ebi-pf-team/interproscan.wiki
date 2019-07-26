@@ -21,7 +21,7 @@ You want to analysis sequences on a single machine using a certain amount of ava
 
 Let's say your super machine has 40 cores available and you want to use all or most of the cores. How would you do that?
 
-In your InterProScan properties file edit the following properties to:
+You can either supply an option `--cpu 35 ` or in your InterProScan properties file edit the following properties to:
 
 ```
 #Number of embedded workers at start time
