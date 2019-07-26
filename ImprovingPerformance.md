@@ -47,9 +47,7 @@ For example, if you set the cpu usage for all binaries to 4, then you would be a
 
 #### Case 2: Running InterProScan in CLUSTER mode
 
-You want to analysis sequences on a cluster/farm and you would like to set the number of reserved cores for each node.
-
-See https://github.com/ebi-pf-team/interproscan/wiki/ClusterMode
+Running InterProScan on a CLUSTER is different from running in CLUSTER mode. Interproscan will run on most clusters without any changes to the default options normally given. CLUSTER mode is a different way of running InterProScan on the cluster and allows InterProScan to spawn new jobs on the cluster per your configuration. See https://github.com/ebi-pf-team/interproscan/wiki/ClusterMode
 
 ## Configure to analyse fewer ORFs (applies to nucleic acid sequences only)
 
