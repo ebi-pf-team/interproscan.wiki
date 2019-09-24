@@ -110,7 +110,7 @@ OpenJDK Runtime Environment AdoptOpenJDK (build 11.0.4+11)
 OpenJDK 64-Bit Server VM AdoptOpenJDK (build 11.0.4+11, mixed mode)
 ```
 
-**InterProScan release 5.37-76.0 or later will only run with Java version 11+.** 
+**InterProScan release 5.37-76.0 or later will only run with Java version 11 or newer versions.** 
 
 InterProScan releases 5.17-56.0 to 5.36-75.0 required Java 8.
 
