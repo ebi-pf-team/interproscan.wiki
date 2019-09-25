@@ -107,7 +107,7 @@ If you are behind a firewall that prevents such access and you are unable to con
 
 To turn off the use of the service, either use the -dp command line option or edit **interproscan.properties** and add a # to the start of the following line to comment out the line or delete the following line, near the bottom of the file:
 ```
-precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
+precalculated.match.lookup.service.url=https://www.ebi.ac.uk/interpro/match-lookup
 ```
 
 It is important to note that we run the latest available version of the pre-calculated match lookup service at the EBI. In the event of a new release, you will be required to either install the latest version of InterProScan 5, or to [install the required version of the lookup service locally](LocalLookupService).
