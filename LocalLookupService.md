@@ -5,7 +5,7 @@ The InterProScan match lookup service stores pre-calculated InterProScan results
 The default interproscan.properties configuration will use the lookup service hosted at EBI (which will be the most recent version [http://www.ebi.ac.uk/interpro/match-lookup/version](http://www.ebi.ac.uk/interpro/match-lookup/version), only compatible with the most recent InterProScan release):
 
 ```
-precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
+precalculated.match.lookup.service.url=https://www.ebi.ac.uk/interpro/match-lookup
 
 #proxy set up
 precalculated.match.lookup.service.proxy.host=
