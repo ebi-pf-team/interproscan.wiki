@@ -280,8 +280,7 @@ This distribution of InterProScan includes:
   * [PANTHER](http://www.pantherdb.org/)
   * [Pfam](http://pfam.sanger.ac.uk/)
   * [PIRSF](http://pir.georgetown.edu/pirwww/dbinfo/pirsf.shtml)
-  * [PRINTS](http://www.bioinf.manchester.ac.uk/dbbrowser/PRINTS/index.php)
-  * [ProDom](http://prodom.prabi.fr/prodom/current/html/home.php)
+  * [PRINTS](http://www.bioinf.manchester.ac.uk/dbbrowser/PRINTS/index.php)  
   * [PROSITE](http://prosite.expasy.org/) (Profiles and Patterns)
   * [SFLD](http://sfld.rbvi.ucsf.edu/django/)
   * [SMART](http://smart.embl-heidelberg.de/) (unlicensed components only by default - this analysis has simplified post-processing that includes an E-value filter, however you should not expect it to give the same match output as the fully licensed version of SMART)
@@ -293,6 +292,9 @@ A number of other analyses are available in InterProScan 5.  These analyses use 
   * [SignalP](http://www.cbs.dtu.dk/services/SignalP/)
   * [SMART](http://smart.embl-heidelberg.de/) (licensed components)
   * [TMHMM](http://www.cbs.dtu.dk/services/TMHMM/)
+
+The following analyses are deprecated and will be remove inthe first half of 2020:
+  * [ProDom](http://prodom.prabi.fr/prodom/current/html/home.php)
 
 The InterPro team would like to thank the developers and maintainers of all of these analyses for their valued and on-going support.
 
@@ -327,7 +329,7 @@ As this is a web service, your servers will need to have external access to http
 To turn off use of the service, either use the -dp command line option, or edit **interproscan.properties** and comment out`*` or delete the following line, near the bottom of the file:
 
 ```
-precalculated.match.lookup.service.url=http://www.ebi.ac.uk/interpro/match-lookup
+precalculated.match.lookup.service.url=https://www.ebi.ac.uk/interpro/match-lookup
 ```
 
 **`*`(To comment the line out, add a # to the start of the line.)**
