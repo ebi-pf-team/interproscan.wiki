@@ -49,21 +49,21 @@ mkdir i5_lookup_service
 cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.36-75.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.36-75.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_5.36-75.0.tar.gz.md5
-# Must return *lookup_service_5.36-75.0.tar.gz: OK*
+md5sum -c lookup_service_5.37-76.0.tar.gz.md5
+# Must return *lookup_service_5.37-76.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.36-75.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.36-75.0.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz))
 
 Extract the tarball:
 
 ```
-tar -pxvzf lookup_service_5.36-75.0.tar.gz
+tar -pxvzf lookup_service_5.37-76.0.tar.gz
 
 # where:
 #     p = preserve the file permissions
@@ -94,14 +94,14 @@ The initialization of the web service usually takes a while, depending on the ma
 
 It is most likely that you will want to run the lookup service "headless", i.e. purely as a command line tool.  In this case, the port number and other options can be passed in on the command line as follows:
 
-Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
+Note that in the example below, the memory available to Java has been set to 20000MB (using the `-Xmx20000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. 
 
 ```
-cd lookup_service_5.36-75.0
-java -Xmx2000m -jar server-5.36-75.0-jetty-console.war  [--option=value] [--option=value]
+cd lookup_service_5.37-76.0
+java -Xmx20000m -jar server-5.37-76.0-jetty-console.war  [--option=value] [--option=value]
 
 # Example command:
-# java -Xmx2000m -jar server-5.36-75.0-jetty-console.war --headless --port 8080
+# java -Xmx20000m -jar server-5.37-76.0-jetty-console.war --headless --port 8080
 ```
 
 Where options include:
