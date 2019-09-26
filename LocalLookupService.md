@@ -82,8 +82,8 @@ If you are running it on a machine with a desktop interface and just want to tes
 Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
 
 ```
-cd lookup_service_5.36-75.0
-java -Xmx2000m -jar server-5.36-75.0-jetty-console.war
+cd lookup_service_5.37-76.0
+java -Xmx2000m -jar server-5.37-76.0-jetty-console.war
 ```
 
 A new window will open. Set the port number as required and click the "Start" button to start the web service running.
@@ -123,8 +123,8 @@ Options:
 The lookup service is very large and could take over an hour to start. Example output from a successful startup is given below:
 
 ```
-$ java -Xmx2000m -jar server-5.36-75.0-jetty-console.war
-10242 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Added web application on path / from war /example/path/to/server-5.36-75.0-jetty-console.war
+$ java -Xmx2000m -jar server-5.37-76.0-jetty-console.war
+10242 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Added web application on path / from war /example/path/to/server-5.37-76.0-jetty-console.war
 10243 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Starting web application on port 8080
 10245 [Thread-2] INFO org.eclipse.jetty.server.Server - jetty-8.1.12.v20130726
 10818 [Thread-2] INFO org.eclipse.jetty.plus.webapp.PlusConfiguration - No Transaction manager found - if your webapp requires one, please configure one.
