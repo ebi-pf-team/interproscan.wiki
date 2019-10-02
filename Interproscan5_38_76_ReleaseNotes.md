@@ -15,7 +15,7 @@ This release of InterProScan 5 includes a data update (using InterPro version **
   * InterProScan now requires Java 11
 
 #### bug fixes
-  * A TSV output bug with respect to --iprlookup option that appeared in the previous version has been fixed
+  * A TSV output bug with respect to --iprlookup option that appeared in the previous version (v5.37-76.0) has been fixed
 
 #### Known Issues
 Documented on the following Wiki page [Known issues](KnownIssues).
