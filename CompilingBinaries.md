@@ -234,16 +234,19 @@ wget ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.9.0/ncbi-blast-2.9.0+-src
 md5sum -c ncbi-blast-2.9.0+-src.tar.gz.md5
 # Above command should return "ncbi-blast-2.9.0+-src.tar.gz: OK" if download successful
 tar xvzf ncbi-blast-2.9.0+-src.tar.gz
+wget https://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/RpsbProc-src.tar.gz 
+tar -xzf RpsbProc-src.tar.gz
+mkdir ncbi-blast-2.9.0+-src/c++/src/app/RpsbProc
+cp -rf RpsbProc/src/* ncbi-blast-2.9.0+-src/c++/src/app/RpsbProc/
 cd ncbi-blast-2.9.0+-src/c++/src/app/
-wget ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/rpsbproc-0.5.0-src.tar.gz
-tar xvzf rpsbproc-0.5.0-src.tar.gz
-#edit Makefile.in and make sure SUB_PROJ is assigned two applications as follows: SUB_PROJ = blast rpsbproc
+#edit Makefile.in and make sure SUB_PROJ is assigned two applications as follows: SUB_PROJ = blast RpsbProc (case sensitive)
 cd ../../
 ./configure
 /usr/bin/make
 #after compilation is complete
 cp ReleaseMT/bin/rpsblast <interproscan_install_dir>/bin/blast/ncbi-blast-2.9.0+/
 cp ReleaseMT/bin/rpsbproc <interproscan_install_dir>/bin/blast/ncbi-blast-2.9.0+/
+
 ```
 The complete instruction set can be found here: ftp://ftp.ncbi.nih.gov/pub/mmdb/cdd/rpsbproc/README
 
