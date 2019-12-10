@@ -1,6 +1,6 @@
 ### Running InterProScan 5 in Cluster Mode
 
-In the "cluster" mode, InterProScan 5 activates a master/worker parallelisation mode which takes advantage of your cluster capabilities to distribute the analysis components on the cluster making large jobs complete faster. The benefits of this mode will be seen with larger inputs (approx >32000 protein sequences depending on resources). However, for smaller inputs the default "standalone" mode (or "singleseq" mode for one sequence) will still be preferable due to the overhead in initialising InterProScan in cluster mode.
+In the "cluster" mode, InterProScan 5 activates a master/worker parallelisation mode which takes advantage of your cluster capabilities to distribute the analysis components on the cluster making large jobs complete faster. The benefits of this mode will be seen with larger inputs (approx >64000 protein sequences depending on resources). However, for smaller inputs the default "standalone" mode (or "singleseq" mode for one sequence) will still be preferable due to the overhead in initialising InterProScan in cluster mode.
 
 This documentation should be read in conjunction with the information on the page [Running InterProScan 5](HowToRun).
 
