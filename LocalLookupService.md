@@ -22,6 +22,8 @@ To disable the service you could either:
 
 ## Installing the lookup service locally
 
+<span style="color: red;">**The lookup match service for InterProScan-5.41-78.0 is not yet ready as of March 2, 2020.**</span>
+
 You can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
   * A dedicated service.  You will not be competing with other users for access to the service.
