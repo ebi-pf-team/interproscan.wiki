@@ -219,67 +219,285 @@ JSON representation of the matches - an alternative to XML format. As new releas
 ### Example Output
 ```
 {
- "interproscan-version": "5.26-65.0",
-"results": [{
-  "sequence" : "MSKIGKSIRLERIIDRKTRKTVIVPMDHGLTVGPIPGLIDLAAAVDKVAEGGANAVLGHMGLPLYGHRGYGKDVGLIIHLSASTSLGPDANHKVLVTRVEDAIRVGADGVSIHVNVGAEDEAEMLRDLGMVARRCDLWGMPLLAMMYPRGAKVRSEHSVEYVKHAARVGAELGVDIVKTNYTGSPETFREVVRGCPAPVVIAGGPKMDTEADLLQMVYDAMQAGAAGISIGRNIFQAENPTLLTRKLSKIVHEGYTPEEAARLKL",
-  "md5" : "88d47cc807fe8e977130b0cc93e0bd61",
+ "interproscan-version": "5.41-78.0",
+"results": [ {
+  "sequence" : "INTQALLSGSTGEKQFISVSESTRTAPTSSEDYLRLKRRCTTSLIKEQESSQASTEECEKNKQDTITTKKYI",
+  "md5" : "14086411a2cdf1c4cba63020e1622579",
   "matches" : [ {
     "signature" : {
-      "accession" : "PIRSF038992",
-      "name" : "Aldolase_Ia",
-      "description" : null,
-      "type" : null,
+      "accession" : "PF09104",
+      "name" : "BRCA-2_OB3",
+      "description" : "BRCA2, oligonucleotide/oligosaccharide-binding, domain 3",
       "signatureLibraryRelease" : {
-        "library" : "PIRSF",
-        "version" : "3.01"
-      },
-      "models" : {
-        "PIRSF038992" : {
-          "accession" : "PIRSF038992",
-          "name" : "Aldolase_Ia",
-          "description" : null,
-          "key" : "PIRSF038992"
-        }
+        "library" : "PFAM",
+        "version" : "32.0"
       },
       "entry" : {
-        "accession" : "IPR002915",
-        "name" : "DeoC/FbaB/lacD_aldolase",
-        "description" : "DeoC/FbaB/ lacD aldolase",
-        "type" : "FAMILY",
-        "goXRefs" : [ {
-          "identifier" : "GO:0016829",
-          "name" : "lyase activity",
-          "databaseName" : "GO",
-          "category" : "MOLECULAR_FUNCTION"
-        } ],
+        "accession" : "IPR015188",
+        "name" : "BRCA2_OB_3",
+        "description" : "BRCA2, OB3",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
         "pathwayXRefs" : [ {
-          "identifier" : "R-HSA-71336",
-          "name" : "Pentose phosphate pathway (hexose monophosphate shunt)",
-          "databaseName" : "Reactome"
+          "name" : "Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693554"
         }, {
-          "identifier" : "R-HSA-6798695",
-          "name" : "Neutrophil degranulation",
-          "databaseName" : "Reactome"
+          "name" : "Resolution of D-loop Structures through Holliday Junction Intermediates",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693568"
+        }, {
+          "name" : "Presynaptic phase of homologous DNA pairing and strand exchange",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693616"
+        }, {
+          "name" : "Meiotic recombination",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-912446"
+        }, {
+          "name" : "Homologous DNA Pairing and Strand Exchange",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693579"
+        }, {
+          "name" : "HDR through Homologous Recombination (HRR)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5685942"
         } ]
       }
     },
     "locations" : [ {
-      "start" : 1,
-      "end" : 265,
-      "hmmStart" : 2,
-      "hmmEnd" : 262,
-      "hmmBounds" : "INCOMPLETE",
-      "evalue" : 3.3E-94,
-      "score" : 302.6,
-      "envelopeStart" : 1,
-      "envelopeEnd" : 265
+      "start" : 3052,
+      "end" : 3185,
+      "hmmStart" : 1,
+      "hmmEnd" : 138,
+      "hmmLength" : 139,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 1.7E-52,
+      "score" : 176.8,
+      "envelopeStart" : 3052,
+      "envelopeEnd" : 3186,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 3052,
+        "end" : 3185,
+        "dc-status" : "CONTINUOUS"
+      } ]
     } ],
-    "evalue" : 3.0E-94,
-    "score" : 302.7
+    "evalue" : 1.3E-53,
+    "score" : 180.4,
+    "model-ac" : "PF09104"
+  },{
+    "signature" : {
+      "accession" : "PF00634",
+      "name" : "BRCA2",
+      "description" : "BRCA2 repeat",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "32.0"
+      },
+      "entry" : {
+        "accession" : "IPR002093",
+        "name" : "BRCA2_repeat",
+        "description" : "BRCA2 repeat",
+        "type" : "REPEAT",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ {
+          "name" : "Homologous DNA Pairing and Strand Exchange",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693579"
+        }, {
+          "name" : "Resolution of D-loop Structures through Holliday Junction Intermediates",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693568"
+        }, {
+          "name" : "Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693554"
+        }, {
+          "name" : "Meiotic recombination",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-912446"
+        }, {
+          "name" : "Presynaptic phase of homologous DNA pairing and strand exchange",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5693616"
+        }, {
+          "name" : "HDR through Homologous Recombination (HRR)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-5685942"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 2053,
+      "end" : 2083,
+      "hmmStart" : 2,
+      "hmmEnd" : 32,
+      "hmmLength" : 33,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 1.1E-6,
+      "score" : 28.1,
+      "envelopeStart" : 2052,
+      "envelopeEnd" : 2084,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 2053,
+        "end" : 2083,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1004,
+      "end" : 1035,
+      "hmmStart" : 2,
+      "hmmEnd" : 33,
+      "hmmLength" : 33,
+      "hmmBounds" : "C_TERMINAL_COMPLETE",
+      "evalue" : 3.0E-9,
+      "score" : 36.4,
+      "envelopeStart" : 1003,
+      "envelopeEnd" : 1035,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1004,
+        "end" : 1035,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1665,
+      "end" : 1695,
+      "hmmStart" : 1,
+      "hmmEnd" : 31,
+      "hmmLength" : 33,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 2.0E-9,
+      "score" : 37.0,
+      "envelopeStart" : 1665,
+      "envelopeEnd" : 1696,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1665,
+        "end" : 1695,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1422,
+      "end" : 1453,
+      "hmmStart" : 1,
+      "hmmEnd" : 32,
+      "hmmLength" : 33,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 3.6E-9,
+      "score" : 36.1,
+      "envelopeStart" : 1422,
+      "envelopeEnd" : 1454,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1422,
+        "end" : 1453,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1973,
+      "end" : 2004,
+      "hmmStart" : 2,
+      "hmmEnd" : 33,
+      "hmmLength" : 33,
+      "hmmBounds" : "C_TERMINAL_COMPLETE",
+      "evalue" : 3.0E-10,
+      "score" : 39.6,
+      "envelopeStart" : 1973,
+      "envelopeEnd" : 2004,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1973,
+        "end" : 2004,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1518,
+      "end" : 1550,
+      "hmmStart" : 1,
+      "hmmEnd" : 33,
+      "hmmLength" : 33,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 1.0E-11,
+      "score" : 44.3,
+      "envelopeStart" : 1518,
+      "envelopeEnd" : 1550,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1518,
+        "end" : 1550,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1213,
+      "end" : 1245,
+      "hmmStart" : 1,
+      "hmmEnd" : 33,
+      "hmmLength" : 33,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 1.3E-11,
+      "score" : 43.9,
+      "envelopeStart" : 1213,
+      "envelopeEnd" : 1245,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1213,
+        "end" : 1245,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 1840,
+      "end" : 1868,
+      "hmmStart" : 3,
+      "hmmEnd" : 31,
+      "hmmLength" : 33,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 2.3E-4,
+      "score" : 20.7,
+      "envelopeStart" : 1838,
+      "envelopeEnd" : 1869,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1840,
+        "end" : 1868,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 2.2E-82,
+    "score" : 270.3,
+    "model-ac" : "PF00634"
   }, {
-    ...
-}]
+    "signature" : {
+      "accession" : "mobidb-lite",
+      "name" : "disorder_prediction",
+      "description" : "consensus disorder prediction",
+      "signatureLibraryRelease" : {
+        "library" : "MOBIDB_LITE",
+        "version" : "2.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 3398,
+      "end" : 3418,
+      "location-fragments" : [ {
+        "start" : 3398,
+        "end" : 3418,
+        "dc-status" : "CONTINUOUS"
+      } ],
+      "sequence-feature" : "Polyampholyte"
+    } ],
+    "model-ac" : "mobidb-lite"
+  } ],
+  "xref" : [ {
+    "name" : "UPI0000053473 status=active",
+    "id" : "UPI0000053473"
+  } ]
+} ]
 }
+
 ```
 
 ## Generic Feature Format Version 3 (GFF3)
