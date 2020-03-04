@@ -82,75 +82,134 @@ XML representation of the matches - this is the richest form of the data. The XM
 
 ### Example Output
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<protein-matches xmlns="http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5" interproscan-version="5.26-65.0">
-    <protein>
-        <sequence md5="14086411a2cdf1c4cba63020e1622579">MPIGSKERPTFFEIFKTRCNKADLGPISLNWFEELSSEAPPYNSEPAEESEHKNNNYEPNLFKTPQRKPSYNQLASTPIIFKEQGLTLPLYQSPVKELDKFKLDLGRNVPNSRHKSLRTVKTKMDQADDVSCPLLNSCLSESPVVLQCTHVTPQRDKSVVCGSLFHTPKFVKGRQTPKHISESLGAEVDPDMSWSSSLATPPTLSSTVLIVRNEEASETVFPHDTTANVKSYFSNHDESLKKNDRFIASVTDSENTNQREAASHGFGKTSGNSFKVNSCKDHIGKSMPNVLEDEVYETVVDTSEEDSFSLCFSKCRTKNLQKVRTSKTRKKIFHEANADECEKSKNQVKEKYSFVSEVEPNDTDPLDSNVAHQKPFESGSDKISKEVVPSLACEWSQLTLSGLNGAQMEKIPLLHISSCDQNISEKDLLDTENKRKKDFLTSENSLPRISSLPKSEKPLNEETVVNKRDEEQHLESHTDCILAVKQAISGTSPVASSFQGIKKSIFRIRESPKETFNASFSGHMTDPNFKKETEASESGLEIHTVCSQKEDSLCPNLIDNGSWPATTTQNSVALKNAGLISTLKKKTNKFIYAIHDETSYKGKKIPKDQKSELINCSAQFEANAFEAPLTFANADSGLLHSSVKRSCSQNDSEEPTLSLTSSFGTILRKCSRNETCSNNTVISQDLDYKEAKCNKEKLQLFITPEADSLSCLQEGQCENDPKSKKVSDIKEEVLAAACHPVQHSKVEYSDTDFQSQKSLLYDHENASTLILTPTSKDVLSNLVMISRGKESYKMSDKLKGNNYESDVELTKNIPMEKNQDVCALNENYKNVELLPPEKYMRVASPSRKVQFNQNTNLRVIQKNQEETTSISKITVNPDSEELFSDNENNFVFQVANERNNLALGNTKELHETDLTCVNEPIFKNSTMVLYGDTGDKQATQVSIKKDLVYVLAEENKNSVKQHIKMTLGQDLKSDISLNIDKIPEKNNDYMNKWAGLLGPISNHSFGGSFRTASNKEIKLSEHNIKKSKMFFKDIEEQYPTSLACVEIVNTLALDNQKKLSKPQSINTVSAHLQSSVVVSDCKNSHITPQMLFSKQDFNSNHNLTPSQKAEITELSTILEESGSQFEFTQFRKPSYILQKSTFEVPENQMTILKTTSEECRDADLHVIMNAPSIGQVDSSKQFEGTVEIKRKFAGLLKNDCNKSASGYLTDENEVGFRGFYSAHGTKLNVSTEALQKAVKLFSDIENISEETSAEVHPISLSSSKCHDSVVSMFKIENHNDKTVSEKNNKCQLILQNNIEMTTGTFVEEITENYKRNTENEDNKYTAASRNSHNLEFDGSDSSKNDTVCIHKDETDLLFTDQHNICLKLSGQFMKEGNTQIKEDLSDLTFLEVAKAQEACHGNTSNKEQLTATKTEQNIKDFETSDTFFQTASGKNISVAKESFNKIVNFFDQKPEELHNFSLNSELHSDIRKNKMDILSYEETDIVKHKILKESVPVGTGNQLVTFQGQPERDEKIKEPTLLGFHTASGKKVKIAKESLDKVKNLFDEKEQGTSEITSFSHQWAKTLKYREACKDLELACETIEITAAPKCKEMQNSLNNDKNLVSIETVVPPKLLSDNLCRQTENLKTSKSIFLKVKVHENVEKETAKSPATCYTNQSPYSVIENSALAFYTSCSRKTSVSQTSLLEAKKWLREGIFDGQPERINTADYVGNYLYENNSNSTIAENDKNHLSEKQDTYLSNSSMSNSYSYHSDEVYNDSGYLSKNKLDSGIEPVLKNVEDQKNTSFSKVISNVKDANAYPQTVNEDICVEELVTSSSPCKNKNAAIKLSISNSNNFEVGPPAFRIASGKIVCVSHETIKKVKDIFTDSFSKVIKENNENKSKICQTKIMAGCYEALDDSEDILHNSLDNDECSTHSHKVFADIQSEEILQHNQNMSGLEKVSKISPCDVSLETSDICKCSIGKLHKSVSSANTCGIFSTASGKSVQVSDASLQNARQVFSEIEDSTKQVFSKVLFKSNEHSDQLTREENTAIRTPEHLISQKGFSYNVVNSSAFSGFSTASGKQVSILESSLHKVKGVLEEFDLIRTEHSLHYSPTSRQNVSKILPRVDKRNPEHCVNSEMEKTCSKEFKLSNNLNVEGGSSENNHSIKVSPYLSQFQQDKQQLVLGTKVSLVENIHVLGKEQASPKNVKMEIGKTETFSDVPVKTNIEVCSTYSKDSENYFETEAVEIAKAFMEDDELTDSKLPSHATHSLFTCPENEEMVLSNSRIGKRRGEPLILVGEPSIKRNLLNEFDRIIENQEKSLKASKSTPDGTIKDRRLFMHHVSLEPITCVPFRTTKERQEIQNPNFTAPGQEFLSKSHLYEHLTLEKSSSNLAVSGHPFYQVSATRNEKMRHLITTGRPTKVFVPPFKTKSHFHRVEQCVRNINLEENRQKQNIDGHGSDDSKNKINDNEIHQFNKNNSNQAAAVTFTKCEEEPLDLITSLQNARDIQDMRIKKKQRQRVFPQPGSLYLAKTSTLPRISLKAAVGGQVPSACSHKQLYTYGVSKHCIKINSKNAESFQFHTEDYFGKESLWTGKGIQLADGGWLIPSNDGKAGKEEFYRALCDTPGVDPKLISRIWVYNHYRWIIWKLAAMECAFPKEFANRCLSPERVLLQLKYRYDTEIDRSRRSAIKKIMERDDTAAKTLVLCVSDIISLSANISETSSNKTSSADTQKVAIIELTDGWYAVKAQLDPPLLAVLKNGRLTVGQKIILHGAELVGSPDACTPLEAPESLMLKISANSTRPARWYTKLGFFPDPRPFPLPLSSLFSDGGNVGCVDVIIQRAYPIQWMEKTSSGLYIFRNEREEEKEAAKYVEAQQKRLEALFTKIQEEFEEHEENTTKPYLPSRALTRQQVRALQDGAELYEAVKNAADPAYLEGYFSEEQLRALNNHRQMLNDKKQAQIQLEIRKAMESAEQKEQGLSRDVTTVWKLRIVSYSKKEKDSVILSIWRPSSDLYSLLTEGKRYRIYHLATSKSKSKSERANIQLAATKKTQYQQLPVSDEILFQIYQPREPLHFSKFLDPDFQPSCSEVDLIGFVVSVVKKTGLAPFVYLSDECYNLLAIKFWIDLNEDIIKPHMLIAASNLQWRPESKSGLLTLFAGDFSVFSASPKEGHFQETFNKMKNTVENIDILCNEAENKLMHILHANDPKWSTPTKDCTSGPYTAQIIPGTGNKLLMSSPNCEIYYQSPLSLCMAKRKSVSTPVSAQMTSKSCKGEKEIDDQKNCKKRRALDFLSRLPLPPPVSPICTFVSPAAQKAFQPPRSCGTKYETPIKKKELNSPQMTPFKKFNEISLLESNSIADEELALINTQALLSGSTGEKQFISVSESTRTAPTSSEDYLRLKRRCTTSLIKEQESSQASTEECEKNKQDTITTKKYI</sequence>
-        <xref id="P51587"/>
-        <matches>
-...
-            <hmmer3-match score="341.9" evalue="0.0">
-                <signature name="BRCA-2_helical" desc="BRCA2, helical" ac="PF09169">
-                    <entry type="DOMAIN" name="BRCA2_hlx" desc="Breast cancer type 2 susceptibility protein, helical domain" ac="IPR015252">
-                        <go-xref category="BIOLOGICAL_PROCESS" name="double-strand break repair via homologous recombination" id="GO:0000724" db="GO"/>
-                        <go-xref category="MOLECULAR_FUNCTION" name="single-stranded DNA binding" id="GO:0003697" db="GO"/>
-                        <go-xref category="BIOLOGICAL_PROCESS" name="DNA recombination" id="GO:0006310" db="GO"/>
-                    </entry>
-                    <models>
-                        <model name="BRCA-2_helical" desc="BRCA2, helical" ac="PF09169"/>
-                    </models>
-                    <signature-library-release version="27.0" library="PFAM"/>
-                </signature>
-                <locations>
-                    <hmmer3-location env-start="2479" env-end="2667" hmm-end="195" hmm-start="1" evalue="9.6E-102" score="0.0" end="2667" start="2479"/>
-                </locations>
-            </hmmer3-match>
-...
-            <superfamilyhmmer3-match evalue="0.0">
-                <signature name="BRCA2 helical domain" ac="SSF81872">
-                    <entry type="DOMAIN" name="BRCA2_hlx" desc="Breast cancer type 2 susceptibility protein, helical domain" ac="IPR015252">
-                        <go-xref category="BIOLOGICAL_PROCESS" name="double-strand break repair via homologous recombination" id="GO:0000724" db="GO"/>
-                        <go-xref category="MOLECULAR_FUNCTION" name="single-stranded DNA binding" id="GO:0003697" db="GO"/>
-                        <go-xref category="BIOLOGICAL_PROCESS" name="DNA recombination" id="GO:0006310" db="GO"/>
-                    </entry>
-                    <models>
-                        <model name="BRCA2 helical domain" ac="0039279"/>
-                        <model name="BRCA2 helical domain" ac="0040951"/>
-                    </models>
-                    <signature-library-release version="1.75" library="SUPERFAMILY"/>
-                </signature>
-                <locations>
-                    <superfamilyhmmer3-location end="2668" start="2479"/>
-                </locations>
-            </superfamilyhmmer3-match>
-...
-            <rpsblast-match>
-                <signature ac="cd08964" desc="L-asparaginase_II" name="L-asparaginase_II">
-                    <models>
-                        <model ac="cd08964" desc="L-asparaginase_II" name="L-asparaginase_II"/>
-                    </models>
-                    <signature-library-release library="CDD" version="3.14"/>
-                </signature>
-                <locations>
-                    <rpsblast-location evalue="8.66035E-152" score="433.09" start="50" end="364">
-                        <sites>
-                            <rpsblast-site description="homotetramer interface" numLocations="51">
-<site-locations>
-    <site-location residue="Y" start="271" end="271"/>
-    <site-location residue="R" start="246" end="246"/>
-    <site-location residue="Y" start="229" end="229"/>
-    ...
-</site-locations>
-                            </rpsblast-site>
-                            ...
-                        </sites>
-                    </rpsblast-location>
-                </locations>
-            </rpsblast-match>
-            ...
-        </matches>
-    </protein>
+<?xml version="1.0" encoding="UTF-8"?><protein-matches xmlns="http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5" interProScanVersion="5.41-78.0">
+  <protein>
+    <sequence md5="14086411a2cdf1c4cba63020e1622579">LEIDDSCGTRRCTTSLIKEQESSQASTEECEKNKQDTITTKKYI</sequence>
+    <xref id="UPI0000053473" name="UPI0000053473 status=active"/>
+    <matches>    
+      <hmmer3-match evalue="1.3E-53" score="180.4">
+        <signature ac="PF09104" desc="BRCA2, oligonucleotide/oligosaccharide-binding, domain 3" name="BRCA-2_OB3">
+          <entry ac="IPR015188" desc="BRCA2, OB3" name="BRCA2_OB_3" type="DOMAIN">
+            <pathway-xref db="Reactome" id="R-HSA-5693554" name="Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA)"/>
+            <pathway-xref db="Reactome" id="R-HSA-5693568" name="Resolution of D-loop Structures through Holliday Junction Intermediates"/>
+            <pathway-xref db="Reactome" id="R-HSA-5693616" name="Presynaptic phase of homologous DNA pairing and strand exchange"/>
+            <pathway-xref db="Reactome" id="R-HSA-912446" name="Meiotic recombination"/>
+            <pathway-xref db="Reactome" id="R-HSA-5693579" name="Homologous DNA Pairing and Strand Exchange"/>
+            <pathway-xref db="Reactome" id="R-HSA-5685942" name="HDR through Homologous Recombination (HRR)"/>
+          </entry>
+          <signature-library-release library="PFAM" version="32.0"/>
+        </signature>
+        <model-ac>PF09104</model-ac>
+        <locations>
+          <hmmer3-location env-end="3186" env-start="3052" post-processed="true" score="176.8" evalue="1.7E-52" hmm-start="1" hmm-end="138" hmm-length="139" hmm-bounds="N_TERMINAL_COMPLETE" start="3052" end="3185">
+            <location-fragments>
+              <hmmer3-location-fragment start="3052" end="3185" dc-status="CONTINUOUS"/>
+            </location-fragments>
+          </hmmer3-location>
+        </locations>
+      </hmmer3-match>
+      <hmmer3-match evalue="5.5E-20" score="71.3">
+        <signature ac="PF09121" desc="Tower" name="Tower">
+          <entry ac="IPR015205" desc="Tower domain" name="Tower_dom" type="DOMAIN">
+            <pathway-xref db="Reactome" id="R-HSA-5693579" name="Homologous DNA Pairing and Strand Exchange"/>
+            <pathway-xref db="Reactome" id="R-HSA-912446" name="Meiotic recombination"/>
+            <pathway-xref db="Reactome" id="R-HSA-5693616" name="Presynaptic phase of homologous DNA pairing and strand exchange"/>
+            <pathway-xref db="Reactome" id="R-HSA-5693554" name="Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA)"/>
+            <pathway-xref db="Reactome" id="R-HSA-5693568" name="Resolution of D-loop Structures through Holliday Junction Intermediates"/>
+            <pathway-xref db="Reactome" id="R-HSA-5685942" name="HDR through Homologous Recombination (HRR)"/>
+          </entry>
+          <signature-library-release library="PFAM" version="32.0"/>
+        </signature>
+        <model-ac>PF09121</model-ac>
+        <locations>
+          <hmmer3-location env-end="2872" env-start="2831" post-processed="true" score="69.7" evalue="1.7E-19" hmm-start="1" hmm-end="42" hmm-length="42" hmm-bounds="COMPLETE" start="2831" end="2872">
+            <location-fragments>
+              <hmmer3-location-fragment start="2831" end="2872" dc-status="CONTINUOUS"/>
+            </location-fragments>
+          </hmmer3-location>
+        </locations>
+      </hmmer3-match>
+ 
+      <hmmer3-match evalue="1.5E-99" score="334.0">
+        <signature ac="G3DSA:1.10.132.40">
+          <signature-library-release library="GENE3D" version="4.2.0"/>
+        </signature>
+        <model-ac>1miuA04</model-ac>
+        <locations>
+          <hmmer3-location env-end="3043" env-start="2800" post-processed="true" score="334.0" evalue="1.5E-99" hmm-start="1" hmm-end="230" hmm-length="134" hmm-bounds="INCOMPLETE" start="2832" end="2966">
+            <location-fragments>
+              <hmmer3-location-fragment start="2832" end="2966" dc-status="CONTINUOUS"/>
+            </location-fragments>
+          </hmmer3-location>
+        </locations>
+      </hmmer3-match>
+      <hmmer3-match evalue="1.5E-99" score="334.0">
+        <signature ac="G3DSA:2.40.50.140">
+          <signature-library-release library="GENE3D" version="4.2.0"/>
+        </signature>
+        <model-ac>1miuA03</model-ac>
+        <locations>
+          <hmmer3-location env-end="3043" env-start="2800" post-processed="true" score="334.0" evalue="1.5E-99" hmm-start="1" hmm-end="230" hmm-length="117" hmm-bounds="N_TERMINAL_COMPLETE" start="2800" end="3043">
+            <location-fragments>
+              <hmmer3-location-fragment start="2800" end="2831" dc-status="C_TERMINAL_DISC"/>
+              <hmmer3-location-fragment start="2967" end="3043" dc-status="N_TERMINAL_DISC"/>
+            </location-fragments>
+          </hmmer3-location>
+        </locations>
+      </hmmer3-match>    
+      <mobidblite-match>
+        <signature ac="mobidb-lite" desc="consensus disorder prediction" name="disorder_prediction">
+          <signature-library-release library="MOBIDB_LITE" version="2.0"/>
+        </signature>
+        <model-ac>mobidb-lite</model-ac>
+        <locations>
+          <mobidblite-location sequence-feature="" start="37" end="68">
+            <location-fragments>
+              <mobidblite-location-fragment start="37" end="68" dc-status="CONTINUOUS"/>
+            </location-fragments>
+          </mobidblite-location>
+        </locations>
+      </mobidblite-match>
+   
+      <rpsblast-match>
+        <signature ac="cd04494" desc="BRCA2DBD_OB2" name="BRCA2DBD_OB2">
+          <signature-library-release library="CDD" version="3.17"/>
+        </signature>
+        <model-ac>cd04494</model-ac>
+        <locations>
+          <rpsblast-location evalue="9.95765E-108" score="342.892" start="2804" end="3054">
+            <location-fragments>
+              <rpsblast-location-fragment start="2804" end="3054" dc-status="CONTINUOUS"/>
+            </location-fragments>
+            <sites>
+              <rpsblast-site description="ssDNA binding site" numLocations="7">
+                <site-locations>
+                  <site-location residue="W" start="2990" end="2990"/>
+                  <site-location residue="F" start="2841" end="2841"/>
+                  <site-location residue="A" start="3028" end="3028"/>
+                </site-locations>
+              </rpsblast-site>
+            </sites>
+          </rpsblast-location>
+        </locations>
+      </rpsblast-match>     
+      <superfamilyhmmer3-match evalue="2.88E-57">
+        <signature ac="SSF81878" name="BRCA2 tower domain">
+          <signature-library-release library="SUPERFAMILY" version="1.75"/>
+        </signature>
+        <model-ac>0040952</model-ac>
+        <locations>
+          <superfamilyhmmer3-location hmm-length="136" start="2831" end="2967">
+            <location-fragments>
+              <superfamilyhmmer3-location-fragment start="2831" end="2967" dc-status="CONTINUOUS"/>
+            </location-fragments>
+          </superfamilyhmmer3-location>
+        </locations>
+      </superfamilyhmmer3-match>
+    </matches>
+  </protein>
 </protein-matches>
+
 ```
 
 ## JavaScript Object Notation (JSON)
