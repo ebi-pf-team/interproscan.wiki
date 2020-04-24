@@ -12,28 +12,27 @@ Firstly check your system satisfies the [installation requirements](Installation
 ```
 mkdir my_interproscan
 cd my_interproscan
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.42-78.0/interproscan-5.42-78.0-64-bit.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.42-78.0/interproscan-5.42-78.0-64-bit.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.44-79.0/interproscan-5.44-79.0-64-bit.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.44-79.0/interproscan-5.44-79.0-64-bit.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c interproscan-5.42-78.0-64-bit.tar.gz.md5
-# Must return *interproscan-5.42-78.0-64-bit.tar.gz: OK*
+md5sum -c interproscan-5.44-79.0-64-bit.tar.gz.md5
+# Must return *interproscan-5.44-79.0-64-bit.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.42-78.0/interproscan-5.42-78.0-64-bit.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.41-78.0/interproscan-5.42-78.0-64-bit.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.44-79.0/interproscan-5.44-79.0-64-bit.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.41-78.0/interproscan-5.44-79.0-64-bit.tar.gz))
 
 As the compressed file is very large, it is **strongly recommended** that you use md5sum to check that the file has been downloaded without errors, as described above.
 
 Extract the tar ball:
 
 ```
-tar -pxvzf interproscan-5.42-78.0-*-bit.tar.gz
+tar -pxzf interproscan-5.44-79.0-64-bit.tar.gz
 
 # where:
 #     p = preserve the file permissions
 #     x = extract files from an archive
-#     v = verbosely list the files processed
 #     z = filter the archive through gzip
 #     f = use archive file
 ```
