@@ -22,8 +22,6 @@ To disable the service you could either:
 
 ## Installing the lookup service locally
 
-<span style="color: red;">**The lookup match service for InterProScan-5.41-78.0 is not yet ready as of March 2, 2020.**</span>
-
 You can choose to download and install the InterProScan 5 lookup service locally if required. This offers you several advantages:
   * Control over the version of the lookup service - if you choose to upgrade InterProScan 5 less frequently than the release cycle, you can ensure that you are using a lookup service that is synchronized with the version of InterProScan 5 that you are running.
   * A dedicated service.  You will not be competing with other users for access to the service.
@@ -36,12 +34,12 @@ You can choose to download and install the InterProScan 5 lookup service locally
 Because of the very large size of the Berkeley database used by the Lookup Service, you are recommended to observe the following minimum requirements:
 
   * Recommended minimum 2 cores (processors).
-  * 4GB RAM (of which > 2GB will consumed by the service when you run it).
+  * 6GB RAM (of which > 2GB will consumed by the service when you run it).
   * The lookup service version 5.37-76.0 onwards requires Java 11 (previous versions required Java 8).
 
 ## Obtaining the lookup service
 
-Version 5.37-76.0 of the lookup service is only compatible with version 5.37-76.0 of InterProScan. Instructions below are for installing the latest version, you can download previous versions of the lookup service from [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/).
+Version 5.44-79.0 of the lookup service is only compatible with version 5.44-79.0 of InterProScan. Instructions below are for installing the latest version, you can download previous versions of the lookup service from [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/).
 
 This service is a very large download! You are **strongly recommended** to check the md5 checksum (as described below) to ensure that the file has been downloaded correctly.
 
@@ -51,21 +49,21 @@ mkdir i5_lookup_service
 cd i5_lookup_service
 
 # Download the tarball and the MD5 file.
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz
-wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz.md5
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.44-79.0.tar.gz
+wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.34-79.0.tar.gz.md5
 
 # Recommended checksum to confirm the download was successful:
-md5sum -c lookup_service_5.37-76.0.tar.gz.md5
-# Must return *lookup_service_5.37-76.0.tar.gz: OK*
+md5sum -c lookup_service_5.44-79.0.tar.gz.md5
+# Must return *lookup_service_5.44-79.0.tar.gz: OK*
 # If not - try downloading the file again as it may be a corrupted copy.
 ```
 
-(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.37-76.0.tar.gz))
+(Direct link: [ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.44-79.0.tar.gz](ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/lookup_service/lookup_service_5.44-79.0.tar.gz))
 
 Extract the tarball:
 
 ```
-tar -pxvzf lookup_service_5.37-76.0.tar.gz
+tar -pxvzf lookup_service_5.44-79.0.tar.gz
 
 # where:
 #     p = preserve the file permissions
@@ -81,11 +79,11 @@ The service can be run in one of two ways:
 
 If you are running it on a machine with a desktop interface and just want to test the lookup service, a simple user interface is included to allow you to set the port number to run the service.
 
-Note that in the example below, the memory available to Java has been set to 2000MB (using the `-Xmx2000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 3500m).
+Note that in the example below, the memory available to Java has been set to 6000MB (using the `-Xmx6000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. (Maximum recommended value 48000m).
 
 ```
-cd lookup_service_5.37-76.0
-java -Xmx2000m -jar server-5.37-76.0-jetty-console.war
+cd lookup_service_5.44-79.0
+java -Xmx6000m -jar server-5.44-79.0-jetty-console.war
 ```
 
 A new window will open. Set the port number as required and click the "Start" button to start the web service running.
@@ -99,11 +97,11 @@ It is most likely that you will want to run the lookup service "headless", i.e. 
 Note that in the example below, the memory available to Java has been set to 20000MB (using the `-Xmx20000m` switch).  This is recommended as a good starting value - you may choose to set this higher if the service will be used heavily. 
 
 ```
-cd lookup_service_5.37-76.0
-java -Xmx20000m -jar server-5.37-76.0-jetty-console.war  [--option=value] [--option=value]
+cd lookup_service_5.44-79.0
+java -Xmx20000m -jar server-5.44-79.0-jetty-console.war  [--option=value] [--option=value]
 
 # Example command:
-# java -Xmx20000m -jar server-5.37-76.0-jetty-console.war --headless --port 8080
+# java -Xmx20000m -jar server-5.44-79.0-jetty-console.war --headless --port 8080
 ```
 
 Where options include:
@@ -125,8 +123,8 @@ Options:
 The lookup service is very large and could take over an hour to start. Example output from a successful startup is given below:
 
 ```
-$ java -Xmx2000m -jar server-5.37-76.0-jetty-console.war
-10242 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Added web application on path / from war /example/path/to/server-5.37-76.0-jetty-console.war
+$ java -Xmx6000m -jar server-5.44-79.0-jetty-console.war
+10242 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Added web application on path / from war /example/path/to/server-5.44-79.0-jetty-console.war
 10243 [Thread-2] INFO org.simplericity.jettyconsole.DefaultJettyManager - Starting web application on port 8080
 10245 [Thread-2] INFO org.eclipse.jetty.server.Server - jetty-8.1.12.v20130726
 10818 [Thread-2] INFO org.eclipse.jetty.plus.webapp.PlusConfiguration - No Transaction manager found - if your webapp requires one, please configure one.
