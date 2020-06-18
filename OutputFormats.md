@@ -78,7 +78,7 @@ UPI0002E0D40B	f91cb3cf61f2d7c7f5aaf6ea04e07868	370	CDD-3.16	cd08964	50	364	51	Y	
 
 ## Extensible Markup Language (XML)
 
-XML representation of the matches - this is the richest form of the data. The XML Schema Definition (XSD) is available [here](http://www.ebi.ac.uk/interpro/resources/schemas/interproscan5).
+XML representation of the matches - this is the richest form of the data. The XML Schema Definition (XSD) is available [here](http://www.ebi.ac.uk/interpro/legacy/resources/schemas/interproscan5).
 
 ### Example Output
 ```
